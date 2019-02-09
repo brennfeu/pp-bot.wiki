@@ -71,7 +71,7 @@ __Bronan Slam__ : Builds up 20 damages bonus for the next attack.
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Pig__ : Gives you the Hog Squeezer tag, which gives you +2 STR per turn.  
-__Doom Reverse / Mook Grenade__ : If you get below 0 STR in the next 3 turns, the opponent gets 50 damages.  
+__Doom Reverse / Mook Grenade__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
 __SawBlade__ : +5 hemoragy on the opponent.  
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages.  
