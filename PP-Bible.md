@@ -102,6 +102,7 @@ __Sexual Confusion__ : PPs are now only able to use the confused move for this t
 __Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every damage goes to his PP and he attacks randomly one fighter per turn. You both win if you beat him.  
 __Blood Moon__: If someone dies this turn, STR automatically stays at 1 but the remaining damages goes in the DEX.  
 __Accidental Summoning__ : Someone accidentaly plays Psychedeous on their phone and it summons Satan and the Ancient Fongus.
+__Ascension__ : Someone accidentaly plays Ascend on their phone and both players become Living Gods.
 
 ## __COMMANDS :__
 
