@@ -51,7 +51,7 @@ __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.
 __Dead Bro__ : Gives you a Fast PP for the battle.  
 __Chest Burst__ : Gives you a Big PP for the battle.  
 __Drinking 007__ : Gives you a Drunken PP for the battle.  
-__Save / HoBro__ : Randomly changes one of your roles.  
+__Save / HoBro__ : Will reverse healing and damage for this and the next turn (even if move failed).  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
 __Scout__ : Has 33% chance of getting +20DEX next turn (even if move failed).  
 __Big Guy__ : Intimidates your opponent, he gets 0 DEX next turn. Has 33% chance of working even if the move failed. -5 DEX for this turn.  
