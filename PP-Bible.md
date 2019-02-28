@@ -64,7 +64,7 @@ __Circumcised__ : Removes any status effect. Cannot be circumcised after that. +
 __Overcircumcised__ : Gets immune to all status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
 __Turkey__ : Both players gets 100 STR, but they also explode in 10 turns. Eating again reset the clock.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
-__Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(75%)  
+__Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%)  
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
 __Red Pill__ : Gets +5 STR and +3 DEX.  
 __Bronan Slam__ : Builds up 20 damages bonus for the next attack.  
@@ -77,7 +77,7 @@ __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages)
 __Disembowled / Kidney Stone__ : Both players get 25 damages.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
-__Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(90%).  
+__Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(70%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn.  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX for this turn.  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
