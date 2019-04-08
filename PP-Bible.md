@@ -83,11 +83,11 @@ __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves tha
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
 __Suicide Mook__ : Plans a suicide bombing. Illegal(40%).  
 __Explosion__ : If a suicide bombing has been planned, the opponent gets 1000 damages.  
-__YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn.  
+__YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 __Root of Nuisance / Pudding__ : Abandons the fight.  
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
-__Perhaps__ : Does nothing for this turn...
+__Perhaps__ : Only Ultimate PPs can make something out of this move...  
 
 
 ## __EVENTS :__
