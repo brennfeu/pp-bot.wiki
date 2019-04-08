@@ -94,7 +94,7 @@ __Perhaps__ : Only Ultimate PPs can make something out of this move...
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
 
-Other moves have 1% chance to play each turn. Only one event can occur per turn.
+Other events have 1% chance to play each turn. Only one event can occur per turn.
 
 __PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal moves can now be used freely but the judge will still see you if you use unavailable moves.  
