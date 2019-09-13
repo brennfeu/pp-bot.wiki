@@ -36,8 +36,8 @@ When a STR value is at 0 or below, it means you lost !
 
 ### __COMMON MOVES :__
 
-__Punching PP__ : Inflicts 10 + this.STR damages.  
-__Punching PP Really Hard__ : Inflicts 20 + this.STR damages. -10 DEX for this turn.  
+__Punching PP__ : Inflicts 10 + this.STR damages/10.  
+__Punching PP Really Hard__ : Inflicts 20 + this.STR damages/10. -10 DEX for this turn.  
 __Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.  
 __Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
