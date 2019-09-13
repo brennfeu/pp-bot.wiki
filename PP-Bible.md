@@ -109,5 +109,5 @@ __Ascension__ : Someone accidentaly plays Ascend on his phone and both players b
 To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
 Commands :  
 __duel @someone__ : start a duel against the tagged person.  
-__style__ : allows you to change your PP fighting style.  
+__custom__ : allows you to change your PP fighting style.  
 __help__ : gets help.  
