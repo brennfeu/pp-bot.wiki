@@ -95,88 +95,88 @@ __Perhaps__ : Only Ultimate PPs can make something out of this move...
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your God bless you with.  
 
 ### __Does Not Compute :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __Dr. Phil :__
-Regular move : Perhaps is the only available move.  
-Special move : The Opponent skips his next turn.  
+__Regular move :__ Perhaps is the only available move.  
+__Special move :__ The Opponent skips his next turn.  
 
 
 ### __LeprePruds :__
-Regular move : Gets 50% chance not to get caught by the arbitartor for next turn, removes bad luck.  
-Special move : If negative DEX, get DEX = 0, then get +20 DEX.  
+__Regular move :__ Gets 50% chance not to get caught by the arbitartor for next turn, removes bad luck.  
+__Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
 
 ### __Dickehead Pudding :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __Hello There Puds :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __DickDickSon666 :__
-Regular move : Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
-Special move : BigSatan is the only available move.  
+__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
+__Special move :__ BigSatan is the only available move.  
 
 
 ### __FemPuds :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __Fabulous Toast Man :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __Brenn :__
-Regular move : Add 5 hemorragy damages to the opponent.  
-Special move : All stats have 50% chance being exchanged.  
+__Regular move :__ Add 5 hemorragy damages to the opponent.  
+__Special move :__ All stats have 50% chance being exchanged.  
 
 
 ### __Fabio :__
-Regular move : Heals 50*[number of turns] STR.  
-Special move : For 5 turns, each fighter chose his opponent's move.  
+__Regular move :__ Heals 50*[number of turns] STR.  
+__Special move :__ For 5 turns, each fighter chose his opponent's move.  
 
 
 ### __Country Music Brenn :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __Does Not Compute :__
-Regular move :   
-Special move :   
+__Regular move :__   
+__Special move :__   
 
 
 ### __Espinoza :__
-Regular move : Get +10 DEX.  
-Special move : Skip player turn and forces them to use to use a random move.  
+__Regular move :__ Get +10 DEX.  
+__Special move :__ Skip player turn and forces them to use to use a random move.  
 
 
 ### __700IQ :__
-Regular move : Play a random move.  
-Special move : Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
+__Regular move :__ Play a random move.  
+__Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 
 ### __UREGonnaGetRAPED :__
-Regular move : Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
-Special move : Both fighters gets a boner. Inflicts STR/2 damages.  
+__Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
+__Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
 
 ### __STFU Isaac :__
-Regular move : Forces a random person from the server to use the Save move.  
-Special move : The opponent's illegal moves will always get caught.  
+__Regular move :__ Forces a random person from the server to use the Save move.  
+__Special move :__ The opponent's illegal moves will always get caught.  
 
 
 ### __The Man Who made a Monster :__
-Regular move : Heals 3 STR each turns. Effect stacks.  
-Special move : Next turn, uses the Tank move.  
+__Regular move :__ Heals 3 STR each turns. Effect stacks.  
+__Special move :__ Next turn, uses the Tank move.  
 
 
 ## __EVENTS :__
