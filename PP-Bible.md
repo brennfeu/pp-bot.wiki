@@ -90,6 +90,95 @@ __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for th
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 
 
+## __PRIEST MOVES :__
+
+Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your God bless you with.  
+
+### __Does Not Compute :__
+Regular move :   
+Special move :   
+
+
+### __Dr. Phil :__
+Regular move : Perhaps is the only available move.  
+Special move : The Opponent skips his next turn.  
+
+
+### __LeprePruds :__
+Regular move : Gets 50% chance not to get caught by the arbitartor for next turn, removes bad luck.  
+Special move : If negative DEX, get DEX = 0, then get +20 DEX.  
+
+
+### __Dickehead Pudding :__
+Regular move :   
+Special move :   
+
+
+### __Hello There Puds :__
+Regular move :   
+Special move :   
+
+
+### __DickDickSon666 :__
+Regular move : Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
+Special move : BigSatan is the only available move.  
+
+
+### __FemPuds :__
+Regular move :   
+Special move :   
+
+
+### __Fabulous Toast Man :__
+Regular move :   
+Special move :   
+
+
+### __Brenn :__
+Regular move : Add 5 hemorragy damages to the opponent.  
+Special move : All stats have 50% chance being exchanged.  
+
+
+### __Fabio :__
+Regular move : Heals 50*[number of turns] STR.  
+Special move : For 5 turns, each fighter chose his opponent's move.  
+
+
+### __Country Music Brenn :__
+Regular move :   
+Special move :   
+
+
+### __Does Not Compute :__
+Regular move :   
+Special move :   
+
+
+### __Espinoza :__
+Regular move : Get +10 DEX.  
+Special move : Skip player turn and forces them to use to use a random move.  
+
+
+### __700IQ :__
+Regular move : Play a random move.  
+Special move : Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
+
+
+### __UREGonnaGetRAPED :__
+Regular move : Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
+Special move : Both fighters gets a boner. Inflicts STR/2 damages.  
+
+
+### __STFU Isaac :__
+Regular move : Forces a random person from the server to use the Save move.  
+Special move : The opponent's illegal moves will always get caught.  
+
+
+### __The Man Who made a Monster :__
+Regular move : Heals 3 STR each turns. Effect stacks.  
+Special move : Next turn, uses the Tank move.  
+
+
 ## __EVENTS :__
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
@@ -103,6 +192,9 @@ __Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order 
 __Blood Moon__: If someone dies this turn, STR automatically stays at 1 but the remaining damages goes in the DEX.  
 __Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.
+__Gods Birthday Gift (10% chance) :__ Gives a regular priest move charge to both fighters.  
+__Gods Christmas Gift (2% chance) :__ Gives a special priest move charge to both fighters.  
+
 
 ## __COMMANDS :__
 
