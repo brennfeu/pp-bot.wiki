@@ -100,7 +100,7 @@ __Special move :__
 
 
 ### __Dr. Phil :__
-__Regular move :__ Perhaps is the only available move.  
+__Regular move :__ Perhaps is the only available move for next turn.  
 __Special move :__ The Opponent skips his next turn.  
 
 
@@ -121,7 +121,7 @@ __Special move :__
 
 ### __DickDickSon666 :__
 __Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
-__Special move :__ BigSatan is the only available move.  
+__Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
 
 ### __FemPuds :__
