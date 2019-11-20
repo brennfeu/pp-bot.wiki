@@ -109,7 +109,7 @@ __Regular move :__ Gets 50% chance not to get caught by the arbitartor for next 
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
 
-### __Dickehead Pudding :__
+### __Dickhead Pudding :__
 __Regular move :__   
 __Special move :__   
 
