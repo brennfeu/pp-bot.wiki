@@ -125,8 +125,8 @@ __Special move :__ BigSatan is the only available move until its 1/4 chance to s
 
 
 ### __Jew :__
-__Regular move :__   
-__Special move :__   
+__Regular move :__ Steals 2*[number of turns] DEX from the opponent.  
+__Special move :__ Gets a new Special Charge.  
 
 
 ### __Fabulous Toast Man :__
