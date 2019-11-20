@@ -146,12 +146,7 @@ __Special move :__ For 5 turns, each fighter chose his opponent's move.
 
 ### __Country Music Brenn :__
 __Regular move :__ The Opponents get an Hockey Puck PP.  
-__Special move :__ The Pig buff gets 50 times more efficient.  
-
-
-### __Does Not Compute :__
-__Regular move :__   
-__Special move :__   
+__Special move :__ The Pig buff gets 50 times more efficient.   
 
 
 ### __Espinoza :__
