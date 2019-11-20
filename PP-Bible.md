@@ -124,7 +124,7 @@ __Regular move :__ Forces all the TruffleHistorian / YES move to target the figh
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
 
-### __FemPuds :__
+### __Jew :__
 __Regular move :__   
 __Special move :__   
 
