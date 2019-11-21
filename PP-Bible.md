@@ -27,7 +27,6 @@ Each attack has a specific action, and only 5 are allowed for 1 turn. You can tr
 There are also events that may occur.  
 When a STR value is at 0 or below, it means you lost !  
 
-
 ## __ATTACKS :__
 
 "_this.STR_" means the STR value of the fighter using the move.  
@@ -88,7 +87,6 @@ __Root of Nuisance / Pudding__ : Abandons the fight.
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
-
 
 ## __PRIEST MOVES :__
 
@@ -173,6 +171,10 @@ __Special move :__ The opponent's illegal moves will always get caught.
 __Regular move :__ Heals 3 STR each turns. Effect stacks.  
 __Special move :__ Next turn, uses the Tank move.  
 
+## __PRIEST COMBOS :__
+
+### __Unholy Pudding Trinity :__
+Hello There Puds + DickHead Pudding + DickDickSon666 = Grants 10 STR per turn.  
 
 ## __EVENTS :__
 
