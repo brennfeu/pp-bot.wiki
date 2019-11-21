@@ -130,7 +130,7 @@ __Special move :__ Gets a new Special Charge.
 
 
 ### __Fabulous Toast Man :__
-__Regular move :__   
+__Regular move :__ If possible, gets a random new god that's not already in the movepool.  
 __Special move :__   
 
 
