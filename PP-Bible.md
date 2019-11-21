@@ -110,8 +110,8 @@ __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.
 
 
 ### __Dickhead Pudding :__
-__Regular move :__   
-__Special move :__   
+__Regular move :__ Has 1% chance to auto-win.  
+__Special move :__ Has 10% chance to auto-win.  
 
 
 ### __Hello There Puds :__
