@@ -131,7 +131,7 @@ __Special move :__ Gets a new Special Charge.
 
 ### __Fabulous Toast Man :__
 __Regular move :__ If possible, gets a random new god that's not already in the movepool.  
-__Special move :__   
+__Special move :__ Deals this.STR*[number of gods]/10 damages.  
 
 
 ### __Brenn :__
