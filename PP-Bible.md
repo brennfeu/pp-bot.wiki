@@ -174,7 +174,7 @@ __Special move :__ Next turn, uses the Tank move.
 ## __PRIEST COMBOS :__
 
 ### __Unholy Pudding Trinity :__
-Hello There Puds + DickHead Pudding + DickDickSon666 = Grants 10 STR per turn.  
+HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
 
 ## __EVENTS :__
 
