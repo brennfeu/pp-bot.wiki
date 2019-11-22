@@ -1,7 +1,7 @@
 # PP Arbitrator
 
 Invite Link : https://discordapp.com/oauth2/authorize?&client_id=535822887114768405&scope=bot  
-Discord bot originally made for a Broforce discord server. Link to the PP discord server : https://discord.gg/BsYfmjG
+Discord bot originally made for a Broforce community discord server. Link to the (more-or-less) newly created PP Punch discord server : https://discord.gg/BsYfmjG
 
 
 ## __BASE STATS :__
