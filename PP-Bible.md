@@ -187,6 +187,12 @@ Espinoza + UREGonnaGetRaped + STFUIsaac = Uses the Bronan Slam move freely every
 ### __Paradox Effect :__
 Hitler + Jew = Gets 10% chance to change the current move by a random legal move.  
 
+### __Garbage Music :__
+Brenn + Country Music Brenn = The opponent gets +1 hemorragy per turn.  
+
+### __Therapy :__
+STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages.  
+
 ## __EVENTS :__
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
