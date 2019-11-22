@@ -69,7 +69,7 @@ __Red Pill__ : Gets +5 STR and +3 DEX.
 __Bronan Slam__ : Builds up 20 damages bonus for the next attack.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
-__Pig__ : Gives you the Hog Squeezer tag, which gives you +2 STR per turn.  
+__Pig__ : Gives you 2 STR per turn. Stackable.  
 __Doom Reverse / Mook Grenade__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
 __SawBlade__ : +5 hemoragy on the opponent.  
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
@@ -180,6 +180,12 @@ __Special move :__ The opponent uses the RootOfNuisance move if he is a jew prie
 
 ### __Unholy Pudding Trinity :__
 HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
+
+### __A Sad Story :__
+Espinoza + UREGonnaGetRaped + STFUIsaac = Uses the Bronan Slam move freely every turn.  
+
+### __Paradox Effect :__
+Hitler + Jew = Gets 10% chance to change the current move by a random legal move.  
 
 ## __EVENTS :__
 
