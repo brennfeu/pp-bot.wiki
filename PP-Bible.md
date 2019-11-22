@@ -199,7 +199,7 @@ STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damag
 ### __Too powerful and too smart :__
 700IQ + The Man who Made a Monster = Swap DEX every turn.  
 
-### __Yaoi:__
+### __Yaoi :__
 Fabio + Fabulous Toast Man = Every other turn, heals and damages are reversed.  
 
 ## __EVENTS :__
