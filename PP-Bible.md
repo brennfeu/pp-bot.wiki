@@ -171,6 +171,11 @@ __Special move :__ The opponent's illegal moves will always get caught.
 __Regular move :__ Heals 3 STR each turns. Effect stacks.  
 __Special move :__ Next turn, uses the Tank move.  
 
+
+### __Hitler :__
+__Regular move :__ Jew priests are now illegal (1%).  
+__Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
+
 ## __PRIEST COMBOS :__
 
 ### __Unholy Pudding Trinity :__
