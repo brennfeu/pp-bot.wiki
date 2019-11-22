@@ -199,6 +199,9 @@ STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damag
 ### __Too powerful and too smart :__
 700IQ + The Man who Made a Monster = Swap DEX every turn.  
 
+### __Yaoi:__
+Fabio + Fabulous Toast Man = Every other turn, heals and damages are reversed.  
+
 ## __EVENTS :__
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
