@@ -191,7 +191,13 @@ Hitler + Jew = Gets 10% chance to change the current move by a random legal move
 Brenn + Country Music Brenn = The opponent gets +1 hemorragy per turn.  
 
 ### __Therapy :__
-STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages.  
+STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages. 
+
+### __Super Predator :__
+700IQ + Espinoza = +10 DEX.  
+
+### __Too powerful and too smart :__
+700IQ + The Man who Made a Monster = Swap DEX every turn.  
 
 ## __EVENTS :__
 
