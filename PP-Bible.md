@@ -113,8 +113,8 @@ __Special move :__ Has 10% chance to auto-win.
 
 
 ### __Hello There Puds :__
-__Regular move :__   
-__Special move :__   
+__Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 damages.  
+__Special move :__ Revert your own natural DEX and STR.  
 
 
 ### __DickDickSon666 :__
