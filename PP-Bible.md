@@ -103,7 +103,7 @@ __Special move :__ The Opponent skips his next turn.
 
 
 ### __LeprePruds :__
-__Regular move :__ Gets 50% chance not to get caught by the arbitartor for next turn, removes bad luck.  
+__Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
 
