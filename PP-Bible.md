@@ -88,6 +88,16 @@ __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 
+### __ANIMATED MOVES :__
+These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count.  
+__Singular Explosion__ :   ???  
+__Boom Loop__ : All damages has 90% chance being cancelled.  
+__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results.  
+__Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
+__Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
+__Cageless__ : Grants an extra life. When used, the characted is reset.  
+__Triggered__ : Transforms one god to Salt King. If the fighter only has Salt Kings, the fighter wins.  
+
 ## __PRIEST MOVES :__
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
