@@ -187,11 +187,12 @@ __Special move :__ Next turn, uses the Tank move.
 __Regular move :__ Jew priests are now illegal (1%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
 
+
 ### __Salt King :__
 __Regular move :__ Opponent's bleed damage are 10 times stronger.  
 __Special move :__ Steals half of DEX of the opponent.  
 
-## __PRIEST COMBOS :__
+## __PRIEST SYNERGIES :__
 
 ### __Unholy Pudding Trinity :__
 HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
