@@ -97,7 +97,7 @@ __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
-__Triggered__ : Transforms one god to Salt King. If the fighter only has Salt Kings, the fighter wins.  
+__Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
 ## __PRIEST MOVES :__
 
