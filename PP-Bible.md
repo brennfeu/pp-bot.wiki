@@ -91,7 +91,7 @@ __Perhaps__ : Only Ultimate PPs can make something out of this move...
 ### __ANIMATED MOVES :__
 These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count.  
   
-__Singular Explosion__ :   ???  
+__Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Boom Loop__ : All damages has 90% chance being cancelled.  
 __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results.  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
