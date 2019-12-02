@@ -216,7 +216,7 @@ STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damag
 700IQ + The Man who Made a Monster = Swap DEX every turn.  
 
 ### __Yaoi Fan :__
-Fabio + Fabulous Toast Man = Every other turn, heals and damages are reversed.  
+Fabio + Fabulous Toast Man = Has 10% chance having a gay turn.  
 
 ### __Salt Master :__
 Salt King + The Man who Made a Monster = Drinking salty tears also damages the opponent by the same amount.  
