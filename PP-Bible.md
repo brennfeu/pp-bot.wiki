@@ -90,7 +90,7 @@ __Perhaps__ : Only Ultimate PPs can make something out of this move...
 
 ## __PRIEST MOVES :__
 
-Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your God bless you with.  
+Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
 
 ### __Mongo :__
 __Regular move :__ Heals 50HP.  
