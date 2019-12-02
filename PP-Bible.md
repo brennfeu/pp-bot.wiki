@@ -209,6 +209,9 @@ Fabio + Fabulous Toast Man = Every other turn, heals and damages are reversed.
 ### __Salt Master :__
 Salt King + The Man who Made a Monster = Drinking salty tears also damages the opponent by the same amount.  
 
+### __Chad Team :__
+Salt King + Brenn = Cannot have a negative DEX.  
+
 ## __EVENTS :__
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
