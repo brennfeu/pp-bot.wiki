@@ -59,8 +59,8 @@ __Confused / Interrogation Point__ : Plays a random move.
 __High Five Emote__ : Hold the attack selection for the next turn.  
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed).  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed).  
-__Circumcised__ : Removes any status effect. Cannot be circumcised after that. +20 DEX for this turn.  
-__Overcircumcised__ : Gets immune to all status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
+__Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
+__Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
 __Turkey__ : Both players gets 100 STR, but they also explode in 10 turns. Eating again reset the clock.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%)  
