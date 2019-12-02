@@ -89,7 +89,7 @@ __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for th
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 
 ### __ANIMATED MOVES :__
-These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count.  
+These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count. You always get caught cheating these moves.  
   
 __Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Boom Loop__ : All damages has 90% chance being cancelled.  
@@ -184,7 +184,7 @@ __Special move :__ Next turn, uses the Tank move.
 
 
 ### __Hitler :__
-__Regular move :__ Jew priests are now illegal (1%).  
+__Regular move :__ Jew priests are now illegal (5%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
 
 
