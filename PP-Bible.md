@@ -75,7 +75,7 @@ __Pig__ : Gives you 2 STR per turn. Stackable.
 __Red Pill__ : Gets +5 STR and +3 DEX.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
 __Root of Nuisance / Pudding__ : Abandons the fight.  
-__Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. +10 DEX for this turn. 
+__Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. +10 DEX for this turn.  
 __Save / HoBro__ : Will reverse healing and damage for this and the next turn (even if move failed).  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __SawBlade__ : +5 hemoragy on the opponent.  
