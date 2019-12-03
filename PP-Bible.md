@@ -197,7 +197,7 @@ ___- Garbage Music :___
 __Brenn__ + __Country Music Brenn__ = The opponent gets +1 hemorragy per turn.  
 
 ___- Paradox :___  
-__Hitler__ + __Jew__ = Gets 10% chance to change the current move by a random legal move.  
+__Hitler__ + __Jew__ = Gets 10% chance to change the current move by the confused move.  
 
 ___- Salt Master :___  
 __Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damages the opponent by the same amount.  
