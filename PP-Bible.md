@@ -28,7 +28,7 @@ Each attack has a specific action, and only 5 are allowed for 1 turn. There are 
 When a STR value is at 0 or below, it means you lost !  
 
 ### __Cheats and illegal moves :__
-You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get disqualified (33%) or you get -10 STR and -10 DEX, and your move is cancelled.  
+You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get -10 STR and -10 DEX, and your move is cancelled. You have 10% chance being disqualified. 
 If you don't have a charge but try using a priest move, you have 50% (regular move) or 80% (special move) chance getting caught. You always get caught cheating animated moves.  
 You can't get caught if the arbitratory is blind.
 
@@ -109,12 +109,12 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
 
 ___- 700IQ :___  
-__Regular move :__ Play a random move.  
+__Regular move :__ Plays a random move.  
 __Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 ___- Brenn :___  
-__Regular move :__ Add 5 hemorragy damages to the opponent.  
-__Special move :__ All stats have 50% chance being exchanged.  
+__Regular move :__ Adds 5 hemorragy to the opponent.  
+__Special move :__ .  
 
 ___- Country Music Brenn :___  
 __Regular move :__ The Opponents get an Hockey Puck PP.  
