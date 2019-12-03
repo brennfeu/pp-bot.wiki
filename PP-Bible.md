@@ -182,7 +182,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 ### __Gods Synergies :__
 
 ___- A Sad Story :___  
-Espinoza + UREGonnaGetRaped + STFUIsaac = Uses the Bronan Slam move freely every turn.  
+__Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move freely every turn.  
 
 ___- Unholy Pudding Trinity :___  
 HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
