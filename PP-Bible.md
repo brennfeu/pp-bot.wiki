@@ -4,12 +4,12 @@ __Bot Invite Link :__ https://discordapp.com/oauth2/authorize?&client_id=5358228
 __Server Invite Link :__ https://discord.gg/BsYfmjG  
 This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
-## __Base Stats :__
+## ___Base Stats :___
 
 70 STR = HP  
 30 DEX
 
-## __Fighting Styles :__
+## ___Fighting Styles :___
 
 ___@Big PP :___ +10 STR, -5 DEX  
 ___@Fast PP :___ +5 DEX, -10 STR  
