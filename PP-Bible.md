@@ -20,8 +20,6 @@ __@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it
 
 ## __RULES :__
 
-### __GENERAL RULES :__
-
 Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
 Else, only the one with the higher result attack.  
 
