@@ -37,7 +37,7 @@ You can't get caught if the arbitratory is blind.
 "_opponent.STR_" means the STR value of the opponent of the fighter using the move.  
 "_Illegal(X%)_" means that the move is illegal and the judge has X% chance to disqualify you.
 
-### __COMMON MOVES :__
+### __Common Moves :__
 
 __Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
@@ -45,7 +45,7 @@ __Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.
 __Punching PP__ : Inflicts 10 + this.STR damages/10.  
 __Punching PP Really Hard__ : Inflicts 20 + this.STR damages/10. -10 DEX for this turn.  
 
-### __OTHER MOVES :__
+### __Other Moves :__
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed).  
@@ -92,7 +92,7 @@ __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he wil
 __Turkey__ : Both players gets 100 STR, but they also explode in 10 turns. Eating again reset the clock. Removes circumcision and makes overcircumcision into circumcision. 
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 
-### __ANIMATED MOVES :__
+### __Animated Moves :__
 These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count. You always get caught cheating these moves.  
   
 __Boom Loop__ : All damages has 90% chance being cancelled for 7 turns.  
@@ -103,7 +103,7 @@ __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisanc
 __Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
-### __PRIEST MOVES :__
+### __Priest Moves :__
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
 
@@ -179,36 +179,36 @@ ___- UREGonnaGetRAPED :___
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
-## __PRIEST SYNERGIES :__
+### __Gods Synergies :__
 
-### __A Sad Story :__
+___- A Sad Story :___  
 Espinoza + UREGonnaGetRaped + STFUIsaac = Uses the Bronan Slam move freely every turn.  
 
-### __Unholy Pudding Trinity :__
+___- Unholy Pudding Trinity :___  
 HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
 
-### __Chad Team :__
+___- Chad Team :___  
 Salt King + Brenn = Cannot have a negative DEX.  
 
-### __Garbage Music :__
+___- Garbage Music :___  
 Brenn + Country Music Brenn = The opponent gets +1 hemorragy per turn.  
 
-### __Paradox :__
+___- Paradox :___  
 Hitler + Jew = Gets 10% chance to change the current move by a random legal move.  
 
-### __Salt Master :__
+___- Salt Master :___  
 Salt King + The Man who Made a Monster = Drinking salty tears also damages the opponent by the same amount.  
 
-### __Super Predator :__
+___- Super Predator :___  
 700IQ + Espinoza = +10 DEX.  
 
-### __Therapy :__
+___- Therapy :___  
 STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages.  
 
-### __Too powerful and too smart :__
+___- Too powerful and too smart :___  
 700IQ + The Man who Made a Monster = Swap DEX every turn.  
 
-### __Yaoi Fan :__
+___- Yaoi Fan :___  
 Fabio + Fabulous Toast Man = Has 10% chance having a gay turn.  
 
 ## __EVENTS :__
