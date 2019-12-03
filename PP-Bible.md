@@ -182,7 +182,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 ___- D.I.C.K.___ _(King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge.  
-__Special move :__ Get all other gods.  
+__Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
 
 ### __Gods Synergies :__
 
