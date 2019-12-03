@@ -17,7 +17,7 @@ ___@Drunken PP :___ -15 DEX, 1/2 chance to be immune to pain and get no damage
 ___@Alien PP :___ -10 STR, +1 hemoragy on opponent when attacked  
 ___@Hockey Puck PP___ : -45 STR, -45 DEX ha ha ha you asked for it  
 
-## __Rules :__
+## ___Rules :___
 
 Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
 Else, only the one with the higher result attack.  
