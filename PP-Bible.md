@@ -15,8 +15,8 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 __@Big PP__ : +10 STR, -5 DEX  
 __@Fast PP__ : +5 DEX, -10 STR  
 __@Drunken PP__ : -15 DEX, 1/2 chance to be immune to pain and get no damage  
-__@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 __@Alien PP__ : -10 STR, +1 hemoragy on opponent when attacked  
+__@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
 ## __RULES :__
 
@@ -103,61 +103,61 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
 
-### __Mongo :__
-__Regular move :__ Heals 50HP.  
-__Special move :__ Can't get disqualified for cheats while having 100STR or more.  
-
-### __Dr. Phil :__
-__Regular move :__ Perhaps is the only available move for next turn.  
-__Special move :__ The Opponent skips his next turn.  
-
-### __LeprePruds :__
-__Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
-__Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
-
-### __Dickhead Pudding :__
-__Regular move :__ Has 1% chance to auto-win.  
-__Special move :__ Has 10% chance to auto-win.  
-
-### __Hello There Puds :__
-__Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 damages.  
-__Special move :__ Revert your own natural DEX and STR.  
-
-### __DickDickSon666 :__
-__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
-__Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
-
-### __Jew :__
-__Regular move :__ Steals 2*[number of turns] DEX from the opponent.  
-__Special move :__ Gets a new Special Charge.  
-
-### __Fabulous Toast Man :__
-__Regular move :__ If possible, gets a random new god that's not already in the movepool.  
-__Special move :__ Deals this.STR*[number of gods]/10 damages.  
+### __700IQ :__
+__Regular move :__ Play a random move.  
+__Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 ### __Brenn :__
 __Regular move :__ Add 5 hemorragy damages to the opponent.  
 __Special move :__ All stats have 50% chance being exchanged.  
 
-### __Fabio :__
-__Regular move :__ Heals 50*[number of turns] STR.  
-__Special move :__ For 5 turns, each fighter chose his opponent's move.  
-
 ### __Country Music Brenn :__
 __Regular move :__ The Opponents get an Hockey Puck PP.  
 __Special move :__ The Pig buff gets 50 times more efficient.   
+
+### __DickDickSon666 :__
+__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
+__Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
+
+### __Dickhead Pudding :__
+__Regular move :__ Has 1% chance to auto-win.  
+__Special move :__ Has 10% chance to auto-win.  
+
+### __Dr. Phil :__
+__Regular move :__ Perhaps is the only available move for next turn.  
+__Special move :__ The Opponent skips his next turn.  
 
 ### __Espinoza :__
 __Regular move :__ Get +10 DEX.  
 __Special move :__ Skip player turn and forces them to use to use a random move.  
 
-### __700IQ :__
-__Regular move :__ Play a random move.  
-__Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
+### __Fabio :__
+__Regular move :__ Heals 50*[number of turns] STR.  
+__Special move :__ For 5 turns, each fighter chose his opponent's move.  
 
-### __UREGonnaGetRAPED :__
-__Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
-__Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
+### __Fabulous Toast Man :__
+__Regular move :__ If possible, gets a random new god that's not already in the movepool.  
+__Special move :__ Deals this.STR*[number of gods]/10 damages.  
+
+### __Hello There Puds :__
+__Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 damages.  
+__Special move :__ Revert your own natural DEX and STR.  
+
+### __Jew :__
+__Regular move :__ Steals 2*[number of turns] DEX from the opponent.  
+__Special move :__ Gets a new Special Charge.  
+
+### __LeprePruds :__
+__Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
+__Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
+
+### __Mongo :__
+__Regular move :__ Heals 50HP.  
+__Special move :__ Can't get disqualified for cheats while having 100STR or more.  
+
+### __Salt King :__
+__Regular move :__ Opponent's bleed damage are 10 times stronger.  
+__Special move :__ Steals half of DEX of the opponent.  
 
 ### __STFU Isaac :__
 __Regular move :__ Forces a random person from the server to use the Save move.  
@@ -167,13 +167,13 @@ __Special move :__ The opponent's illegal moves will always get caught.
 __Regular move :__ Heals 3 STR each turns. Effect stacks.  
 __Special move :__ Next turn, uses the Tank move.  
 
+### __UREGonnaGetRAPED :__
+__Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
+__Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
+
 ### __Hitler :__
 __Regular move :__ Jew priests are now illegal (5%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
-
-### __Salt King :__
-__Regular move :__ Opponent's bleed damage are 10 times stronger.  
-__Special move :__ Steals half of DEX of the opponent.  
 
 ## __PRIEST SYNERGIES :__
 
