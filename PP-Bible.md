@@ -115,63 +115,63 @@ ___- Country Music Brenn :___
 __Regular move :__ The Opponents get an Hockey Puck PP.  
 __Special move :__ The Pig buff gets 50 times more efficient.   
 
-___- DickDickSon666 :___
+___- DickDickSon666 :___  
 __Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
-___- Dickhead Pudding :___
+___- Dickhead Pudding :___  
 __Regular move :__ Has 1% chance to auto-win.  
 __Special move :__ Has 10% chance to auto-win.  
 
-___- Dr. Phil :___
+___- Dr. Phil :___  
 __Regular move :__ Perhaps is the only available move for next turn.  
 __Special move :__ The Opponent skips his next turn.  
 
-___- Espinoza :___
+___- Espinoza :___  
 __Regular move :__ Get +10 DEX.  
 __Special move :__ Skip player turn and forces them to use to use a random move.  
 
-___- Fabio :___
+___- Fabio :___  
 __Regular move :__ Heals 50*[number of turns] STR.  
 __Special move :__ For 5 turns, each fighter chose his opponent's move.  
 
-___- Fabulous Toast Man :___
+___- Fabulous Toast Man :___  
 __Regular move :__ If possible, gets a random new god that's not already in the movepool.  
 __Special move :__ Deals this.STR*[number of gods]/10 damages.  
 
-___- Hello There Puds :___
+___- Hello There Puds :___  
 __Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 damages.  
 __Special move :__ Revert your own natural DEX and STR.  
 
-___- Hitler :___
+___- Hitler :___  
 __Regular move :__ Jew priests are now illegal (5%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
 
-___- Jew :___
+___- Jew :___  
 __Regular move :__ Steals 2*[number of turns] DEX from the opponent.  
 __Special move :__ Gets a new Special Charge.  
 
-___- LeprePruds :___
+___- LeprePruds :___  
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
-___- Mongo :___
+___- Mongo :___  
 __Regular move :__ Heals 50HP.  
 __Special move :__ Can't get disqualified for cheats while having 100STR or more.  
 
-___- Salt King :___
+___- Salt King :___  
 __Regular move :__ Opponent's bleed damage are 10 times stronger.  
 __Special move :__ Steals half of DEX of the opponent.  
 
-___- STFU Isaac :___
+___- STFU Isaac :___  
 __Regular move :__ Forces a random person from the server to use the Save move.  
 __Special move :__ The opponent's illegal moves will always get caught.  
 
-___- The Man Who made a Monster :___
+___- The Man Who made a Monster :___  
 __Regular move :__ Heals 3 STR each turns. Effect stacks.  
 __Special move :__ Next turn, uses the Tank move.  
 
-___- UREGonnaGetRAPED :___
+___- UREGonnaGetRAPED :___  
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
