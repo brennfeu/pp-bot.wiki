@@ -81,7 +81,7 @@ __Red Pill__ : Gets +5 STR and +3 DEX.
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
 __Root of Nuisance / Pudding__ : Abandons the fight.  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. +10 DEX for this turn.  
-__Save / HoBro__ : Will reverse healing and damage for this and the next turn (even if move failed).  
+__Save / HoBro__ : Will reverse healing and damage for this turn (even if move failed).  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __SawBlade__ : +5 hemoragy on the opponent.  
 __Scout__ : Has 33% chance of getting +20DEX next turn (even if move failed).  
@@ -99,7 +99,7 @@ These moves can appear in the movepool during PP Armageddon. They can also very 
 __Boom Loop__ : All damages has 90% chance being cancelled for 7 turns.  
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
-__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results.  
+__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
