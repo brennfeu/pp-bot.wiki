@@ -185,7 +185,7 @@ ___- A Sad Story :___
 __Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move freely every turn.  
 
 ___- Unholy Pudding Trinity :___  
-__HelloThere Pud__s + __UREGonnaGetRaped__ + __DickDickSon666__ = Grants 10 STR per turn.  
+__HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Grants 10 STR per turn.  
 
 ___- Chad Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
