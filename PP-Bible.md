@@ -20,14 +20,20 @@ __@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it
 
 ## __RULES :__
 
+### __GENERAL RULES :__
+
 Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
 Else, only the one with the higher result attack.  
 
-Each attack has a specific action, and only 5 are allowed for 1 turn. You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get disqualified !  
-There are also events that may occur.  
+Each attack has a specific action, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
 When a STR value is at 0 or below, it means you lost !  
 
-## __ATTACKS :__
+### __Cheats and illegal moves :__
+You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get disqualified (33%) or you get -10 STR and -10 DEX, and your move is cancelled.  
+If you don't have a charge but try using a priest move, you have 50% (regular move) or 80% (special move) chance getting caught. You always get caught cheating animated moves.  
+You can't get caught if the arbitratory is blind.
+
+## __MOVES :__
 
 "_this.STR_" means the STR value of the fighter using the move.  
 "_opponent.STR_" means the STR value of the opponent of the fighter using the move.  
