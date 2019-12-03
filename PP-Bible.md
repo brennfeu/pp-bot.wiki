@@ -178,6 +178,10 @@ ___- UREGonnaGetRAPED :___
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
+___- D.I.C.K. :___ __(King of PP Punching)__  
+__Regular move :__ Gets a special charge.  
+__Special move :__ Get all other gods.  
+
 ### __Gods Synergies :__
 
 ___- A Sad Story :___  
