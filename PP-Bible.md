@@ -6,8 +6,8 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
 ## ___Base Stats :___
 
-70 STR = HP  
-30 DEX
+70 __STR__ = __HP__  
+30 __DEX__
 
 ## ___Fighting Styles :___
 
