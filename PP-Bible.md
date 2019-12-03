@@ -11,11 +11,11 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
 ## ___Fighting Styles :___
 
-___@Big PP :___ +10 STR, -5 DEX  
-___@Fast PP :___ +5 DEX, -10 STR  
-___@Drunken PP :___ -15 DEX, 1/2 chance to be immune to pain and get no damage  
-___@Alien PP :___ -10 STR, +1 hemoragy on opponent when attacked  
-___@Hockey Puck PP___ : -45 STR, -45 DEX ha ha ha you asked for it  
+__@Big PP :__ +10 STR, -5 DEX  
+__@Fast PP :__ +5 DEX, -10 STR  
+__@Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage  
+__@Alien PP :__ -10 STR, +1 hemoragy on opponent when attacked  
+__@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
 ## ___Rules :___
 
@@ -210,7 +210,7 @@ __700IQ__ + __The Man who Made a Monster__ = Swap DEX every turn.
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
 
-## __Events :__
+## ___Events :___
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
 
@@ -228,7 +228,7 @@ __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal move
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
 
 
-## __Commands :__
+## ___Commands :___
 
 To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
 Commands :  
