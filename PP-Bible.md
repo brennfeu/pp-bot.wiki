@@ -35,11 +35,11 @@ When a STR value is at 0 or below, it means you lost !
 
 ### __COMMON MOVES :__
 
-__Punching PP__ : Inflicts 10 + this.STR damages/10.  
-__Punching PP Really Hard__ : Inflicts 20 + this.STR damages/10. -10 DEX for this turn.  
-__Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.  
 __Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
+__Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.  
+__Punching PP__ : Inflicts 10 + this.STR damages/10.  
+__Punching PP Really Hard__ : Inflicts 20 + this.STR damages/10. -10 DEX for this turn.  
 
 ### __OTHER MOVES :__
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
@@ -91,12 +91,12 @@ __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random mov
 ### __ANIMATED MOVES :__
 These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count. You always get caught cheating these moves.  
   
-__Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Boom Loop__ : All damages has 90% chance being cancelled for 7 turns.  
-__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results.  
-__Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
+__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results.  
+__Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
+__Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
 ## __PRIEST MOVES :__
@@ -107,86 +107,69 @@ Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each
 __Regular move :__ Heals 50HP.  
 __Special move :__ Can't get disqualified for cheats while having 100STR or more.  
 
-
 ### __Dr. Phil :__
 __Regular move :__ Perhaps is the only available move for next turn.  
 __Special move :__ The Opponent skips his next turn.  
-
 
 ### __LeprePruds :__
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
-
 ### __Dickhead Pudding :__
 __Regular move :__ Has 1% chance to auto-win.  
 __Special move :__ Has 10% chance to auto-win.  
-
 
 ### __Hello There Puds :__
 __Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 damages.  
 __Special move :__ Revert your own natural DEX and STR.  
 
-
 ### __DickDickSon666 :__
 __Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
-
 
 ### __Jew :__
 __Regular move :__ Steals 2*[number of turns] DEX from the opponent.  
 __Special move :__ Gets a new Special Charge.  
 
-
 ### __Fabulous Toast Man :__
 __Regular move :__ If possible, gets a random new god that's not already in the movepool.  
 __Special move :__ Deals this.STR*[number of gods]/10 damages.  
-
 
 ### __Brenn :__
 __Regular move :__ Add 5 hemorragy damages to the opponent.  
 __Special move :__ All stats have 50% chance being exchanged.  
 
-
 ### __Fabio :__
 __Regular move :__ Heals 50*[number of turns] STR.  
 __Special move :__ For 5 turns, each fighter chose his opponent's move.  
-
 
 ### __Country Music Brenn :__
 __Regular move :__ The Opponents get an Hockey Puck PP.  
 __Special move :__ The Pig buff gets 50 times more efficient.   
 
-
 ### __Espinoza :__
 __Regular move :__ Get +10 DEX.  
 __Special move :__ Skip player turn and forces them to use to use a random move.  
-
 
 ### __700IQ :__
 __Regular move :__ Play a random move.  
 __Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
-
 ### __UREGonnaGetRAPED :__
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
-
 
 ### __STFU Isaac :__
 __Regular move :__ Forces a random person from the server to use the Save move.  
 __Special move :__ The opponent's illegal moves will always get caught.  
 
-
 ### __The Man Who made a Monster :__
 __Regular move :__ Heals 3 STR each turns. Effect stacks.  
 __Special move :__ Next turn, uses the Tank move.  
 
-
 ### __Hitler :__
 __Regular move :__ Jew priests are now illegal (5%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
-
 
 ### __Salt King :__
 __Regular move :__ Opponent's bleed damage are 10 times stronger.  
