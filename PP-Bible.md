@@ -4,13 +4,13 @@ __Bot Invite Link :__ https://discordapp.com/oauth2/authorize?&client_id=5358228
 __Server Invite Link :__ https://discord.gg/BsYfmjG  
 This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
-## __BASE STATS :__
+## __Base Stats :__
 
 70 STR = HP  
 30 DEX
 
 
-## __FIGHTING STYLES :__
+## __Fighting Styles :__
 
 __@Big PP__ : +10 STR, -5 DEX  
 __@Fast PP__ : +5 DEX, -10 STR  
@@ -18,7 +18,7 @@ __@Drunken PP__ : -15 DEX, 1/2 chance to be immune to pain and get no damage
 __@Alien PP__ : -10 STR, +1 hemoragy on opponent when attacked  
 __@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
-## __RULES :__
+## __Rules :__
 
 Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
 Else, only the one with the higher result attack.  
@@ -31,7 +31,7 @@ You can try to cheat by using another move not allowed for this turn, but you ha
 If you don't have a charge but try using a priest move, you have 50% (regular move) or 80% (special move) chance getting caught. You always get caught cheating animated moves.  
 You can't get caught if the arbitratory is blind.
 
-## __MOVES :__
+## __Moves :__
 
 "_this.STR_" means the STR value of the fighter using the move.  
 "_opponent.STR_" means the STR value of the opponent of the fighter using the move.  
@@ -211,7 +211,7 @@ __700IQ__ + __The Man who Made a Monster__ = Swap DEX every turn.
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
 
-## __EVENTS :__
+## __Events :__
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
 
@@ -229,7 +229,7 @@ __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal move
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
 
 
-## __COMMANDS :__
+## __Commands :__
 
 To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
 Commands :  
