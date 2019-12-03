@@ -239,5 +239,6 @@ __Sexual Confusion__ : PPs are now only able to use the confused move for this t
 To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
 Commands :  
 __duel @someone__ : start a duel against the tagged person.  
+__quit__ : abandons the battle.  
 __custom__ : allows you to change your PP fighting style and your gods.  
 __help__ : gets help.  
