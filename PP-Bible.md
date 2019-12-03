@@ -185,31 +185,31 @@ ___- A Sad Story :___
 __Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move freely every turn.  
 
 ___- Unholy Pudding Trinity :___  
-HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
+__HelloThere Pud__s + __UREGonnaGetRaped__ + __DickDickSon666__ = Grants 10 STR per turn.  
 
 ___- Chad Team :___  
-Salt King + Brenn = Cannot have a negative DEX.  
+__Salt King__ + __Brenn__ = Cannot have a negative DEX.  
 
 ___- Garbage Music :___  
-Brenn + Country Music Brenn = The opponent gets +1 hemorragy per turn.  
+__Brenn__ + __Country Music Brenn__ = The opponent gets +1 hemorragy per turn.  
 
 ___- Paradox :___  
-Hitler + Jew = Gets 10% chance to change the current move by a random legal move.  
+__Hitler__ + __Jew__ = Gets 10% chance to change the current move by a random legal move.  
 
 ___- Salt Master :___  
-Salt King + The Man who Made a Monster = Drinking salty tears also damages the opponent by the same amount.  
+__Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damages the opponent by the same amount.  
 
 ___- Super Predator :___  
-700IQ + Espinoza = +10 DEX.  
+__700IQ__ + __Espinoza__ = +10 DEX.  
 
 ___- Therapy :___  
-STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages.  
+__STFUIsaac__ + __Dr. Phil__ = Acid and hemorragy damages heals instead of dealing damages.  
 
 ___- Too powerful and too smart :___  
-700IQ + The Man who Made a Monster = Swap DEX every turn.  
+__700IQ__ + __The Man who Made a Monster__ = Swap DEX every turn.  
 
 ___- Yaoi Fan :___  
-Fabio + Fabulous Toast Man = Has 10% chance having a gay turn.  
+__Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
 
 ## __EVENTS :__
 
