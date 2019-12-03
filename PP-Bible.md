@@ -85,7 +85,7 @@ __Suicide Mook__ : Plans a suicide bombing. Illegal(40%).
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(70%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
-__Turkey__ : Both players gets 100 STR, but they also explode in 10 turns. Eating again reset the clock.  
+__Turkey__ : Both players gets 100 STR, but they also explode in 10 turns. Eating again reset the clock. Removes circumcision and makes overcircumcision into circumcision. 
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 
 ### __ANIMATED MOVES :__
