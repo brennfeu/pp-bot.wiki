@@ -177,23 +177,29 @@ __Special move :__ The opponent uses the RootOfNuisance move if he is a jew prie
 
 ## __PRIEST SYNERGIES :__
 
-### __Unholy Pudding Trinity :__
-HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
-
 ### __A Sad Story :__
 Espinoza + UREGonnaGetRaped + STFUIsaac = Uses the Bronan Slam move freely every turn.  
 
-### __Paradox Effect :__
-Hitler + Jew = Gets 10% chance to change the current move by a random legal move.  
+### __Unholy Pudding Trinity :__
+HelloThere Puds + UREGonnaGetRaped + DickDickSon666 = Grants 10 STR per turn.  
+
+### __Chad Team :__
+Salt King + Brenn = Cannot have a negative DEX.  
 
 ### __Garbage Music :__
 Brenn + Country Music Brenn = The opponent gets +1 hemorragy per turn.  
 
-### __Therapy :__
-STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages.  
+### __Paradox :__
+Hitler + Jew = Gets 10% chance to change the current move by a random legal move.  
+
+### __Salt Master :__
+Salt King + The Man who Made a Monster = Drinking salty tears also damages the opponent by the same amount.  
 
 ### __Super Predator :__
 700IQ + Espinoza = +10 DEX.  
+
+### __Therapy :__
+STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damages.  
 
 ### __Too powerful and too smart :__
 700IQ + The Man who Made a Monster = Swap DEX every turn.  
@@ -201,28 +207,22 @@ STFUIsaac + Dr. Phil = Acid and hemorragy damages heals instead of dealing damag
 ### __Yaoi Fan :__
 Fabio + Fabulous Toast Man = Has 10% chance having a gay turn.  
 
-### __Salt Master :__
-Salt King + The Man who Made a Monster = Drinking salty tears also damages the opponent by the same amount.  
-
-### __Chad Team :__
-Salt King + Brenn = Cannot have a negative DEX.  
-
 ## __EVENTS :__
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.
 
 Other events have 1% chance to play each turn. Only one event can occur per turn.
 
+__Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
+__Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
+__Blood Moon__: If someone dies this turn, STR automatically stays at 1 but the remaining damages goes in the DEX.  
+__Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every damage goes to his PP and he attacks randomly one fighter per turn. You both win if you beat him.  
+__Gods Birthday Gift (10% chance) :__ Gives a regular priest move charge to both fighters.  
+__Gods Christmas Gift (2% chance) :__ Gives a special priest move charge to both fighters.  
+__Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
 __PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal moves can now be used freely but the judge will still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
-__Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every damage goes to his PP and he attacks randomly one fighter per turn. You both win if you beat him.  
-__Blood Moon__: If someone dies this turn, STR automatically stays at 1 but the remaining damages goes in the DEX.  
-__Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
-__Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
-__Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
-__Gods Birthday Gift (10% chance) :__ Gives a regular priest move charge to both fighters.  
-__Gods Christmas Gift (2% chance) :__ Gives a special priest move charge to both fighters.  
 
 
 ## __COMMANDS :__
