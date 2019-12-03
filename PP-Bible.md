@@ -17,6 +17,8 @@ __@Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage
 __@Alien PP :__ -10 STR, +1 hemoragy on opponent when attacked  
 __@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
+Having them all grants the Ultimate PP status, which gives 50 STR and 50 DEX.
+
 ## ___Rules :___
 
 Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
