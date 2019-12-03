@@ -231,7 +231,6 @@ __PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now
 __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal moves can now be used freely but the judge will still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
 
-
 ## ___Commands :___
 
 To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
