@@ -11,11 +11,11 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
 ## ___Fighting Styles :___
 
-__@Big PP :__ +10 STR, -5 DEX  
-__@Fast PP :__ +5 DEX, -10 STR  
-__@Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage  
-__@Alien PP :__ -10 STR, +1 hemoragy on opponent when attacked  
-__@Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
+__Big PP :__ +10 STR, -5 DEX  
+__Fast PP :__ +5 DEX, -10 STR  
+__Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage  
+__Alien PP :__ -10 STR, +1 hemoragy on opponent when attacked  
+__Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
 Having them all grants the __Ultimate PP__ status, which gives 50 STR and 50 DEX.
 
