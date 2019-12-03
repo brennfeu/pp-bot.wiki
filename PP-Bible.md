@@ -165,7 +165,7 @@ __Regular move :__ Heals 50HP.
 __Special move :__ Can't get disqualified for cheats while having 100STR or more.  
 
 ___- Salt King :___  
-__Regular move :__ Opponent's bleed damage are 10 times stronger.  
+__Regular move :__ Opponent's bleed damage are 5 times stronger.  
 __Special move :__ Steals half of DEX of the opponent.  
 
 ___- STFU Isaac :___  
