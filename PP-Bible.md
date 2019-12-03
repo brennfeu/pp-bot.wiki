@@ -114,7 +114,7 @@ __Special move :__ Transforms one of the opponent's god to 700IQ. If the opponen
 
 ___- Brenn :___  
 __Regular move :__ Adds 5 hemorragy to the opponent.  
-__Special move :__ .  
+__Special move :__ Inflicts 100 damages and grants an extra-life to both players.  
 
 ___- Country Music Brenn :___  
 __Regular move :__ The Opponents get an Hockey Puck PP.  
