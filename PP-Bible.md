@@ -208,8 +208,8 @@ __700IQ__ + __Espinoza__ = +10 DEX.
 ___- Therapy :___  
 __STFUIsaac__ + __Dr. Phil__ = Acid and hemorragy damages heals instead of dealing damages.  
 
-___- Too powerful and too smart :___  
-__700IQ__ + __The Man who Made a Monster__ = Swap DEX every turn.  
+___- Too smart and too powerful :___  
+__700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
 
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
