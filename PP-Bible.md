@@ -52,7 +52,7 @@ __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
 __Brocketeer Dive__ : Inflicts 10 + this.STR damages. Opponent gets 0 DEX next turn. Illegal(15%).  
 __Bronan Slam__ : Builds up 20 damages bonus for the next attack.  
-__Bullet__ : Inflicts 20 + this.STR / 10 damages, both fighters get -20 DEX. 
+__Bullet__ : Inflicts 20 + this.STR / 10 damages, both fighters get -20 DEX.  
 __Chest Burst__ : Gives you a Big PP for the battle.   
 __Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __Confused / Interrogation Point__ : Plays a random move.  
