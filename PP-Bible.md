@@ -65,7 +65,7 @@ __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to b
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
 __High Five Emote__ : Hold the attack selection for the next turn.  
-__Kick__ :   Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(20%).  
+__Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(20%).  
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
 __Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
