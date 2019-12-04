@@ -63,7 +63,6 @@ __Circumcised__ : Removes any bad status effect. Cannot be circumcised after tha
 __Confused / Interrogation Point__ : Plays a random move.  
 __Dead Bro__ : Gives you a Fast PP for the battle.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages.  
-__Doom Reverse / Mook Grenade__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
 __Drinking 007__ : Gives you a Drunken PP for the battle.  
 __Explosion__ : If a suicide bombing has been planned, the opponent gets 1000 damages.  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
@@ -74,6 +73,7 @@ __Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(20
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
 __Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
+__Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
 __Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pig__ : Gives you 2 STR per turn. Stackable.  
