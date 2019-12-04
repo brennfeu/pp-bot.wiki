@@ -59,7 +59,6 @@ __Brocketeer Dive__ : Inflicts 10 + this.STR damages. Opponent gets 0 DEX next t
 __Bronan Slam__ : Builds up 20 damages bonus for the next attack.  
 __Bullet__ : Inflicts 20 + this.STR / 10 damages, both fighters get -20 DEX.  
 __Chest Burst__ : Gives you a Big PP for the battle.   
-__Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __Confused / Interrogation Point__ : Plays a random move.  
 __Dead Bro__ : Gives you a Fast PP for the battle.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages.  
@@ -73,6 +72,7 @@ __High Five Emote__ : Hold the attack selection for the next turn.
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
 __Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
+__Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
 __Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
