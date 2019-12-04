@@ -100,6 +100,7 @@ __Boom Loop__ : All damages are doubled for 7 turns.
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
+__Satan__ : Reset all stats to 1.  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
