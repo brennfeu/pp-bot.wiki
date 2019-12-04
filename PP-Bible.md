@@ -67,7 +67,7 @@ __Explosion__ : If a suicide bombing has been planned, the opponent gets 1000 da
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
-__HoBro__ : Will reverse healing and damage for this turn (even if move failed).  
+__HoBro__ : Will reverse healing and damage for this and next turn (even if move failed).  
 __High Five Emote__ : Hold the attack selection for the next turn.  
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
 __Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%).  
