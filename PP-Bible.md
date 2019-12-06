@@ -63,7 +63,7 @@ __Confused / Interrogation Point__ : Plays a random move.
 __Dead Bro__ : Gives you a Fast PP for the battle.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages.  
 __Drinking 007__ : Gives you a Drunken PP for the battle.  
-__Explosion__ : If a suicide bombing has been planned, the opponent gets 1000 damages.  
+__Explosion__ : If a suicide bombing has been planned, the opponent gets 5000 damages.  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
@@ -86,7 +86,7 @@ __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.
 __SawBlade__ : +5 hemoragy on the opponent.  
 __Scout__ : Has 33% chance of getting +20DEX next turn (even if move failed).  
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed).  
-__Suicide Mook__ : Plans a suicide bombing. Illegal(40%).  
+__Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(70%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
