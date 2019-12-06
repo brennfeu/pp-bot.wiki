@@ -13,7 +13,7 @@ Each move has specific actions, and only 5 are allowed for 1 turn. There are als
 When a STR value is at 0 or below, it means you lost !  
 
 ### __Cheats and illegal moves :__
-You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get -10 STR and -20 DEX, and your move is cancelled. You have 10% chance being disqualified.  
+You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get -10 STR and -20 DEX, and your move is cancelled. You have 10% chance being disqualified and automatically loses the fight.  
 If you don't have a charge but try using a priest move, you have 80% (regular move) or 95% (special move) chance getting caught. You always get caught cheating animated moves.  
 You can't get caught if the arbitratory is blind.
 
