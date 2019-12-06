@@ -36,7 +36,7 @@ Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
 
 "_this.STR_" means the STR value of the fighter using the move.  
 "_opponent.STR_" means the STR value of the opponent of the fighter using the move.  
-"_Illegal(X%)_" means that the move is illegal and the judge has X% chance to disqualify you.
+"_Illegal(X%)_" means that the move is illegal and the judge has X% chance to catch you.
 
 ### __Common Moves :__
 
