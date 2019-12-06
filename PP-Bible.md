@@ -50,7 +50,7 @@ __Punching PP Really Hard__ : Inflicts (20+this.STR)/10 damages. -10 DEX for thi
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed).  
-__Big Guy__ : Intimidates your opponent, he gets 0 DEX next turn. Has 33% chance of working even if the move failed. -5 DEX for this turn.  
+__Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if the move failed). -5 DEX for this turn.  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX for this turn.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
