@@ -4,6 +4,19 @@ __Bot Invite Link :__ https://discordapp.com/oauth2/authorize?&client_id=5358228
 __Server Invite Link :__ https://discord.gg/BsYfmjG  
 This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
+## ___Rules :___
+
+Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
+Else, only the one with the higher result attack.  
+
+Each attack has a specific action, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
+When a STR value is at 0 or below, it means you lost !  
+
+### __Cheats and illegal moves :__
+You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get -10 STR and -20 DEX, and your move is cancelled. You have 10% chance being disqualified.  
+If you don't have a charge but try using a priest move, you have 80% (regular move) or 95% (special move) chance getting caught. You always get caught cheating animated moves.  
+You can't get caught if the arbitratory is blind.
+
 ## ___Base Stats :___
 
 70 __STR__ = __HP__  
@@ -18,19 +31,6 @@ __Alien PP :__ -10 STR, +1 haemorrhage on opponent when attacked
 __Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
 Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
-
-## ___Rules :___
-
-Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
-Else, only the one with the higher result attack.  
-
-Each attack has a specific action, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
-When a STR value is at 0 or below, it means you lost !  
-
-### __Cheats and illegal moves :__
-You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught ! If you get caught cheating and/or using an illegal move, you get -10 STR and -20 DEX, and your move is cancelled. You have 10% chance being disqualified.  
-If you don't have a charge but try using a priest move, you have 80% (regular move) or 95% (special move) chance getting caught. You always get caught cheating animated moves.  
-You can't get caught if the arbitratory is blind.
 
 ## ___Moves :___
 
