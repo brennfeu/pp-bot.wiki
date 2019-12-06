@@ -102,7 +102,7 @@ __Cageless__ : Grants an extra life. When used, the characted is reset.
 __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
 __Satan__ : Reset all stats to 10 and remove all haemorrhage for both players.  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
-__Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 3 turns. Using the move again reset the clock.  
+__Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again reset the clock.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
 ### __Priest Moves :__
