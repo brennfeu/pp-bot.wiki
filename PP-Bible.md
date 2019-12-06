@@ -70,7 +70,7 @@ __Headless / Big Kidney Stone__ : Both players get 50 damages.
 __HoBro__ : Will reverse healing and damage for this and next turn (even if move failed).  
 __High Five Emote__ : Hold the attack selection for the next turn.  
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
-__Laughing Soul__ : Gives you 10 STR per moves your opponent missed. Illegal(20%).  
+__Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
