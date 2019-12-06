@@ -43,8 +43,8 @@ Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
 __Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
 __Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.  
-__Punching PP__ : Inflicts (10+this.STR)/10 damages.  
-__Punching PP Really Hard__ : Inflicts (20+this.STR)/10 damages. -10 DEX for this turn.  
+__Punching PP__ : Inflicts 10 + this.STR/10 damages.  
+__Punching PP Really Hard__ : Inflicts 20 this.STR/10 damages. -10 DEX for this turn.  
 
 ### __Other Moves :__
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
@@ -79,7 +79,7 @@ __Perhaps__ : Only Ultimate PPs can make something out of this move...
 __Pig__ : Gives you 2 STR per turn. Stackable.  
 __Red Pill__ : Gets +5 STR and +3 DEX.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
-__Root of Nuisance / Pudding__ : Abandons the fight.  
+__Root of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
 __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(20%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX for this turn.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
