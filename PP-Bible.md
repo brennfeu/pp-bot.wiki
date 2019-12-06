@@ -14,7 +14,7 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 __Big PP :__ +10 STR, -5 DEX  
 __Fast PP :__ +5 DEX, -10 STR  
 __Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage  
-__Alien PP :__ -10 STR, +1 hemoragy on opponent when attacked  
+__Alien PP :__ -10 STR, +1 haemorrhage on opponent when attacked  
 __Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
 
 Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
@@ -83,7 +83,7 @@ __Root of Nuisance / Pudding__ : Abandons the fight.
 __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(20%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX for this turn.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
-__SawBlade__ : +5 hemoragy on the opponent.  
+__SawBlade__ : +5 haemorrhage on the opponent.  
 __Scout__ : Has 33% chance of getting +20DEX next turn (even if move failed).  
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed).  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
@@ -100,7 +100,7 @@ __Boom Loop__ : All damages are doubled for 7 turns.
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
-__Satan__ : Reset all stats to 1 and remove all hemorragy for both players.  
+__Satan__ : Reset all stats to 1 and remove all haemorrhage for both players.  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflict the needed amount of damage for both players to have 10STR.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
@@ -114,7 +114,7 @@ __Regular move :__ Plays a random move.
 __Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 ___- Brenn :___  
-__Regular move :__ Adds 5 hemorragy to the opponent.  
+__Regular move :__ Adds 5 haemorrhage to the opponent.  
 __Special move :__ Inflicts 100 damages and grants an extra-life to both players.  
 
 ___- Country Music Brenn :___  
@@ -198,7 +198,7 @@ ___- Chad Team :___
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
 
 ___- Garbage Music :___  
-__Brenn__ + __Country Music Brenn__ = The opponent gets +1 hemorragy per turn.  
+__Brenn__ + __Country Music Brenn__ = The opponent gets +1 haemorrhage per turn.  
 
 ___- Paradox :___  
 __Hitler__ + __Jew__ = Gets 10% chance to change the current move by the confused move.  
@@ -210,7 +210,7 @@ ___- Super Predator :___
 __700IQ__ + __Espinoza__ = +10 DEX.  
 
 ___- Therapy :___  
-__STFUIsaac__ + __Dr. Phil__ = Acid and hemorragy damages heals instead of dealing damages.  
+__STFUIsaac__ + __Dr. Phil__ = Acid and haemorrhage damages heals instead of dealing damages.  
 
 ___- Too smart and too powerful :___  
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
