@@ -17,12 +17,12 @@ You can try to cheat by using another move not allowed for this turn, but you ha
 If you don't have a charge but try using a priest move, you have 80% (regular move) or 95% (special move) chance getting caught. You always get caught cheating animated moves.  
 You can't get caught if the arbitratory is blind.
 
-## ___Base Stats :___
+## ___Stats :___
 
 70 __STR__ = __HP__  
 30 __DEX__
 
-## ___Fighting Styles :___
+### __Fighting Styles :__
 
 __Big PP :__ +10 STR, -5 DEX  
 __Fast PP :__ +5 DEX, -10 STR  
