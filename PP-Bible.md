@@ -182,9 +182,9 @@ __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.D
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
 ___- D.I.C.K.___ _(King of PP Punching)_ ___:___  
-__Regular move :__ Gets a special charge.  
+__Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
-___Special Effects :___ Using priest moves without the required charge kills you. You can't have other gods if you have D.I.C.K. and the only way to get it is to kill the Moon Lord.
+___Special Effects :___ Using priest moves without the required charge kills you. You can have 3 other gods along with D.I.C.K.. You can remove it by using the custom command.
 
 ### __Gods Synergies :__
 
