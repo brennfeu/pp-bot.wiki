@@ -44,7 +44,7 @@ __Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.
 __High Five__ : If both fighters use this move, they both win.  
 __Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
-__Punching PP Really Hard__ : Inflicts 20 this.STR/10 damages. -10 DEX for this turn.  
+__Punching PP Really Hard__ : Inflicts 20 + this.STR/10 damages. -10 DEX for this turn.  
 
 ### __Other Moves :__
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
