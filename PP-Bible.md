@@ -24,11 +24,11 @@ You can't get caught if the arbitratory is blind.
 
 ### __Fighting Styles :__
 
-__Big PP :__ +10 STR, -5 DEX  
-__Fast PP :__ +5 DEX, -10 STR  
-__Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage  
-__Alien PP :__ -10 STR, +1 haemorrhage on opponent when attacked  
-__Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it  
+__Big PP :__ +10 STR, -5 DEX.  
+__Fast PP :__ +5 DEX, -10 STR.  
+__Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage.  
+__Alien PP :__ -10 STR, +1 haemorrhage on opponent when attacked.  
+__Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it !  
 
 Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
 
