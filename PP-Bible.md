@@ -179,7 +179,7 @@ __Special move :__ The opponent's illegal moves will always get caught.
 
 ___- The Man Who made a Monster :___  
 __Regular move :__ Heals 3 STR each turns. Effect stacks.  
-__Special move :__ Next turn, uses the Tank move.  
+__Special move :__ In 3 turns, uses the Tank move.  
 
 ___- UREGonnaGetRAPED :___  
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
