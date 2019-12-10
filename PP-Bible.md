@@ -121,6 +121,10 @@ ___- Country Music Brenn :___
 __Regular move :__ The Opponents get an Hockey Puck PP.  
 __Special move :__ The Pig buff gets 50 times more efficient.   
 
+___- Chad Brenn :___  
+__Regular move :__ Allows to always plays selected moves, no matter the DEX result.  
+__Special move :__ Gets the best stats out of the 2 fighters.  
+
 ___- DickDickSon666 :___  
 __Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
