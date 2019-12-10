@@ -195,8 +195,11 @@ ___Special Effects :___ Using priest moves without the required charge kills you
 ___- A Sad Story :___  
 __Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move freely every turn.  
 
+___- Holy Brenn Trinity :___  
+__Brenn__ + __Chad Brenn__ + __Country Music Brenn__ = Grants 10 STR per turn.  
+
 ___- Unholy Pudding Trinity :___  
-__HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Grants 10 STR per turn.  
+__HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Inflict 10 damages to the opponent every turn.  
 
 ___- Chad Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
