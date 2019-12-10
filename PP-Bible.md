@@ -243,6 +243,7 @@ __PP Blessing__ : Every fighter gets every god (except D.I.C.K.) and every fight
 __PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal moves can now be used freely but the judge will still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
+__Tragedy__ : Skips a turn.  
 
 ## ___Commands :___
 
