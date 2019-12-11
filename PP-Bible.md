@@ -6,7 +6,7 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
 ## ___Rules :___
 
-Each turn, each figher selects an attack. There is DEX roll = D50+DEX. If the results are the same +-10, both people attack.  
+Each turn, each figher selects an attack. There is DEX roll : DEX+[0-50]. If the results are the same +-10, both fighters attack.  
 Else, only the one with the higher result attack.  
 
 Each move has specific actions, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
