@@ -252,7 +252,7 @@ __Tragedy__ : Skips a turn.
 To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
 Commands :  
 __custom__ : allows you to change your PP fighting style and your gods.  
-__duel @someone__ : start a duel against the tagged person.  
+__duel @someone__ : starts a duel against the tagged person.  
 __help__ : gets a link to the PP Bible.  
 __quit__ : abandons the battle.  
 __tutorial__ : starts the tutorial.  
