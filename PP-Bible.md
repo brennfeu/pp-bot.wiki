@@ -6,9 +6,9 @@ This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
 ## ___Rules :___
 
-Each turn, each figher selects an attack. There is DEX roll : DEX+[0-50]. If the results are the same +-10, both fighters attack.  
-Else, only the one with the higher result attack.  
-
+Each turn, each fighter selects a move. Then, there is **DEX** roll : **DEX+[0-50]**. If the results are the same +-10, both fighters use their move.  
+Else, only the one with the higher result do.  
+  
 Each move has specific actions, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
 When a STR value is at 0 or below, it means you lost !  
 
@@ -42,7 +42,7 @@ Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
 
 __Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
-__Hologram / Middle Finger__ : Inflicts 1000 damages. -30 DEX for this turn.  
+__Hologram / Middle Finger__ : Inflicts 500 damages. -30 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
 __Punching PP Really Hard__ : Inflicts 20 + this.STR/10 damages. -10 DEX for this turn.  
 
