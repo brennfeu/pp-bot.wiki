@@ -70,8 +70,8 @@ __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to b
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
 __HoBro__ : Will reverse healing and damage for this and next turn (even if move failed). Always plays first.  
-__High Five Emote__ : Hold the attack selection for the next turn and unblinds the arbitrator.  
-__Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
+__High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator.  
+__Knockback / Swap__ : Reverses the natural STR values between you and your opponent.  
 __Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
