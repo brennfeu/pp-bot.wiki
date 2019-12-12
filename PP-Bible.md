@@ -70,7 +70,7 @@ __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to b
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
 __HoBro__ : Will reverse healing and damage for this and next turn (even if move failed). Always plays first.  
-__High Five Emote__ : Hold the attack selection for the next turn.  
+__High Five Emote__ : Hold the attack selection for the next turn and unblinds the arbitrator.  
 __Knockback / Swap__ : Reverse the natural STR values between you and your opponent.  
 __Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
@@ -102,6 +102,7 @@ __Boom Loop__ : All damages are doubled for 7 turns.
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
+__Flag__ : Removes all bad status and steals all the opponent's natural DEX. The opponent gets +200 DEX (does not stack).  
 __Satan__ : Reset all stats to 10 and remove all haemorrhage for both players.  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
