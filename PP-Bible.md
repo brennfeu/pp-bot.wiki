@@ -42,7 +42,7 @@ Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
 
 ### __Common Moves :__
 
-__Flex__ : Gives to the fighter between 1 and 30 STR. -20 DEX for this turn.  
+__Flex__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
 __Hologram / Middle Finger__ : Inflicts 500 damages. -30 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
@@ -133,8 +133,8 @@ __Regular move :__ Forces all the TruffleHistorian / YES move to target the figh
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
 ___- Dickhead Pudding :___  
-__Regular move :__ Has 1% chance to auto-win.  
-__Special move :__ Has 10% chance to auto-win.  
+__Regular move :__ Has 10% chance to auto-win.  
+__Special move :__ Has 25% chance to auto-win.  
 
 ___- Dr. Phil :___  
 __Regular move :__ Perhaps is the only available move for next turn.  
@@ -157,7 +157,7 @@ __Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 dam
 __Special move :__ Revert your own natural DEX and STR.  
 
 ___- Hitler :___  
-__Regular move :__ Jew priests are now illegal (5%).  
+__Regular move :__ Jew priests are now illegal (20%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
 
 ___- Jew :___  
