@@ -129,7 +129,7 @@ __Regular move :__ The Opponents get an Hockey Puck PP.
 __Special move :__ The Pig buff gets 50 times more efficient.   
 
 ___- DickDickSon666 :___  
-__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power. If both fighters have used this move, summons Cthulhu next turn. 
+__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power. If both fighters have used this move, summons Cthulhu next turn.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
 ___- Dickhead Pudding :___  
