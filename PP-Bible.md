@@ -191,7 +191,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 ___- D.I.C.K.___ _(King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
-___Special Effects :___ Using priest moves without the required charge kills you. You can have 3 other gods along with D.I.C.K.. You can remove it by using the custom command.
+___Special Effects :___ Using priest moves without the required charge kills you. You can have 3 other gods along with D.I.C.K..
 
 ### __Gods Synergies :__
 
