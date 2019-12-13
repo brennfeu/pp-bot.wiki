@@ -204,7 +204,7 @@ __Brenn__ + __Chad Brenn__ + __Country Music Brenn__ = Grants 10 STR per turn.
 ___- Unholy Pudding Trinity :___  
 __HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Inflict 10 damages to the opponent every turn.  
 
-___- Chad Team :___  
+___- Debilus Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
 
 ___- Garbage Music :___  
