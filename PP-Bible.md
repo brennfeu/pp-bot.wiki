@@ -239,8 +239,8 @@ __Ascension__ : Someone accidentaly plays Ascend on his phone and both players b
 __Blood Moon__ : If someone dies this turn, STR automatically stays at 1 but the remaining damages goes negative in the DEX.  
 __Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, (almost) every damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
-__Gods Birthday Gift (10% chance) :__ Gives a regular priest move charge to both fighters.  
-__Gods Christmas Gift (3% chance) :__ Gives a special priest move charge to both fighters.  
+__Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
+__Gods Christmas Gift__ (3% chance) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
 __PP Blessing__ : Every fighter gets every god (except D.I.C.K.) and every fighting style.  
 __PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now be used for this turn. Illegal moves are still illegal.  
