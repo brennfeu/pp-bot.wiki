@@ -75,7 +75,7 @@ __Knockback / Swap__ : Reverses the natural STR values between you and your oppo
 __Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
-__Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 1 STR. Works only once.  
+__Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR. Works only once.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.  
 __Red Pill__ : Gets +5 STR and +3 DEX.  
@@ -236,7 +236,7 @@ Other events have 1% chance to play each turn. Only one event can occur per turn
 
 __Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
-__Blood Moon__ : If someone dies this turn, STR automatically stays at 1 but the remaining damages goes negative in the DEX.  
+__Blood Moon__ : If someone dies this turn, STR automatically stays at 10 but the remaining damages goes positive in the DEX.  
 __Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, (almost) every damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
 __Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
