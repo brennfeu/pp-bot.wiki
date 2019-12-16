@@ -244,7 +244,7 @@ __Gods Christmas Gift (3% chance) :__ Gives a special priest move charge to both
 __Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
 __PP Blessing__ : Every fighter gets every god (except D.I.C.K.) and every fighting style.  
 __PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now be used for this turn. Illegal moves are still illegal.  
-__PP-Net Rising__ (5% chance) : An AI on its way to end humanity.  
+__PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
 __PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal moves can now be used freely but the judge will still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
 __Tragedy__ : Skips a turn.  
