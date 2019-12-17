@@ -106,6 +106,7 @@ __Flag__ : Removes all bad status and steals all the opponent's natural DEX. The
 __Satan__ : Reset all stats to 10 and remove all haemorrhage for both players.  
 __Signpost__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
+__SuperCheckpoint__ : Saves the current states of the battle. When the battle ends, it will go back to the save state.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
 ### __Priest Moves :__
