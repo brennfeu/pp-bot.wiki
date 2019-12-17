@@ -170,7 +170,7 @@ __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.
 
 ___- Mikasa :___  
 __Regular move :__ Gets +20 STR and +20 DEX for 3 turns. Builds up 50 damages.  
-__Special move :__ All the fighters moves will happen twice. Stacks with the boomerang.  
+__Special move :__ Will now use the moves twice. Stacks with the boomerang.  
 
 ___- Mongo :___  
 __Regular move :__ Heals 50HP.  
