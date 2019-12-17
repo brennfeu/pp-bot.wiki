@@ -153,7 +153,7 @@ __Regular move :__ If possible, gets a random new god that's not already in the 
 __Special move :__ Deals this.STR*[number of gods]/10 damages.  
 
 ___- Hello There Puds :___  
-__Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 50 damages.  
+__Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 100 damages.  
 __Special move :__ Revert your own natural DEX and STR.  
 
 ___- Hitler :___  
@@ -189,7 +189,7 @@ __Regular move :__ Heals 3 STR each turns. Effect stacks.
 __Special move :__ In 3 turns, uses the Tank move.  
 
 ___- UREGonnaGetRAPED :___  
-__Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-this.DEX)/10 damages.  
+__Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-(this.DEX/2))/5 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
 ___- D.I.C.K.___ _(King of PP Punching)_ ___:___  
