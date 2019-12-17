@@ -125,7 +125,7 @@ __Regular move :__ Allows to always plays selected moves, no matter the DEX resu
 __Special move :__ Gets the best stats out of the 2 fighters.  
 
 ___- Country Music Brenn :___  
-__Regular move :__ The Opponents get an Hockey Puck PP.  
+__Regular move :__ The Opponent gets an Hockey Puck PP.  
 __Special move :__ The Pig buff gets 50 times more efficient.   
 
 ___- DickDickSon666 :___  
