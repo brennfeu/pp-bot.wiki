@@ -154,7 +154,7 @@ __Special move :__ Deals this.STR*[number of gods]/10 damages.
 
 ___- Hello There Puds :___  
 __Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 100 damages.  
-__Special move :__ Revert your own natural DEX and STR.  
+__Special move :__ Gets as much natural DEX as natural STR.  
 
 ___- Hitler :___  
 __Regular move :__ Jew priests are now illegal (20%).  
