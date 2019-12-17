@@ -246,6 +246,7 @@ __Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone an
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Blood Moon__ : If someone dies this turn, STR automatically stays at 10 but the remaining damages goes positive in the DEX.  
 __Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
+__Dab Day__ : No move grants any DEX modifier for this turn.  
 __Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
 __Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chance) : Gives a special priest move charge to both fighters.  
