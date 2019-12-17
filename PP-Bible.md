@@ -85,7 +85,7 @@ __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn.
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX for this turn.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __SawBlade__ : +5 haemorrhage on the opponent.  
-__Scout__ : Has 33% chance of getting +20DEX next turn (even if move failed).  
+__Scout__ : Gets +20 DEX next turn (even if move failed).  
 __Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed).  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
