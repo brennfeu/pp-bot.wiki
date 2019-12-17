@@ -246,15 +246,15 @@ __Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone an
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Blood Moon__ : If someone dies this turn, STR automatically stays at 10 but the remaining damages goes positive in the DEX.  
 __Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
-__Dab Day__ : No move grants any DEX modifier for this turn.  
+__Day of the PP Equality__ : All moves grants no DEX modifier for this turn.  
 __Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
 __Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chance) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
-__PP Blessing__ : Every fighter gets every god and every fighting style.  
-__PP Enlightenment__ : Your PP temporarily become enlightened. All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
-__PP Purge__ : All PPs grow a mohawk and start to roam the streets. Illegal moves can now be used freely but the judge will still see you if you use unavailable moves.  
+__PP Blessing__ : Every fighter gets every god and every fighting style.  
+__PP Enlightenment__ : All moves can now be used for this turn. Illegal moves are still illegal.  
+__PP Purge__ : Illegal moves can now be used freely but the judge can still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
 __Tragedy__ : Skips a turn.  
 
