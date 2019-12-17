@@ -230,7 +230,7 @@ ___- Too smart and too powerful :___
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
 
 ___- Waifu Body Pillow :___  
-__Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10;
+__Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10.
 
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
