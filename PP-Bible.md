@@ -113,7 +113,7 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
 
 ___- 700IQ :___  
-__Regular move :__ Plays a random move.  
+__Regular move :__ Heals half of the total damages taken.  
 __Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 ___- Brenn :___  
