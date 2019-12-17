@@ -46,7 +46,7 @@ __Flex__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.
 __High Five__ : If both fighters use this move, they both win.  
 __Hologram / Middle Finger__ : Inflicts 500 damages. -30 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
-__Punching PP Really Hard__ : Inflicts 20 + this.STR/10 damages. -10 DEX for this turn.  
+__Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this turn.  
 
 ### __Other Moves :__
 __Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
@@ -57,9 +57,9 @@ __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves tha
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
-__Brocketeer Dive__ : Inflicts 10 + this.STR damages. Opponent gets 0 DEX next turn. Illegal(15%).  
+__Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(15%).  
 __Bronan Slam__ : The opponent will take 20 bonus damages for the next damages he takes.  
-__Bullet__ : Inflicts 20 + this.STR / 10 damages, both fighters get -20 DEX.  
+__Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX.  
 __Chest Burst__ : Gives you a Big PP for the battle.   
 __Confused / Interrogation Point__ : Plays a random move.  
 __Dead Bro__ : Gives you a Fast PP for the battle.  
@@ -81,7 +81,7 @@ __Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.
 __Red Pill__ : Gets +5 STR and +3 DEX.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
 __Root of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
-__Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(20%).  
+__Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(30%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX for this turn.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __SawBlade__ : +5 haemorrhage on the opponent.  
@@ -89,7 +89,7 @@ __Scout__ : Gets +20 DEX next turn (even if move failed).
 __Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed).  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
-__Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(70%).  
+__Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
 __Turkey__ : Both players gets 100 STR, but they also explode in 5 turns. Eating again reset the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
