@@ -168,6 +168,10 @@ ___- LeprePruds :___
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
+___- Mikasa :___  
+__Regular move :__ Gets +20 STR and +20 DEX for 3 turns. Builds up 50 damages.  
+__Special move :__ All the fighters moves will happen twice. Stacks with the boomerang.  
+
 ___- Mongo :___  
 __Regular move :__ Heals 50HP.  
 __Special move :__ Can't get disqualified for cheats while having 100STR or more.  
