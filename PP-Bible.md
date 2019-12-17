@@ -229,6 +229,9 @@ __STFUIsaac__ + __Dr. Phil__ = Acid and haemorrhage damages heals instead of dea
 ___- Too smart and too powerful :___  
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
 
+___- Waifu Body Pillow :___  
+__Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10;
+
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
 
@@ -241,7 +244,7 @@ Other events have 1% chance to play each turn. Only one event can occur per turn
 __Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Blood Moon__ : If someone dies this turn, STR automatically stays at 10 but the remaining damages goes positive in the DEX.  
-__Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, (almost) every damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
+__Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
 __Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chance) : Gives a special priest move charge to both fighters.  
