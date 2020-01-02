@@ -170,7 +170,7 @@ __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 tur
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
 ___- Mikasa :___  
-__Regular move :__ Gets +20 STR and +20 DEX for 3 turns. Builds up 50 damages.  
+__Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
 __Special move :__ Will now use the moves twice. Stacks with the boomerang.  
 
 ___- Mongo :___  
