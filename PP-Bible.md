@@ -264,6 +264,7 @@ To use a command, send a message following the template : "(tag_the_bot) (comman
 Commands :  
 __custom__ : allows you to change your PP fighting style and your gods.  
 __duel @someone__ : starts a duel against the tagged person.  
+__simpleduel @someone__ : starts a simplified version of a duel against the tagged person (use this if you are a new player).  
 __help__ : gets a link to the PP Bible.  
 __quit__ : abandons the battle.  
 __tutorial__ : starts the tutorial.  
