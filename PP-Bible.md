@@ -4,7 +4,7 @@ __Bot Invite Link :__ https://discordapp.com/oauth2/authorize?&client_id=5358228
 __Server Invite Link :__ https://discord.gg/BsYfmjG  
 This bot allows you to play PP Punch Duels. It's like an RPG in discord.
 
-__NOTE :__ If you want to learn about the bot, use the '_[tag_the_bot] tutorial_' command
+__NOTE :__ If you want to learn about the bot, use the '_[tag_the_bot] tutorial_' command.
 
 ## ___Rules :___
 
