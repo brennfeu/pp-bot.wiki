@@ -244,12 +244,15 @@ ___- Too smart and too powerful :___
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
 
 ___- Waifu Body Pillow :___  
-__Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10.
+__Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10.  
 
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
 
 ## ___Stånds :___
+
+Stånds are summoned when a fighter performs a specific combo. When done, the opponent gets a random stånds if he doesn't get one in the same turn, and the duel is now in "Stånd Battle Mode".  
+When this occurs, each fighter is now replaced by its stand, and only stånds moves are available. When a stånd is killed, the duel switches back to the original fighters. If the opponent's stånd was killed, the fighter gets the "Boss Killer" buff for 5 turns.
 
 ___- Above the Light :___  
 __Summon Combo :__ LivingGod, Satan, BigSatan.  
