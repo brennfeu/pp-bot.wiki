@@ -263,7 +263,7 @@ __Special Effects :__ WIP.
 
 ### __Stånds Moves :__
 
-__AmmoCrate__ : WIP.  
+__AmmoCrate__ : Next move will happen 3 times.  
 __Freedom__ : WIP.  
 __HellDogHead__ : WIP.  
 __LostSoul__ : WIP.  
