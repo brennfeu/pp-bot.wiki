@@ -109,6 +109,19 @@ __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 tur
 __SuperCheckpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
+### __Stånds Moves :__
+
+__AmmoCrate__ : WIP.  
+__Freedom__ : WIP.  
+__HellDogHead__ : WIP.  
+__LostSoul__ : WIP.  
+__Mech__ : WIP.  
+__RageSatan__ : WIP.  
+__SatanHead__ : WIP.  
+__Signpost__ : WIP.  
+__XenoHead__ : WIP.  
+__Xenomorph__ : WIP.  
+
 ### __Priest Moves :__
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
@@ -235,6 +248,29 @@ __Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10.
 
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
+
+## ___Stånds :___
+
+___- Above the Light :___  
+__Summon Combo :__ LivingGod, Satan, BigSatan.  
+__Special Effects :__ WIP.  
+
+___- Iron Maiden :___  
+__Summon Combo :__ LaughSoul, MeatBro, Steel.  
+__Special Effects :__ WIP.  
+
+___- Shadow Gallery :___  
+__Summon Combo :__ WIP.  
+__Special Effects :__ WIP.  
+
+___- The Boreal Flame :___  
+__Summon Combo :__ Barrel, Acid, Explosion.  
+__Special Effects :__ WIP.  
+
+___- The Perfect Machine :___  
+__Summon Combo :__ Steel, LivingGod.  
+__Special Effects :__ WIP.  
+ 
 
 ## ___Events :___
 
