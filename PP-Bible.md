@@ -265,7 +265,7 @@ __Special Effects :__ WIP.
 
 __AmmoCrate__ : Next move will happen 3 times.  
 __Freedom__ : WIP.  
-__HellDogHead__ : Puts on the Intimidation Mask. Opponents get -10 DEX.  
+__HellDogHead__ : Puts on the Intimidation Mask. Opponents gets -10 DEX.  
 __LostSoul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
 __Mech__ : WIP.  
 __RageSatan__ : WIP.  
