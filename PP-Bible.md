@@ -268,11 +268,11 @@ __Freedom__ : WIP.
 __HellDogHead__ : Puts on the Intimidation Mask. Opponents gets -20 DEX.  
 __LostSoul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
 __Mech__ : If only the opponent plays his move, inflicts 30 damages to the opponent.  
-__RageSatan__ : WIP.  
+__RageSatan__ : Inflicts 20 + this.STR/8 damages.  
 __SatanHead__ : Puts on the Satan Mask. +50 STR.  
 __Signpost__ : WIP.  
 __XenoHead__ : Puts on the Xeno Mask. +10 DEX.  
-__Xenomorph__ : WIP.  
+__Xenomorph__ : Inflicts this.DEX damages.  
  
 
 ## ___Events :___
