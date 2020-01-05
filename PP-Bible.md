@@ -247,7 +247,7 @@ __Special Effects :__ WIP.
 
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
-__Special Effects :__ WIP.  
+__Special Effects :__ Cannot be damaged for the first 3 turns.  
 
 ___- Shadow Gallery :___  
 __Summon Combo :__ WIP.  
