@@ -254,7 +254,7 @@ __Summon Combo :__ WIP.
 __Special Effects :__ WIP.  
 
 ___- The Boreal Flame :___  
-__Summon Combo :__ Barrel, Acid, Explosion.  
+__Summon Combo :__ Barrel, MeltBro, Explosion.  
 __Special Effects :__ WIP.  
 
 ___- The Perfect Machine :___  
