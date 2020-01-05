@@ -243,7 +243,7 @@ When this occurs, each fighter is now replaced by his stånd, and only stånds m
 
 ___- Above the Light :___  
 __Summon Combo :__ LivingGod, Satan, BigSatan.  
-__Special Effects :__ WIP.  
+__Special Effects :__ Heals 1/3 of the damages inflicted.  
 
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
