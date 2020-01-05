@@ -272,7 +272,7 @@ __RageSatan__ : Inflicts 20 + this.STR/8 damages.
 __SatanHead__ : Puts on the Satan Mask. +50 STR.  
 __Signpost__ : WIP.  
 __XenoHead__ : Puts on the Xeno Mask. +10 DEX.  
-__Xenomorph__ : Inflicts this.DEX damages.  
+__Xenomorph__ : Inflicts this.DEX/2 damages.  
  
 
 ## ___Events :___
