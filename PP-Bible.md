@@ -109,6 +109,11 @@ __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 tur
 __SuperCheckpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
 
+### __Rare Moves :__
+These moves can appear very rarely at any moment.  
+  
+__FherlaStrawberryGirl__ : Both players gets insane amounts of damage.  
+
 ## __Gods :__
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
