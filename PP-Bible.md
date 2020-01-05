@@ -267,7 +267,7 @@ __AmmoCrate__ : Next move will happen 3 times.
 __Freedom__ : WIP.  
 __HellDogHead__ : Puts on the Intimidation Mask. Opponents gets -10 DEX.  
 __LostSoul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
-__Mech__ : WIP.  
+__Mech__ : If the opponents plays his move, inflicts 30 damages to the opponent.  
 __RageSatan__ : WIP.  
 __SatanHead__ : Puts on the Satan Mask. Boosts the RageSatan move.  
 __Signpost__ : WIP.  
