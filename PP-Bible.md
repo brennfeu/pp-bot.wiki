@@ -269,6 +269,7 @@ __Special Effects :__ WIP.
 ### __Stånds Moves :__
 
 __AmmoCrate__ : Next move will happen 3 times.  
+__Brolander__ : Stackable effect that grants +3 at all damages and heals.  
 __Freedom__ : WIP.  
 __HellDogHead__ : Puts on the Intimidation Mask. Opponents gets -20 DEX.  
 __LostSoul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
