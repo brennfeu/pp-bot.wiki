@@ -277,6 +277,7 @@ __Mech__ : If only the opponent plays his move, inflicts 30 damages to the oppon
 __RageSatan__ : Inflicts 20 + this.STR/8 damages.  
 __SatanHead__ : Puts on the Satan Mask. +50 STR.  
 __Signpost__ : WIP.  
+__Sword__ : If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damages. If not, inflicts 10 + this.STR/10 damages.  
 __XenoHead__ : Puts on the Xeno Mask. +10 DEX.  
 __Xenomorph__ : Inflicts this.DEX/2 damages.  
  
