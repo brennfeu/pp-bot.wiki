@@ -260,7 +260,7 @@ __Special Effects :__ WIP.
 
 ___- The Boreal Flame :___  
 __Summon Combo :__ Barrel, MeltBro, Explosion.  
-__Special Effects :__ WIP.  
+__Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
