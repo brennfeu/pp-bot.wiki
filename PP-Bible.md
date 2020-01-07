@@ -49,7 +49,6 @@ __Punching PP__ : Inflicts 10 + this.STR/10 damages.
 __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this turn.  
 
 ### __Other Moves :__
-__Acid__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed).  
 __Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if the move failed). -5 DEX for this turn.  
@@ -75,6 +74,7 @@ __Knockback / Swap__ : Reverses the natural STR values between you and your oppo
 __Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
+__MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR. Works only once.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.  
@@ -268,6 +268,7 @@ __Special Effects :__ WIP.
 
 ### __Stånds Moves :__
 
+__AcidShot__ : Opponents gets 3 stackable damages and inflicts 10 damages when get hit for 5 turns.  
 __AmmoCrate__ : Next move will happen 3 times.  
 __Brolander__ : Stackable effect that grants +3 at all damages and heals.  
 __Freedom__ : Removes the opponent's mask.  
