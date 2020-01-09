@@ -268,7 +268,7 @@ __Special Effects :__ WIP.
 
 ### __Stånds Moves :__
 
-__AcidShot__ : Opponents gets 3 stackable damages and inflicts 10 damages when get hit for 5 turns.  
+__AcidShot__ : Opponents gets between 5 and 10 stackable damages and inflicts 10 damages when get hit for 5 turns.  
 __AmmoCrate__ : Next move will happen 3 times.  
 __Brolander__ : Stackable effect that grants +3 at all damages and heals.  
 __Freedom__ : Removes the opponent's mask.  
