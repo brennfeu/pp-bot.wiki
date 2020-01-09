@@ -260,7 +260,7 @@ __Special Effects :__ WIP.
 
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
-__Special Effects :__ WIP.  
+__Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
 
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
