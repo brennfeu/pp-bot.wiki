@@ -267,7 +267,7 @@ __Summon Combo :__ Steel, LivingGod.
 __Special Effects :__ Is immune to negative effects.  
 
 ___- The Sham Mirrors :___  
-__Summon Combo :__ WIP.  
+__Summon Combo :__ Satan, Alert, Steel.  
 __Special Effects :__ Has 25% chance to reflect damages.  
 
 ### __Stånds Moves :__
