@@ -258,6 +258,10 @@ ___- Cybion :___
 __Summon Combo :__ WIP.  
 __Special Effects :__ WIP.  
 
+___- Illud Divinum Insanus :___  
+__Summon Combo :__ WIP.  
+__Special Effects :__ WIP.  
+
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
 __Special Effects :__ Cannot be damaged for the first 3 turns.  
