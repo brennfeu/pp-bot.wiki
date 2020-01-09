@@ -252,7 +252,7 @@ __Special Effects :__ Heals 1/3 of the damages inflicted.
 
 ___- Black Clouds & Silver Linings :___  
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
-__Special Effects :__ Starts with an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
+__Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
 
 ___- Cybion :___  
 __Summon Combo :__ WIP.  
