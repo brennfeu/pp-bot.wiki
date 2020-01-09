@@ -254,6 +254,10 @@ ___- Iron Maiden :___
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
 __Special Effects :__ Cannot be damaged for the first 3 turns.  
 
+___- Parallel Minds :___  
+__Summon Combo :__ Perhaps, Perhaps.  
+__Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX.  
+
 ___- Shadow Gallery :___  
 __Summon Combo :__ WIP.  
 __Special Effects :__ WIP.  
