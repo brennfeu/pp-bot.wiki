@@ -259,7 +259,7 @@ __Summon Combo :__ WIP.
 __Special Effects :__ WIP.  
 
 ___- Illud Divinum Insanus :___  
-__Summon Combo :__ WIP.  
+__Summon Combo :__ Flex, LivingGod, YES.  
 __Special Effects :__ WIP.  
 
 ___- Iron Maiden :___  
