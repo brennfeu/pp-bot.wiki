@@ -266,6 +266,10 @@ ___- The Perfect Machine :___
 __Summon Combo :__ Steel, LivingGod.  
 __Special Effects :__ WIP.  
 
+___- The Sham Mirrors :___  
+__Summon Combo :__ WIP.  
+__Special Effects :__ Has 25% chance to reflect damages.  
+
 ### __Stånds Moves :__
 
 __AcidShot__ : Opponents gets between 5 and 10 stackable damages and inflicts 10 damages when get hit for 5 turns.  
