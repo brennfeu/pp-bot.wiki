@@ -264,7 +264,7 @@ __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is bei
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
-__Special Effects :__ WIP.  
+__Special Effects :__ Is immune to negative effects.  
 
 ___- The Sham Mirrors :___  
 __Summon Combo :__ WIP.  
