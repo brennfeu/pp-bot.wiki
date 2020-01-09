@@ -254,6 +254,10 @@ ___- Black Clouds & Silver Linings :___
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
 __Special Effects :__ Starts with an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
 
+___- Cybion :___  
+__Summon Combo :__ WIP.  
+__Special Effects :__ WIP.  
+
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
 __Special Effects :__ Cannot be damaged for the first 3 turns.  
