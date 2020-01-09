@@ -282,7 +282,7 @@ __Special Effects :__ Has 25% chance to reflect damages.
 
 __AcidShot__ : Opponents gets between 5 and 10 stackable damages and inflicts 10 damages when get hit for 5 turns.  
 __AmmoCrate__ : Next move will happen 3 times.  
-__Brolander__ : Stackable effect that grants +3 at all damages and heals.  
+__Brolander__ : Stackable effect that grants +3 at all damages and heals and +1 DEX.  
 __EldritchPudding__ : Looses 50 STR. Stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
 __Freedom__ : Removes the opponent's mask.  
 __HellDogHead__ : Puts on the Intimidation Mask. Opponents gets -20 DEX.  
