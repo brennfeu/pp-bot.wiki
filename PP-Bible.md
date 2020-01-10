@@ -255,6 +255,10 @@ ___- Black Clouds & Silver Linings :___
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
 __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
 
+___- Concepts of Maths :___  
+__Summon Combo :__ RedPill, CheersBro, Perhaps.  
+__Special Effects :__ WIP.  
+
 ___- Cybion :___  
 __Summon Combo :__ WIP.  
 __Special Effects :__ WIP.  
@@ -286,6 +290,10 @@ __Special Effects :__ When dealing 30 damages or more in one attack, gets +30 ST
 ___- The Boreal Flame :___  
 __Summon Combo :__ Barrel, MeltBro, Explosion.  
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
+
+___- The House of Atreus :___  
+__Summon Combo :__ WIP.  
+__Special Effects :__ WIP.  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
