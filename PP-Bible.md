@@ -275,6 +275,10 @@ ___- Shadow Gallery :___
 __Summon Combo :__ WIP.  
 __Special Effects :__ WIP.  
 
+___- Refuge Denied :___  
+__Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
+__Special Effects :__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
+
 ___- The Boreal Flame :___  
 __Summon Combo :__ Barrel, MeltBro, Explosion.  
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
