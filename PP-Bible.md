@@ -265,7 +265,7 @@ __Special Effects :__ Instead of dealing damages, it gives the opponents more DE
 
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
-__Special Effects :__ Cannot be damaged for the first 3 turns.  
+__Special Effects :__ Cannot be damaged for the first 3 turns and all damages are reduced by 10.  
 
 ___- Parallel Minds :___  
 __Summon Combo :__ Perhaps, Perhaps.  
