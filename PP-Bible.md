@@ -275,6 +275,10 @@ ___- Shadow Gallery :___
 __Summon Combo :__ WIP.  
 __Special Effects :__ WIP.  
 
+___- Space Metal :___  
+__Summon Combo :__ Facehugger, Steel.  
+__Special Effects :__ Gives 2 stacks of acid every attack.  
+
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
 __Special Effects :__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
