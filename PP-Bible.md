@@ -276,8 +276,8 @@ __Summon Combo :__ Perhaps, Perhaps.
 __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX.  
 
 ___- Shadow Gallery :___  
-__Summon Combo :__ WIP.  
-__Special Effects :__ WIP.  
+__Summon Combo :__ Cancels previous RootOfNuisance moves. The fighter who loses the stånd fight uses the RootOfNuisance move.  
+__Special Effects :__ Trap, Satan, RootOfNuisance.  
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
