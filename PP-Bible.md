@@ -261,7 +261,7 @@ __Special Effects :__ WIP.
 
 ___- Cybion :___  
 __Summon Combo :__ Steel, Perhaps, LivingGod.  
-__Special Effects :__ Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
+__Special Effects :__ Is immune to negative effects. Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
 
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
@@ -281,7 +281,7 @@ __Special Effects :__ WIP.
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
-__Special Effects :__ Gives 2 stacks of acid every attack.  
+__Special Effects :__ Is immune to negative effects. Gives 2 stacks of acid every attack.  
 
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
@@ -297,7 +297,7 @@ __Special Effects :__ WIP.
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
-__Special Effects :__ Is immune to negative effects.  
+__Special Effects :__ Is immune to negative effects. WIP.  
 
 ___- The Scythe of Cosmic Chaos :___  
 __Summon Combo :__ SawBlade, YES, Satan.  
