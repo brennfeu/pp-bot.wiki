@@ -281,7 +281,7 @@ __Special Effects :__ WIP.
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
-__Special Effects :__ Is immune to negative effects. Gives 2 stacks of acid every attack.  
+__Special Effects :__ Gives 2 stacks of acid every attack.  
 
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
