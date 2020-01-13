@@ -297,7 +297,7 @@ __Special Effects :__ WIP.
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
-__Special Effects :__ Is immune to negative effects. WIP.  
+__Special Effects :__ Is immune to negative effects. Gets a random ability from other Stånds every turn. The opponent doesn't know which.  
 
 ___- The Scythe of Cosmic Chaos :___  
 __Summon Combo :__ SawBlade, YES, Satan.  
