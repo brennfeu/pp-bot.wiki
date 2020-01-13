@@ -277,7 +277,7 @@ __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX
 
 ___- Shadow Gallery :___  
 __Summon Combo :__ Trap, Satan, RootOfNuisance.  
-__Special Effects :__ Cancels previous RootOfNuisance moves. The fighter who loses the stånd fight uses the RootOfNuisance move.  
+__Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.  
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
