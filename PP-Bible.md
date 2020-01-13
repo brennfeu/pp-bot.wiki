@@ -257,7 +257,7 @@ __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50
 
 ___- Concepts of Maths :___  
 __Summon Combo :__ RedPill, CheersBro, Perhaps.  
-__Special Effects :__ WIP.  
+__Special Effects :__ Gets a Quickening Stack every turn (See "Brolander" Stånd Move).  
 
 ___- Cybion :___  
 __Summon Combo :__ Steel, Perhaps, LivingGod.  
