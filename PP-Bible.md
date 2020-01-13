@@ -307,6 +307,9 @@ ___- The Sham Mirrors :___
 __Summon Combo :__ Satan, Alert, Steel.  
 __Special Effects :__ Has 25% chance to reflect damages.  
 
+___- Virus :___  
+__Summon Combo :__ MeatBro, RedPill, YES.  
+__Special Effects :__ If STR is below or equal to 15, attacks inflicts 100 times the normal damages.  
 
 
 ### __Stånds Moves :__
