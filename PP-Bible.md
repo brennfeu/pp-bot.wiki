@@ -260,8 +260,8 @@ __Summon Combo :__ RedPill, CheersBro, Perhaps.
 __Special Effects :__ WIP.  
 
 ___- Cybion :___  
-__Summon Combo :__ WIP.  
-__Special Effects :__ WIP.  
+__Summon Combo :__ Steel, Perhaps, LivingGod.  
+__Special Effects :__ Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
 
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
