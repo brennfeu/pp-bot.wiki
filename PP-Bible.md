@@ -292,8 +292,8 @@ __Summon Combo :__ Barrel, MeltBro, Explosion.
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
 
 ___- The House of Atreus :___  
-__Summon Combo :__ WIP.  
-__Special Effects :__ WIP.  
+__Summon Combo :__ God Regular Move, Alert.  
+__Special Effects :__ Can use the God Regular Move ("punchpp") which inflicts 10 damages and heals 10 HP.  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
