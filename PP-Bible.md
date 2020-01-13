@@ -281,7 +281,7 @@ __Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuis
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
-__Special Effects :__ Inflicts 2 stacks of acid every attack.  
+__Special Effects :__ Starts with 5 Quickening Charges and inflicts 2 stacks of acid every attack.  
 
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
