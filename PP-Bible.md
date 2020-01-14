@@ -336,8 +336,8 @@ Stånds can evolve into a "Requiem" version of itself. This makes the Stånd hav
 Requiem moves always happens, no matter the DEX. Requiem moves have a 10 turns cooldown.  
 
 __Etrange__ : Stops time for 1 turn. Makes all the opponent's taken damages happen again.  
-__Iamthemorning__ : WIP.  
-__Majestic__ : WIP.  
+__Iamthemorning__ : Stops time for 3 turns. While time is stopped, the opponent is possessed (see "Satan" move).  
+__Majestic__ : Stops time for 1 turn. WIP.  
 
 
 ## ___Events :___
