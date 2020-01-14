@@ -250,7 +250,7 @@ Stånds starts with 150 STR and 40 DEX, and each one of them has a specific char
 ___- Above the Light :___  
 __Summon Combo :__ LivingGod, Satan, BigSatan.  
 __Special Effects :__ Heals 1/3 of the damages inflicted.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Eldritch_.  
 __Requiem Effects :__ .  
 
 ___- Black Clouds & Silver Linings :___  
@@ -274,7 +274,7 @@ __Requiem Effects :__ .
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Eldritch_.  
 __Requiem Effects :__ .  
 
 ___- Iron Maiden :___  
@@ -292,7 +292,7 @@ __Requiem Effects :__ .
 ___- Shadow Gallery :___  
 __Summon Combo :__ Trap, Satan, RootOfNuisance.  
 __Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Eldritch_.  
 __Requiem Effects :__ .  
 
 ___- Space Metal :___  
@@ -328,19 +328,19 @@ __Requiem Effects :__ .
 ___- The Scythe of Cosmic Chaos :___  
 __Summon Combo :__ SawBlade, YES, Satan.  
 __Special Effects :__ Each attack gives the opponent a madness stack. It gives 3% chance per stack to damage itself. Each attack also has 10+[madness_stacks]% chance to put the opponent's DEX at 0 for next turn.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Eldritch_.  
 __Requiem Effects :__ .  
 
 ___- The Sham Mirrors :___  
 __Summon Combo :__ Satan, Alert, Steel.  
 __Special Effects :__ Has 25% chance to reflect damages.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Eldritch_.  
 __Requiem Effects :__ .  
 
 ___- Virus :___  
 __Summon Combo :__ MeatBro, RedPill, YES.  
 __Special Effects :__ If STR is below or equal to 15, attacks inflicts 100 times the normal damages.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Eldritch_.  
 __Requiem Effects :__ .  
 
 
