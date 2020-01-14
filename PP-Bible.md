@@ -334,7 +334,7 @@ __Xenomorph__ : Inflicts this.DEX/2 damages.
 Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : God Special Move ("PUNCHPP"), WIP.  
 Requiem moves always happens, no matter the DEX. Requiem moves have a 10 turns cooldown.  
 
-__Etrange__ : Makes all the opponent's taken damages happen again.  
+__Etrange__ : Stops time for 1 turn. Makes all the opponent's taken damages happen again.  
 __Iamthemorning__ : WIP.  
 __Majestic__ : WIP.  
 
