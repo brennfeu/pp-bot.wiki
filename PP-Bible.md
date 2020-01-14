@@ -250,66 +250,98 @@ Stånds starts with 150 STR and 40 DEX, and each one of them has a specific char
 ___- Above the Light :___  
 __Summon Combo :__ LivingGod, Satan, BigSatan.  
 __Special Effects :__ Heals 1/3 of the damages inflicted.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Black Clouds & Silver Linings :___  
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
 __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Concepts of Maths :___  
 __Summon Combo :__ RedPill, CheersBro, Perhaps.  
 __Special Effects :__ Gets a Quickening Stack every turn (See "Brolander" Stånd Move).  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Cybion :___  
 __Summon Combo :__ Steel, Perhaps, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
 __Special Effects :__ Cannot be damaged for the first 3 turns and all damages are reduced by 10.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Parallel Minds :___  
 __Summon Combo :__ Perhaps, Perhaps.  
 __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Shadow Gallery :___  
 __Summon Combo :__ Trap, Satan, RootOfNuisance.  
 __Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
 __Special Effects :__ Starts with 5 Quickening Charges and inflicts 2 stacks of acid every attack.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
 __Special Effects :__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- The Boreal Flame :___  
 __Summon Combo :__ Barrel, MeltBro, Explosion.  
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- The House of Atreus :___  
 __Summon Combo :__ God Regular Move, Alert.  
 __Special Effects :__ Can use the God Regular Move ("punchpp") which inflicts 10 damages and heals 10 HP.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Gets a random ability from other Stånds every turn. The opponent doesn't know which.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- The Scythe of Cosmic Chaos :___  
 __Summon Combo :__ SawBlade, YES, Satan.  
 __Special Effects :__ Each attack gives the opponent a madness stack. It gives 3% chance per stack to damage itself. Each attack also has 10+[madness_stacks]% chance to put the opponent's DEX at 0 for next turn.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- The Sham Mirrors :___  
 __Summon Combo :__ Satan, Alert, Steel.  
 __Special Effects :__ Has 25% chance to reflect damages.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 ___- Virus :___  
 __Summon Combo :__ MeatBro, RedPill, YES.  
 __Special Effects :__ If STR is below or equal to 15, attacks inflicts 100 times the normal damages.  
+__Requiem Summon :__ .  
+__Requiem Effects :__ .  
 
 
 ### __Stånds Moves :__
