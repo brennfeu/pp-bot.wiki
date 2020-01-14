@@ -244,7 +244,7 @@ __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.
 ## ___Stånds :___
 
 Stånds are summoned when a fighter performs a specific move combo. When done, the opponent gets a random stånds if he doesn't get one in the same turn, and the duel is now in "Stånd Battle Mode".  
-When this occurs, each fighter is now replaced by his Stånd, and only Stånds Moves are available. When a Stånd is killed, the duel switches back to the original fighters. If the opponent's Stånd was killed, the fighter gets 10 Quickening Stacks (See "Brolander" Stånd Move). If a fighter's Stånd is still alive at the end of a fight, he keeps the powers from his Stånd, and his Requiem if he has one.  
+When this occurs, each fighter is now replaced by his Stånd, and only Stånds Moves are available. When a Stånd is killed, the duel switches back to the original fighters. If the opponent's Stånd was killed, the fighter gets 10 Quickening Stacks (See "Brolander" Stånd Move). If a fighter's Stånd is still alive at the end of a fight, he keeps the powers from his Stånd, and his Requiem if he had one.  
 Stånds starts with 150 STR and 40 DEX, and each one of them has a specific characteristic.
 
 ___- Above the Light :___  
