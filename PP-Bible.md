@@ -374,4 +374,5 @@ __duel @someone__ : starts a duel against the tagged person.
 __simpleduel @someone__ : starts a simplified version of a duel against the tagged person (use this if you are a new player).  
 __help__ : gets a link to the PP Bible.  
 __quit__ : abandons the battle.  
+__training__ : starts a battle against the bot.  
 __tutorial__ : starts the tutorial.  
