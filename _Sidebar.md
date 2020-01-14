@@ -10,7 +10,7 @@
 ### [Gods](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#gods-)
 [Gods Synergies](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#gods-synergies-)  
 ### [Stånds](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#st%C3%A5nds-)
-[Stånd Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#st%C3%A5nds-moves-)  
+[Stånds Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#st%C3%A5nds-moves-)  
 [Requiems](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#requiems-)  
 ### [Events](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#events-)
 ### [Commands](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#commands-)
