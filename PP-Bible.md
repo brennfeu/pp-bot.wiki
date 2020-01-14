@@ -256,19 +256,19 @@ __Requiem Effects :__ .
 ___- Black Clouds & Silver Linings :___  
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
 __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Power_.  
 __Requiem Effects :__ .  
 
 ___- Concepts of Maths :___  
 __Summon Combo :__ RedPill, CheersBro, Perhaps.  
 __Special Effects :__ Gets a Quickening Stack every turn (See "Brolander" Stånd Move).  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Power_.  
 __Requiem Effects :__ .  
 
 ___- Cybion :___  
 __Summon Combo :__ Steel, Perhaps, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Inorganic_.  
 __Requiem Effects :__ .  
 
 ___- Illud Divinum Insanus :___  
@@ -280,13 +280,13 @@ __Requiem Effects :__ .
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
 __Special Effects :__ Cannot be damaged for the first 3 turns and all damages are reduced by 10.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Inorganic_.  
 __Requiem Effects :__ .  
 
 ___- Parallel Minds :___  
 __Summon Combo :__ Perhaps, Perhaps.  
 __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Power_.  
 __Requiem Effects :__ .  
 
 ___- Shadow Gallery :___  
@@ -298,31 +298,31 @@ __Requiem Effects :__ .
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
 __Special Effects :__ Starts with 5 Quickening Charges and inflicts 2 stacks of acid every attack.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Inorganic_.  
 __Requiem Effects :__ .  
 
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
 __Special Effects :__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Power_.  
 __Requiem Effects :__ .  
 
 ___- The Boreal Flame :___  
 __Summon Combo :__ Barrel, MeltBro, Explosion.  
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Power_.  
 __Requiem Effects :__ .  
 
 ___- The House of Atreus :___  
 __Summon Combo :__ God Regular Move, Alert.  
 __Special Effects :__ Can use the God Regular Move ("punchpp") which inflicts 10 damages and heals 10 HP.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Power_.  
 __Requiem Effects :__ .  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Gets a random ability from other Stånds every turn. The opponent doesn't know which.  
-__Requiem Summon :__ .  
+__Requiem Summon :__ _Inorganic_.  
 __Requiem Effects :__ .  
 
 ___- The Scythe of Cosmic Chaos :___  
