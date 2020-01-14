@@ -243,105 +243,73 @@ __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.
 
 ## ___Stånds :___
 
-Stånds are summoned when a fighter performs a specific combo. When done, the opponent gets a random stånds if he doesn't get one in the same turn, and the duel is now in "Stånd Battle Mode".  
-When this occurs, each fighter is now replaced by his stånd, and only stånds moves are available. When a stånd is killed, the duel switches back to the original fighters. If the opponent's stånd was killed, the fighter gets 10 Quickening Stacks (See "Brolander" Stånd Move).  
+Stånds are summoned when a fighter performs a specific move combo. When done, the opponent gets a random stånds if he doesn't get one in the same turn, and the duel is now in "Stånd Battle Mode".  
+When this occurs, each fighter is now replaced by his Stånd, and only Stånds Moves are available. When a Stånd is killed, the duel switches back to the original fighters. If the opponent's Stånd was killed, the fighter gets 10 Quickening Stacks (See "Brolander" Stånd Move). If a fighter's Stånd is still alive at the end of a fight, he keeps the powers from his Stånd.  
 Stånds starts with 150 STR and 40 DEX, and each one of them has a specific characteristic.
 
 ___- Above the Light :___  
 __Summon Combo :__ LivingGod, Satan, BigSatan.  
 __Special Effects :__ Heals 1/3 of the damages inflicted.  
-__Requiem Summon :__ _Eldritch_.  
-__Requiem Effects :__ .  
 
 ___- Black Clouds & Silver Linings :___  
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
 __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
-__Requiem Summon :__ _Power_.  
-__Requiem Effects :__ .  
 
 ___- Concepts of Maths :___  
 __Summon Combo :__ RedPill, CheersBro, Perhaps.  
 __Special Effects :__ Gets a Quickening Stack every turn (See "Brolander" Stånd Move).  
-__Requiem Summon :__ _Power_.  
-__Requiem Effects :__ .  
 
 ___- Cybion :___  
 __Summon Combo :__ Steel, Perhaps, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
-__Requiem Summon :__ _Inorganic_.  
-__Requiem Effects :__ .  
 
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
-__Requiem Summon :__ _Eldritch_.  
-__Requiem Effects :__ .  
 
 ___- Iron Maiden :___  
 __Summon Combo :__ LaughSoul, MeatBro, Steel.  
 __Special Effects :__ Cannot be damaged for the first 3 turns and all damages are reduced by 10.  
-__Requiem Summon :__ _Inorganic_.  
-__Requiem Effects :__ .  
 
 ___- Parallel Minds :___  
 __Summon Combo :__ Perhaps, Perhaps.  
 __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX.  
-__Requiem Summon :__ _Power_.  
-__Requiem Effects :__ .  
 
 ___- Shadow Gallery :___  
 __Summon Combo :__ Trap, Satan, RootOfNuisance.  
-__Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.  
-__Requiem Summon :__ _Eldritch_.  
-__Requiem Effects :__ .  
+__Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.   
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
 __Special Effects :__ Starts with 5 Quickening Charges and inflicts 2 stacks of acid every attack.  
-__Requiem Summon :__ _Inorganic_.  
-__Requiem Effects :__ .  
 
 ___- Refuge Denied :___  
 __Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
 __Special Effects :__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
-__Requiem Summon :__ _Power_.  
-__Requiem Effects :__ .  
 
 ___- The Boreal Flame :___  
 __Summon Combo :__ Barrel, MeltBro, Explosion.  
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
-__Requiem Summon :__ _Power_.  
-__Requiem Effects :__ .  
 
 ___- The House of Atreus :___  
 __Summon Combo :__ God Regular Move, Alert.  
 __Special Effects :__ Can use the God Regular Move ("punchpp") which inflicts 10 damages and heals 10 HP.  
-__Requiem Summon :__ _Power_.  
-__Requiem Effects :__ .  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Gets a random ability from other Stånds every turn. The opponent doesn't know which.  
-__Requiem Summon :__ _Inorganic_.  
-__Requiem Effects :__ .  
 
 ___- The Scythe of Cosmic Chaos :___  
 __Summon Combo :__ SawBlade, YES, Satan.  
 __Special Effects :__ Each attack gives the opponent a madness stack. It gives 3% chance per stack to damage itself. Each attack also has 10+[madness_stacks]% chance to put the opponent's DEX at 0 for next turn.  
-__Requiem Summon :__ _Eldritch_.  
-__Requiem Effects :__ .  
 
 ___- The Sham Mirrors :___  
 __Summon Combo :__ Satan, Alert, Steel.  
 __Special Effects :__ Has 25% chance to reflect damages.  
-__Requiem Summon :__ _Eldritch_.  
-__Requiem Effects :__ .  
 
 ___- Virus :___  
 __Summon Combo :__ MeatBro, RedPill, YES.  
 __Special Effects :__ If STR is below or equal to 15, attacks inflicts 100 times the normal damages.  
-__Requiem Summon :__ _Eldritch_.  
-__Requiem Effects :__ .  
 
 
 ### __Stånds Moves :__
@@ -360,6 +328,11 @@ __Signpost__ : Gets +10 DEX and +10 bonus damages to all moves.
 __Sword__ : If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damages. If not, inflicts 10 + this.STR/10 damages.  
 __XenoHead__ : Puts on the Xeno Mask. +10 DEX.  
 __Xenomorph__ : Inflicts this.DEX/2 damages.  
+
+### __Requiems :__
+
+Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : .  
+Requiem Abilities are chosen randomly .
  
 
 ## ___Events :___
