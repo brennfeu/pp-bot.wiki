@@ -113,6 +113,7 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 These moves can appear very rarely at any moment.  
   
 __FherlaStrawberryGirl__ : Both players gets insane amounts of damage.  
+__Melodia__ : Activates uwu talk.  
 
 ## __Gods :__
 
