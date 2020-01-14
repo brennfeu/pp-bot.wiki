@@ -331,9 +331,12 @@ __Xenomorph__ : Inflicts this.DEX/2 damages.
 
 ### __Requiems :__
 
-Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : .  
-Requiem Abilities are chosen randomly .
- 
+Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : WIP.  
+
+__WIP__ : WIP.  
+__WIP__ : WIP.  
+__WIP__ : WIP.  
+
 
 ## ___Events :___
 
