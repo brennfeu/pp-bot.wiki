@@ -336,7 +336,7 @@ Stånds can evolve into a "Requiem" version of itself. This makes the Stånd hav
 Requiem moves always happens, no matter the DEX. Requiem moves have a 5 turns cooldown.  
 When the time stops, damages are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
 
-__Day Dream XI__ : Stops time for 3 turns. For the next 3 turns, turn changes effects happen 3 times per turn.  
+__DayDream XI__ : Stops time for 3 turns. For the next 3 turns, turn changes effects happen 3 times per turn.  
 __Etrange__ : Stops time for 1 turn. Makes all the opponent's taken damages happen again.  
 __Iamthemorning__ : Stops time for 3 turns. While time is stopped, the opponent is possessed (see "Satan" move).  
 __Majestic__ : Stops time for 1 turn. Gets an extra life, that when used will get back to the current state.  
