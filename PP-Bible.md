@@ -332,7 +332,7 @@ __Xenomorph__ : Inflicts this.DEX/2 damages.
 
 ### __Requiems :__
 
-Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : Brolander, EldritchPudding, LostSoul, Brolander.  
+Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : _Brolander_, _EldritchPudding_, _LostSoul_, _Brolander_.  
 Requiem moves always happens, no matter the DEX. Requiem moves have a 5 turns cooldown.  
 When the time stops, damages are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
 
