@@ -341,7 +341,7 @@ __Etrange__ : Stops time for 1 turn. Makes all the opponent's taken damages happ
 __Flying Colors__ : Stops time for 1 turn. Heals all the fighter's taken damages.  
 __Iamthemorning__ : Stops time for 3 turns. While time is stopped, the opponent is possessed (see "Satan" move).  
 __Majestic__ : Stops time for 1 turn. Gets an extra life, that when used will get back to the current state.  
-__Witherfall__ : Stops time for 1 turn. WIP.  
+__Witherfall__ : Stops time for 1 turn. The opponent looses his requiem. Gives +10% chance to randomly stop time for 1 turn every turn.  
 
 
 ## ___Events :___
