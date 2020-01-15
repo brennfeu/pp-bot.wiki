@@ -338,6 +338,7 @@ When the time stops, damages are delayed, you can't get caught cheating and oppo
 
 __DayDream XI__ : Stops time for 3 turns. For the next 3 turns, turn changes effects happen 3 times per turn.  
 __Etrange__ : Stops time for 1 turn. Makes all the opponent's taken damages happen again.  
+__Flying Colors__ : Stops time for 1 turn. Heals all the fighter's taken damages.  
 __Iamthemorning__ : Stops time for 3 turns. While time is stopped, the opponent is possessed (see "Satan" move).  
 __Majestic__ : Stops time for 1 turn. Gets an extra life, that when used will get back to the current state.  
 
