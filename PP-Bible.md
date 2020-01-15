@@ -340,8 +340,10 @@ __All Traps on Earth__ : Stops time for 5 turns. Gets all other effects (except 
 __DayDream XI__ : Stops time for 3 turns. For the next 3 turns, turn changes effects happen 3 times per turn.  
 __Etrange__ : Stops time for 1 turn. Makes all the opponent's taken damages happen again.  
 __Flying Colors__ : Stops time for 1 turn. Heals all the fighter's taken damages.  
+__Hawkwind__ : Stops time for 1 turn. Removes the opponent's extra lives and auto-kills him in 10 turns.  
 __Iamthemorning__ : Stops time for 3 turns. While time is stopped, the opponent is possessed (see "Satan" move).  
 __Majestic__ : Stops time for 1 turn. Gets an extra life, that when used will get back to the current state.  
+__Porcupine Tree__ : Stops time for 3 turns. Cancels all PP Arbitrator messages for 3 turns.  
 __Witherfall__ : Stops time for 1 turn. The opponent looses his requiem. Gives +10% chance to randomly stop time for 1 turn every turn.  
 
 
