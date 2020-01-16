@@ -108,7 +108,7 @@ __Satan__ : Reset all stats to 10 and remove all haemorrhage for both players.
 __Sign__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
 __SuperCheckpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
-__Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the fighter wins.  
+__Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the opponent uses the "RootOfNuisance" move.  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
