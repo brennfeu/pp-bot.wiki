@@ -150,6 +150,7 @@ __Special move :__ The Opponent skips his next turn.
 ___- Espinoza :___  
 __Regular move :__ Get +10 DEX.  
 __Special move :__ Skip player turn and forces them to use to use a random move.  
+___Special Effects :___ If the opponent has Mikasa Goddess, she gets stolen.
 
 ___- Fabio :___  
 __Regular move :__ Heals 50*[number of turns] STR.  
