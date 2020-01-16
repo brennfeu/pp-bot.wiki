@@ -113,7 +113,7 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
   
-__Eye of Truth__ : Play a move generated based on your discord ID.  
+__Eye of Truth__ : Generates and plays 3 moves based on your discord ID.  
 __Fherla - Strawberry Girl__ : Both players gets insane amounts of damage.  
 __Melodia__ (has 10% chance to appear the 1st turn) : Activates uwu talk. Other moves can now change how the bot speaks.  
 
