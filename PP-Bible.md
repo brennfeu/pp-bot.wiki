@@ -65,7 +65,7 @@ __Confused / Interrogation Point__ : Plays a random move.
 __Dead Bro__ : Gives you a Fast PP for the battle.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages.  
 __Drinking 007__ : Gives you a Drunken PP for the battle.  
-__Explosion__ : If a suicide bombing has been planned, the opponent gets 5000 damages.  
+__Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages.  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages.  
@@ -107,14 +107,14 @@ __Flag__ : Removes all bad status and steals all the opponent's DEX. The opponen
 __Satan__ : Reset all stats to 10 and remove all haemorrhage for both players.  
 __Sign__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
-__SuperCheckpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
+__Super Checkpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the opponent uses the "RootOfNuisance" move.  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
   
-__FherlaStrawberryGirl__ : Both players gets insane amounts of damage.  
-__Melodia__ : Activates uwu talk.  
+__Fherla - Strawberry Girl__ : Both players gets insane amounts of damage.  
+__Melodia__ (has 10% chance to appear the 1st turn) : Activates uwu talk.  
 
 ## __Gods :__
 
@@ -317,19 +317,19 @@ __Special Effects :__ If STR is below or equal to 15, attacks inflicts 100 times
 
 ### __Stånds Moves :__
 
-__AcidShot__ : Opponents gets between 5 and 10 stackable damages and inflicts 10 damages when get hit for 5 turns.  
+__Acid Shot__ : Opponents gets between 5 and 10 stackable damages and inflicts 10 damages when get hit for 5 turns.  
 __AmmoCrate__ : Next move will happen 3 times.  
 __Brolander__ : Stackable effect that grants +3 at all damages and heals and +1 DEX.  
-__EldritchPudding__ : Looses 50 STR. Stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
+__Eldritch Pudding__ : Looses 50 STR. Stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
 __Freedom__ : Removes the opponent's mask.  
-__HellDogHead__ : Puts on the Intimidation Mask. Opponents gets -20 DEX.  
-__LostSoul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
+__HellDog Head__ : Puts on the Intimidation Mask. Opponents gets -20 DEX.  
+__Lost Soul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
 __Mech__ : If only the opponent plays his move, inflicts 30 damages to the opponent.  
-__RageSatan__ : Inflicts 20 + this.STR/8 damages.  
-__SatanHead__ : Puts on the Satan Mask. +50 STR.  
+__Rage Satan__ : Inflicts 20 + this.STR/8 damages.  
+__Satan Head__ : Puts on the Satan Mask. +50 STR.  
 __Signpost__ : Gets +10 DEX and +10 bonus damages to all moves.  
 __Sword__ : If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damages. If not, inflicts 10 + this.STR/10 damages.  
-__XenoHead__ : Puts on the Xeno Mask. +10 DEX.  
+__Xeno Head__ : Puts on the Xeno Mask. +10 DEX.  
 __Xenomorph__ : Inflicts this.DEX/2 damages.  
 
 ### __Requiems :__
