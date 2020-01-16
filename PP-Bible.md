@@ -10,6 +10,7 @@ __NOTE :__ If you want to learn about the bot, use the '_[tag_the_bot] tutorial_
 
 Each turn, each fighter selects a move. Then, there is DEX roll : DEX+[0-50]. If the results are the same +-10, both fighters use their move.  
 Else, only the one with the higher result do.  
+When you perform a move, you get -10 stackable DEX. It gets removed when the opponent plays a move.  
   
 Each move has specific actions, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
 When a STR value is at 0 or below, it means you lost !  
