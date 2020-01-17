@@ -48,7 +48,7 @@ Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
 
 __Flex__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
 __High Five__ : If both fighters use this move, they both win.  
-__Hologram / Middle Finger__ : Inflicts 500 damages. -30 DEX for this turn.  
+__Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
 __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this turn.  
 
