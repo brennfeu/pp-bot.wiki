@@ -117,7 +117,7 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 These moves can appear very rarely at any moment.  
   
 __Eye of Truth__ : Generates and plays 3 moves based on your discord ID.  
-__Fherla - Strawberry Girl__ : Both players gets insane amounts of damage.  
+__Fherla - Strawberry Girl__ : Both players gets insane amounts of damage (or heal if in christian mode).  
 __Melodia__ (has 33% chance to appear the 1st turn) : Activates uwu talk. Other moves can now change how the bot speaks.  
 
 ## __Gods :__
@@ -384,7 +384,7 @@ Commands :
 __cheatpanel__ : allows you to react to any emote, allowing to cheat every move if you don't have access to the emote.  
 __custom__ : allows you to change your PP fighting style and your gods.  
 __duel @someone__ : starts a duel against the tagged person.  
-__hug @someone__ : starts a SFW duel against the tagged person.  
+__hug @someone__ : starts a christian duel against the tagged person.  
 __simpleduel @someone__ : starts a simplified version of a duel against the tagged person (you should use this if you are a new player instead of the duel command).  
 __help__ : gets a link to the PP Bible.  
 __quit__ : abandons the battle.  
