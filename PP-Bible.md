@@ -384,7 +384,7 @@ Commands :
 __cheatpanel__ : allows you to react to any emote, allowing to cheat every move if you don't have access to the emote.  
 __custom__ : allows you to change your PP fighting style and your gods.  
 __duel @someone__ : starts a duel against the tagged person.  
-__simpleduel @someone__ : starts a simplified version of a duel against the tagged person (use this if you are a new player).  
+__simpleduel @someone__ : starts a simplified version of a duel against the tagged person (you should use this if you are a new player instead of the duel command).  
 __help__ : gets a link to the PP Bible.  
 __quit__ : abandons the battle.  
 __training__ : starts a battle against the bot.  
