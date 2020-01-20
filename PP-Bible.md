@@ -331,6 +331,7 @@ __Lost Soul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.
 __Mech__ : If only the opponent plays his move, inflicts 30 damages to the opponent.  
 __Rage Satan__ : Inflicts 20 + this.STR/8 damages.  
 __Satan Head__ : Puts on the Satan Mask. +50 STR.  
+__Satan Hand__ : Gets a Requiem Ability for the cost of 10 quickening charges.  
 __Signpost__ : Gets +10 DEX and +10 bonus damages to all moves.  
 __Sword__ : If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damages. If not, inflicts 10 + this.STR/10 damages.  
 __Xeno Head__ : Puts on the Xeno Mask. +10 DEX.  
@@ -338,7 +339,7 @@ __Xenomorph__ : Inflicts this.DEX/2 damages.
 
 ### __Requiems :__
 
-Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must perform another specific move combo : _Brolander_, _LostSoul_, _EldritchPudding_, _Brolander_.  
+Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the God Special Move ("PUNCHPP"). To evolve, one's Stånd must have at least 10 Quickening Charges (see "Brolander" move) and use the "Satan Hand" move.  
 Requiem moves always happens, no matter the DEX. Requiem moves have a 5 turns cooldown.  
 When the time stops, damages are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
 
