@@ -357,7 +357,7 @@ __Witherfall__ : Stops time for 1 turn. The opponent looses his requiem. Gives +
 ## ___Events :___
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.  
-__Heat Core of the Universe__ : Plays when 10000 moves or more have been used. The fight automatically ends.  
+__Heat Core of the Universe__ : Plays when 10 000 moves or more have been used. The fight automatically ends.  
 __Christian Game__ : Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
 __Wild Start__ : Has 5% chance occuring at the beginning of a duel. Both fighters gets + 1 000 000 000 STR.  
 
@@ -369,7 +369,8 @@ __Blood Moon__ : If someone dies this turn, STR automatically stays at 10 but th
 __Brenn Ejaculates__ (50+ moves) : Triggers every other event except boss events.  
 __Cthulhu Awakens__ (30+ moves) : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Day of the PP Equality__ : All moves grants no DEX modifier for this turn.  
-__Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
+__Eldritch Gate__ (1000+ moves) : Boss Fight against Satan.  
+__Free Lives Riot__ (2% chance) : Another boss fight, but easier, and it desn't end the fight when it's defeated.  
 __Gods Birthday Gift__ (10% chance, 10+ moves) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chance, 10+ moves) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
