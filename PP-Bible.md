@@ -100,7 +100,7 @@ __Turkey__ : Both players gets 100 STR, but they also explode in 5 turns. Eating
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 
 ### __Animated Moves :__
-These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 33 to the move count. You always get caught cheating these moves.  
+These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
   
 __Boom Loop__ : All damages are doubled for 7 turns.  
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
