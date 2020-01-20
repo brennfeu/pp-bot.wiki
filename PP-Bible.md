@@ -361,20 +361,20 @@ __Heat Core of the Universe__ : Plays when 10000 moves or more have been used. T
 __Christian Game__ : Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
 __Wild Start__ : Has 5% chance occuring at the beginning of a duel. Both fighters gets + 1 000 000 000 STR.  
 
-Other events have 1% chance to play each turn. Only one event can occur per turn.
+Other events have 1% chance to play each turn and only one event can occur per turn. Some events can only appear after a number of used moves.  
 
-__Accidental Summoning__ : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
+__Accidental Summoning__ (30+ moves) : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Blood Moon__ : If someone dies this turn, STR automatically stays at 10 but the remaining damages goes positive in the DEX.  
-__Brenn Ejaculates__ : Triggers every other event except boss events.  
-__Cthulhu Awakens__ : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
+__Brenn Ejaculates__ (50+ moves) : Triggers every other event except boss events.  
+__Cthulhu Awakens__ (30+ moves) : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Day of the PP Equality__ : All moves grants no DEX modifier for this turn.  
 __Free Lives Riot__ (2% chance) : Cthulhu-like boss fight, but easier, and it desn't end the fight when defeated.  
-__Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
-__Gods Christmas Gift__ (3% chance) : Gives a special priest move charge to both fighters.  
+__Gods Birthday Gift__ (10% chance, 10+ moves) : Gives a regular priest move charge to both fighters.  
+__Gods Christmas Gift__ (3% chance, 10+ moves) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter chose his opponent's move for this turn.  
 __PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
-__PP Blessing__ : Every fighter gets every god and every fighting style.  
+__PP Blessing__ (30+ moves) : Every fighter gets every god and every fighting style.  
 __PP Enlightenment__ : All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__ : Illegal moves can now be used freely but the judge can still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
