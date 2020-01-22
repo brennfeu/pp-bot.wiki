@@ -8,7 +8,7 @@
 [Animated Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#animated-moves-)  
 [Rare Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#rare-moves-)  
 ### [Gods](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#gods-)
-[Eldritch Ones](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#eldritch-ones-)
+[Eldritch Ones](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#eldritch-ones-)  
 [Gods Synergies](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#gods-synergies-)  
 ### [Stånds](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#st%C3%A5nds-)
 [Stånds Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#st%C3%A5nds-moves-)  
