@@ -207,7 +207,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 ### __Eldritch Ones :__
 
-___- D.I.C.K.___ _(King of PP Punching)_ ___:___  
+___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
 ___Special Effects :___ Using priest moves without the required charge kills you.  
