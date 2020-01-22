@@ -207,6 +207,8 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 ### __Eldritch Ones :__
 
+When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except you can get a 4th god if it is an eldritch one.  
+
 ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
