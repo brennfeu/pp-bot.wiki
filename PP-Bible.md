@@ -205,10 +205,22 @@ ___- UREGonnaGetRAPED :___
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-(this.DEX/2))/5 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
+### __Eldritch Ones :__
+
 ___- D.I.C.K.___ _(King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
-___Special Effects :___ Using priest moves without the required charge kills you. You can have 3 other gods along with D.I.C.K..
+___Special Effects :___ Using priest moves without the required charge kills you.  
+
+___- Satan___ _(WIP)_ ___:___  
+__Regular move :__ WIP.  
+__Special move :__ WIP.  
+___Special Effects :___ WIP.  
+
+___- Ancient Fongus___ _(Truffle WIP)_ ___:___  
+__Regular move :__ WIP.  
+__Special move :__ WIP.  
+___Special Effects :___ WIP.  
 
 ### __Gods Synergies :__
 
