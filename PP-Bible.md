@@ -385,8 +385,8 @@ __Cthulhu Awakens__ (30+ moves) : You have to beat Cthulhu by punching his huge 
 __Day of the PP Equality__ : All moves grants no DEX modifier for this turn.  
 __Eldritch Gate__ (1000+ moves) : Boss Fight against Satan.  
 __Free Lives Riot__ (2% chance) : Another boss fight, but easier, and it desn't end the fight when it's defeated.  
-__Gods Birthday Gift__ (10% chance, 10+ moves) : Gives a regular priest move charge to both fighters.  
-__Gods Christmas Gift__ (3% chance, 10+ moves) : Gives a special priest move charge to both fighters.  
+__Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
+__Gods Christmas Gift__ (3% chances) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter choses his opponent's move for this turn.  
 __PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
 __PP Blessing__ (30+ moves) : Every fighter gets every god and every fighting style.  
