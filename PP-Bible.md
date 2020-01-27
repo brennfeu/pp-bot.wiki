@@ -82,7 +82,7 @@ __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damag
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR. Works only once.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.  
-__Red Pill__ : Gets +5 STR and +3 DEX.  
+__Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
 __Root of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
 __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(30%).  
