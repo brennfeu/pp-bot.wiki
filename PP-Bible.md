@@ -346,6 +346,7 @@ __Mech__ : If only the opponent plays his move, inflicts 30 damages to the oppon
 __Rage Satan__ : Inflicts 20 + this.STR/8 damages.  
 __Satan Head__ : Puts on the Satan Mask. +50 STR.  
 __Satan Hand__ : Gets a Requiem Ability for the cost of 10 quickening charges.  
+__Satan Skull__ : Inflicts 20 + this.STR/8 damages twice. -20 DEX for this turn.  
 __Signpost__ : Gets +10 DEX and +10 bonus damages to all moves.  
 __Sword__ : If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damages. If not, inflicts 10 + this.STR/10 damages.  
 __Xeno Head__ : Puts on the Xeno Mask. +10 DEX.  
