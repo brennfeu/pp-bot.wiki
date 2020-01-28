@@ -377,7 +377,7 @@ __Witherfall__ : Stops time for 1 turn. The opponent looses his requiem. Gives +
 ## ___Events :___
 
 __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.  
-__Heat Core of the Universe__ : Plays when 10 000 moves or more have been used. All duels automatically ends.  
+__Heat Death of the Universe__ : Plays when 10 000 moves or more have been used. All duels automatically ends.  
 __Christian Game__ : Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
 __Wild Start__ : Has 5% chance occuring at the beginning of a duel. Both fighters gets + 1 000 000 000 STR.  
 
