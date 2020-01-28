@@ -225,7 +225,7 @@ __Special move :__ WIP.
 ___Special Effects :___ WIP.  
 
 ___- Time Cube___ _(WIP)_ ___:___  
-__Regular move :__ WIP.  
+__Regular move :__ Stops time for 1 turn.  
 __Special move :__ WIP.  
 ___Special Effects :___ WIP.  
 
