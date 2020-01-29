@@ -212,10 +212,10 @@ When you become a PP Expert, you get access to Eldritch Gods. They work the exac
 ___- Ancient Fongus___ _(Demonic Truffle Historian)_ ___:___  
 __Regular move :__ Gets a special charge, removes the opponent's charges.  
 __Special move :__ Plays 500 random moves.  
-___Special Effects :___ Spawns with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
+___Special Effects :___ Starts with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
 ___- Cthulhu___ _(WIP)_ ___:___  
-__Regular move :__ WIP.  
+__Regular move :__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
 __Special move :__ WIP.  
 ___Special Effects :___ WIP.  
 
