@@ -209,10 +209,10 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except you can get a 4th god if it is an eldritch one.  
 
-___- Ancient Fongus___ _(Truffle WIP)_ ___:___  
-__Regular move :__ WIP.  
-__Special move :__ WIP.  
-___Special Effects :___ WIP.  
+___- Ancient Fongus___ _(The Truffle Historian that became a Demon)_ ___:___  
+__Regular move :__ Gets a special charge, removes the opponent's charges.  
+__Special move :__ Plays 500 random moves.  
+___Special Effects :___ Spawns with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
 ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
