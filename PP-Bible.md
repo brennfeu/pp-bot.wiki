@@ -141,7 +141,7 @@ __Regular move :__ The Opponent gets an Hockey Puck PP.
 __Special move :__ The Pig buff gets 50 times more efficient.   
 
 ___- DickDickSon666 :___  
-__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power. If both fighters have used this move, summons Cthulhu next turn.  
+__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power and cancels all the opponent's eldritch god moves. If both fighters have used this move, summons Cthulhu next turn.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
 ___- Dickhead Pudding :___  
@@ -209,7 +209,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except you can get a 4th god if it is an eldritch one.  
 
-___- Ancient Fongus___ _(The Truffle Historian that became a Demon)_ ___:___  
+___- Ancient Fongus___ _(Demonic Truffle Historian)_ ___:___  
 __Regular move :__ Gets a special charge, removes the opponent's charges.  
 __Special move :__ Plays 500 random moves.  
 ___Special Effects :___ Spawns with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
@@ -222,11 +222,11 @@ ___Special Effects :___ WIP.
 ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
-___Special Effects :___ WIP.  
+___Special Effects :___ Starts with another random god.  
 
-___- Satan___ _(WIP)_ ___:___  
-__Regular move :__ WIP.  
-__Special move :__ WIP.  
+___- Satan___ _(Lord of Terror)_ ___:___  
+__Regular move :__ Gets a special charge, remove all bad status and possess the opponent for 2 turns.  
+__Special move :__ Next move will be played 10 times.  
 ___Special Effects :___ WIP.  
 
 ___- Time Cube___ _(WIP)_ ___:___  
