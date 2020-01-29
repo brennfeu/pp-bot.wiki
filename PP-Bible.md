@@ -229,9 +229,9 @@ __Regular move :__ Gets a special charge, remove all bad status and possess the 
 __Special move :__ Next move will be played 10 times.  
 ___Special Effects :___ WIP.  
 
-___- Time Cube___ _(WIP)_ ___:___  
-__Regular move :__ Stops time for 1 turn.  
-__Special move :__ WIP.  
+___- Time Cube___ _(4 Simultaneous Days Theory)_ ___:___  
+__Regular move :__ Gets a special charge, and stops time for 3 turn.  
+__Special move :__ Multiply STR and DEX by 50.  
 ___Special Effects :___ WIP.  
 
 ### __Gods Synergies :__
