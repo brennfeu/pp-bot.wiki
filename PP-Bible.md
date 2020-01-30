@@ -236,7 +236,7 @@ ___Special Effects :___ Starts with 5 stacks of RedPill addiction.
 
 ### __Gods Synergies :__
 
-___- A Sad Story :___  
+___- A Sad Witness :___  
 __Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move freely every turn.  
 
 ___- Holy Brenn Trinity :___  
@@ -248,10 +248,13 @@ __HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Inflicts 5 dam
 ___- Debilus Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
 
-___- Garbage Music :___  
+___- Garbage Music Maker :___  
 __Brenn__ + __Country Music Brenn__ = The opponent gets +1 haemorrhage per turn.  
 
-___- Paradox :___  
+___- Infinite Intellect :___  
+__700IQ__ + __Time Cube__ = Reverses the use of RootOfNuisance to the opponent.  
+
+___- Jew-Hitler Paradox :___  
 __Hitler__ + __Jew__ = Gets 10% chance to change the current move by the confused move.  
 
 ___- Salt Master :___  
@@ -260,7 +263,7 @@ __Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damag
 ___- Super Predator :___  
 __700IQ__ + __Espinoza__ = +10 DEX.  
 
-___- Therapy :___  
+___- Therapy Time :___  
 __STFUIsaac__ + __Dr. Phil__ = Acid and haemorrhage damages heals instead of dealing damages.  
 
 ___- Too smart and too powerful :___  
@@ -268,6 +271,9 @@ __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting
 
 ___- Waifu Body Pillow :___  
 __Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10.  
+
+___- Wild Mage :___  
+__Brenn__ + __Cthulhu__ = Gets 10% chance to change the current move by any move.  
 
 ___- Yaoi Fan :___  
 __Fabio__ + __Fabulous Toast Man__ = Has 10% chance having a gay turn.  
