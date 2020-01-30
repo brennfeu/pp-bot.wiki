@@ -214,10 +214,10 @@ __Regular move :__ Gets a special charge, removes the opponent's charges.
 __Special move :__ Plays 500 random moves.  
 ___Special Effects :___ Starts with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
-___- Cthulhu___ _(WIP)_ ___:___  
+___- Cthulhu___ _(Great Priest of the Outer Gods)_ ___:___  
 __Regular move :__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
-__Special move :__ WIP.  
-___Special Effects :___ WIP.  
+__Special move :__ Gives the opponent 15 madness stacks (see "The Scythe of Cosmic Chaos" ability).  
+___Special Effects :___ Starts with 100 STR.  
 
 ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
@@ -227,12 +227,12 @@ ___Special Effects :___ Starts with another random god.
 ___- Satan___ _(Lord of Terror)_ ___:___  
 __Regular move :__ Gets a special charge, remove all bad status and possess the opponent for 2 turns.  
 __Special move :__ Next move will be played 10 times.  
-___Special Effects :___ WIP.  
+___Special Effects :___ Cannot get possessed by the "Satan" move and plays all 10 "BigSatan" moves.  
 
 ___- Time Cube___ _(4 Simultaneous Days Theory)_ ___:___  
 __Regular move :__ Gets a special charge, and stops time for 3 turn.  
 __Special move :__ Multiply STR and DEX by 50.  
-___Special Effects :___ WIP.  
+___Special Effects :___ Starts with 5 stacks of RedPill addiction.  
 
 ### __Gods Synergies :__
 
