@@ -401,6 +401,7 @@ __Free Lives Riot__ (2% chance) : Another boss fight, but easier, and it desn't 
 __Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chances) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter choses his opponent's move for this turn.  
+__Mega Movepool__ : 20 random moves are allowed for this turn.  
 __PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
 __PP Blessing__ (30+ moves) : Every fighter gets every god and every fighting style.  
 __PP Enlightenment__ : All moves can now be used for this turn. Illegal moves are still illegal.  
