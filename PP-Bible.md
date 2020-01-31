@@ -251,6 +251,9 @@ __Salt King__ + __Brenn__ = Cannot have a negative DEX.
 ___- Garbage Music Maker :___  
 __Brenn__ + __Country Music Brenn__ = The opponent gets +1 haemorrhage per turn.  
 
+___- Guerrier de l'Enfer :___  
+__Mongo__ + __Satan__ = Can cheat the "Sword" move.  
+
 ___- Infinite Intellect :___  
 __700IQ__ + __Time Cube__ = Reverses the use of RootOfNuisance to the opponent.  
 
@@ -265,6 +268,9 @@ __700IQ__ + __Espinoza__ = +10 DEX.
 
 ___- Therapy Time :___  
 __STFUIsaac__ + __Dr. Phil__ = Acid and haemorrhage damages heals instead of dealing damages.  
+
+___- Too Much Dicks :___  
+__DickDickSon666__ + __D.I.C.K.__ = Increase direct damages by 10.  
 
 ___- Too smart and too powerful :___  
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
