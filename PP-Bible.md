@@ -55,7 +55,7 @@ __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this
 ### __Other Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed).  
-__Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if the move failed). -5 DEX for this turn.  
+__Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if move failed). -5 DEX for this turn.  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX for this turn.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
@@ -107,7 +107,7 @@ __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
 __Flag__ : Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
-__Satan__ : Reset all stats to 10 and remove all haemorrhage for both players.  
+__Satan Laughing__ : Reset all stats to 10 and remove all haemorrhage for both players.  
 __Sign__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
 __Super Checkpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
