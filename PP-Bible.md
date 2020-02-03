@@ -96,7 +96,7 @@ __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move).
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
-__Turkey__ : Both players gets 100 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
+__Turkey__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 
 ### __Animated Moves :__
@@ -125,7 +125,7 @@ __Melodia__ (has 33% chance to appear the 1st turn) : Activates uwu talk. Other 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
 
 ___- 700IQ :___  
-__Regular move :__ Heals half of the total damages taken.  
+__Regular move :__ Heals half of the total taken damages.  
 __Special move :__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 ___- Brenn :___  
@@ -187,7 +187,7 @@ __Special move :__ Will now use the moves twice. Stacks with the boomerang.
 
 ___- Mongo :___  
 __Regular move :__ Heals 50HP.  
-__Special move :__ Can't get disqualified for cheats while having 100STR or more.  
+__Special move :__ Can cheat while having 100STR or more.  
 
 ___- Salt King :___  
 __Regular move :__ Opponent's bleed damage are 5 times stronger.  
