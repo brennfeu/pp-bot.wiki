@@ -1,5 +1,7 @@
 # ___PP Arbitrator___
 
+# ___THE BOT IS GETTING MASSIVES BALANCE CHANGES. I'LL UPDATE THE BIBLE WHEN I'LL BE DONE WITH ALL THIS.___
+
 __Bot Invite Link :__ https://discordapp.com/oauth2/authorize?&client_id=535822887114768405&scope=bot  
 __Server Invite Link :__ https://discord.gg/BsYfmjG  
 This bot allows you to play PP Punch Duels in discord. It's actually an rpg strategy fighting game.  
