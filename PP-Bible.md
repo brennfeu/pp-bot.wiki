@@ -38,7 +38,8 @@ __Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage.
 __Alien PP :__ -10 STR, +3 haemorrhage on opponent when attacked.  
 __Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it !  
 
-Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.
+Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.  
+Having them all during the battle grants the __Ultimate PP II__, which gives 100 STR and 100 DEX.  
 
 ## ___Moves :___
 
@@ -56,44 +57,44 @@ __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this
 
 ### __Other Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
-__Barrel__ : All damages inflicts 200% of the original damages (even if move failed).  
-__Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if move failed). -5 DEX for this turn.  
-__Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX for this turn.  
+__Barrel__ : All damages inflicts 200% of the original damages (even if move failed). Always plays first.  
+__Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if move failed).  
+__Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX to hit.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
 __Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(15%).  
-__Bronan Slam__ : The opponent will take 20 bonus damages for the next damages he takes.  
-__Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX.  
+__Bronan Slam__ : Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed.  
+__Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DEX to hit.    
 __Chest Burst__ : Gives you a Big PP for the battle.   
 __Confused / Interrogation Point__ : Plays a random move.  
-__Dead Bro__ : Gives you a Fast PP for the battle.  
-__Disembowled / Kidney Stone__ : Both players get 25 damages.  
-__Drinking 007__ : Gives you a Drunken PP for the battle.  
-__Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages.  
-__Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent.  
-__Facehugger__ : Opponent gets STR/2, also gets Alien PP.  
-__Headless / Big Kidney Stone__ : Both players get 50 damages.  
+__Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX.  
+__Disembowled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
+__Drinking 007__ : Gives you a Drunken PP for the battle and +10 DEX.  
+__Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
+__Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
+__Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
+__Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney Curse by one.  
 __HoBro__ : Will reverse healing and damage for this and next turn (even if move failed). Always plays first.  
 __High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
-__Knockback / Swap__ : Reverses the natural STR values between you and your opponent.  
+__Knockback / Swap__ : Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
-__Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. +1000 DEX for this turn. Illegal(98%).  
+__Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX (even if move failed). Illegal(98%).  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR. Works only once.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
-__Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX for this turn.  
+__Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
 __Root of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
 __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(30%).  
-__Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX for this turn.  
+__Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX to hit.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __SawBlade__ : +5 haemorrhage on the opponent.  
 __Scout__ : Gets +20 DEX next turn (even if move failed).  
-__Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX for this turn.  
-__Steel__ : All damages inflicts 10% of the original damages (even if move failed).  
+__Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 to hit.  
+__Steel__ : All damages inflicts 10% of the original damages (even if move failed). Always plays first.  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.  
