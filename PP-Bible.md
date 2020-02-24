@@ -136,29 +136,16 @@ __Regular move :__ Adds 5 haemorrhage to the opponent.
 __Special move :__ Gets an extra life.  
 
 ___- Chad Brenn :___  
-__Regular move :__ Allows to always plays selected moves, no matter the DEX result.  
+__Regular move :__ Gets a random waifu.  
 __Special move :__ Gets the best stats out of the 2 fighters.  
 
 ___- Country Music Brenn :___  
-__Regular move :__ The Opponent gets an Hockey Puck PP.  
-__Special move :__ The Pig buff gets 50 times more efficient.   
+__Regular move :__ The Pig buff gets 3 times more efficient.  
+__Special move :__ The Opponent gets an Hockey Puck PP.   
 
 ___- DickDickSon666 :___  
 __Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power and cancels all the opponent's eldritch god moves. If both fighters have used this move, summons Cthulhu next turn.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
-
-___- Dickhead Pudding :___  
-__Regular move :__ Has 10% chance to auto-win.  
-__Special move :__ Has 25% chance to auto-win.  
-
-___- Dr. Phil :___  
-__Regular move :__ Perhaps is the only available move for next turn.  
-__Special move :__ The Opponent skips his next turn.  
-
-___- Espinoza :___  
-__Regular move :__ Get +10 DEX.  
-__Special move :__ Skip player turn and forces them to use to use a random move.  
-___Special Effects :___ If the opponent has Mikasa Goddess, she gets stolen once 10 moves have been played.
 
 ___- Fabio :___  
 __Regular move :__ Heals 50*[number of turns] STR.  
@@ -172,6 +159,10 @@ ___- Hello There Puds :___
 __Regular move :__ Has [50 + this.STR - opponent.STR] % chance to inflict 100 damages.  
 __Special move :__ Gets as much natural DEX as natural STR.  
 
+___- Hermit :___  
+__Regular move :__ Gets a random eldritch god every 2 uses.  
+__Special move :__ Gets a random Stand ability.  
+
 ___- Hitler :___  
 __Regular move :__ Jew priests are now illegal (20%).  
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
@@ -184,13 +175,13 @@ ___- LeprePruds :___
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
-___- Mikasa :___  
-__Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
-__Special move :__ Will now use the moves twice. Stacks with the boomerang.  
-
 ___- Mongo :___  
 __Regular move :__ Heals 50HP.  
-__Special move :__ Can cheat while having 100STR or more.  
+__Special move :__ Can cheat while having 1000 STR or more.  
+
+___- Ranger :___  
+__Regular move :__ Use both flex and intimidate.  
+__Special move :__ Fire 2 bullets, damage x2 if the enemy is a furry.  
 
 ___- Salt King :___  
 __Regular move :__ Opponent's bleed damage are 5 times stronger.  
@@ -208,6 +199,22 @@ ___- UREGonnaGetRAPED :___
 __Regular move :__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-(this.DEX/2))/5 damages.  
 __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
+### __Waifus :__
+
+When you become a PP Expert, you get access to Waifus. They work the exact same way as gods.  
+
+___- Akiho :___  
+__Regular move :__ Opponent has 0 DEX next turn.  
+__Special move :__ In 10 turns, gets a robot that tanks 1000 damages and inflicts 25 per turn.  
+
+___- Kurisu :___  
+__Regular move :__ +15 DEX for 5 turns. Skips the last turn.  
+__Special move :__ Cancels all 5 last taken damages attacks.  
+
+___- Mikasa :___  
+__Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
+__Special move :__ Will now use the moves twice. Stacks with the boomerang.  
+
 ### __Eldritch Ones :__
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except you can get a 4th god if it is an eldritch one.  
@@ -218,7 +225,7 @@ __Special move :__ Plays 500 random moves.
 ___Special Effects :___ Starts with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
 ___- Cthulhu___ _(Great Priest of the Outer Gods)_ ___:___  
-__Regular move :__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
+__Regular move :__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn.  
 __Special move :__ Gives the opponent 15 madness stacks (see "The Scythe of Cosmic Chaos" ability).  
 ___Special Effects :___ Starts with 100 STR.  
 
@@ -226,6 +233,11 @@ ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
 ___Special Effects :___ Starts with another random god.  
+
+___- Espinoza___ _(Greatest Waifu Stealer)_ :___  
+__Regular move :__ Steals 10 DEX.  
+__Special move :__ Drains 1/3 of the opponent's HP.  
+___Special Effects :___ Steals waifus after 30 played moves.  
 
 ___- Satan___ _(Lord of Terror)_ ___:___  
 __Regular move :__ Gets a special charge, remove all bad status and possess the opponent for 2 turns.  
@@ -245,11 +257,23 @@ __Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move 
 ___- Holy Brenn Trinity :___  
 __Brenn__ + __Chad Brenn__ + __Country Music Brenn__ = Grants 5 STR per turn.  
 
+___- Roleplay Group :___  
+__Hermit__ + __Salt King__ + __Brenn__ = Acid and Bleed damages are healing instead of damaging.  
+
 ___- Unholy Pudding Trinity :___  
 __HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Inflicts 5 damages to the opponent every turn.  
 
+___- Avatar of Tz'arkan :___  
+__Hermit__ + __Satan__ = +50 STR.  
+
+___- Big Nose :___  
+__Hermit__ + __Satan__ = Makes espinoza's moves twice as powerful.  
+
 ___- Debilus Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
+
+___- Eldritch Gang :___  
+__DickDickSon666__ + __[Any Eldritch God]__ = Has 10% chance for attacks to happen twice.  
 
 ___- Garbage Music Maker :___  
 __Brenn__ + __Country Music Brenn__ = The opponent gets +1 haemorrhage per turn.  
@@ -258,19 +282,19 @@ ___- Guerrier de l'Enfer :___
 __Mongo__ + __Satan__ = Can cheat the "Sword" move.  
 
 ___- Infinite Intellect :___  
-__700IQ__ + __Time Cube__ = Reverses the use of RootOfNuisance to the opponent.  
+__700IQ__ + __Time Cube__ = Reverses the use of RootOfNuisance to the opponent (when chosen move).  
 
 ___- Jew-Hitler Paradox :___  
 __Hitler__ + __Jew__ = Gets 10% chance to change the current move by the confused move.  
+
+___- Obvious Tentacle Joke :___  
+__Cthulhu__ + __[Any Waifu]__ = Each tentacle attack gives 1 stack of acid.  
 
 ___- Salt Master :___  
 __Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damages the opponent by the same amount.  
 
 ___- Super Predator :___  
 __700IQ__ + __Espinoza__ = +10 DEX.  
-
-___- Therapy Time :___  
-__STFUIsaac__ + __Dr. Phil__ = Acid and haemorrhage damages heals instead of dealing damages.  
 
 ___- Too Much Dicks :___  
 __DickDickSon666__ + __D.I.C.K.__ = Increase direct damages by 10.  
