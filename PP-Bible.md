@@ -236,7 +236,7 @@ __Regular move :__ Gets a special charge, overcircumcised and +10DEX.
 __Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
 ___Special Effects :___ Starts with another random god.  
 
-___- Espinoza___ _(Greatest Waifu Stealer)_ :___  
+___- Espinoza___ _(Greatest Waifu Stealer)_ ___:___  
 __Regular move :__ Steals 10 DEX.  
 __Special move :__ Drains 1/3 of the opponent's HP.  
 ___Special Effects :___ Steals waifus after 30 played moves.  
