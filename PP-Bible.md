@@ -142,7 +142,7 @@ __Regular move :__ The Pig buff gets 3 times more efficient.
 __Special move :__ The Opponent gets an Hockey Puck PP.   
 
 ___- DickDickSon666 :___  
-__Regular move :__ Forces all the TruffleHistorian / YES move to target the fighter with 100% power and cancels all the opponent's eldritch god moves. If both fighters have used this move, summons Cthulhu next turn.  
+__Regular move :__ +20% of power when chosen by TruffleHistorian / YES move and cancels all the opponent's eldritch god moves. If both fighters have used this move, summons Cthulhu next turn.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
 
 ___- Fabio :___  
