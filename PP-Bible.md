@@ -427,7 +427,10 @@ Units increases your military power, and may give your army special powers. This
 Effects grants you bonuses regarding your army, your defence, or other useful stuff.  
 Raids moves are the different raid moves. When a raid happens, military power is used to attack/defend, and if military power is at 0, its properties are nullified. Raiding your opponent also nullify your army.  
 
-### __Shrines :__
+"_post X Shrine_" means that you have to use the X Shrine move ot get access to this move.  
+"_X MP_" means that it grants X Military Power.  
+
+### __Shrine Moves :__
 
 __Ammo Shrine__ (_post Familiar Shrine_) : Grants access to the _Agonizer_, _Gunreaper_, _Lord of the Jammed_ and _Shelleton_ units, and to the _Challenge Shrine_.  
 __Angel Shrine__ (_post Peace Shrine_) : Grants 500 STR.  
@@ -436,13 +439,63 @@ __Blank Shrine__ (_post Familiar Shrine_) : Grants access to the _Alpha Bullet_,
 __Blood Shrine__ (_post Ammo Shrine_) : Grants access to the _Chain Gunner_, _Gun Nut_ and _Spectral Gun Nut_ units, and to the _Makeshift Cannon_ raid move.  
 __Challenge Shrine__ (_post Ammo Shrine_) : Grants access to the _Confirmed_ unit, and to the _Abyssal Tentacle_ raid move.  
 __Cleanse Shrine__ : Grants access to the _Skullet_ and _Skullmet_ units, and to the _Hyper Light Blaster_ raid move.  
-__Dice Shrine__ : Grants a movepool of 10 instead of 5, and grants access to the _Vorpal Gun_ raid move.  
+__Dice Shrine__ : Grants a movepool of 10 instead of 5, grants access to the _Chancebulon_ unit and grants access to the _Vorpal Gun_ raid move.  
 __Familiar Shrine__ : Grants access to the _Bullet Kin_ and _Bandana Bullet Kin_ units, and to the _Ammo_, _Beholster_ and _Blank_ Shrines.  
 __Glass Shrine__ : Grants access to the _Cubelead_, _Cubulon_, _Muzzle Flare_ and _Muzzle Wisp_ units, and to the _Glass Guon Stone_, _Green Guon Stone_ and _Red Guon Stone_ effect moves.  
 __Junk Shrine__ : Grants access to the _Junk_, _Gold Junk_, _Lies_ and _Ser Junkan_ effect moves, and to the _Rad Gun_ raid move.  
 __Peace Shrine__ : Grants 500 STR, and grants access to the _Angel_ Shrine.  
 __YV Shrine__ : Grants 25% chance to get 100 STR per turn, and grants access to the _Face Melter_ raid move.  
 
+### __Unit Moves :__
+
+When summoning an unit, it has 5% chance to be jammed. It multiplies its military power by 2 and grants the "Jammed" tag to the army.  
+Army effects do not stack, having multiple units that grants the same effect won't grant the effect multiple times.  
+
+__Agonizer__ (_post Familiar Shrine_) : _500 MP_. Army resets in 3 turns.  
+__Bandana Bullet Kin__ (_post Familiar Shrine_) : _60 MP_.  
+__Bullet Kin__ (_post Familiar Shrine_) : _40 MP_.  
+__Chain Gunner__ (_post Blood Shrine_) : _300 MP_.  
+__Chancebulon__ (_post Dice Shrine_) : _20*[1-20] MP_. When a raid is successful, triggers a raid again with available military power.  
+__Confirmed__ (_post Challenge Shrine_) : _500 MP_. Has 50% chance of double damage.  
+__Cubelead__ (_post Glass Shrine_) : _240 MP_.  
+__Cubulon__ (_post Glass Shrine_) : _200 MP_. When a raid is successful, triggers a raid again with available military power.  
+__Gun Nut__ (_post Blood Shrine_) : _200 MP_.    
+__Gunreaper__ (_post Ammo Shrine_) : _60 MP_. Regains lost military power after 3 turns.  
+__Killithid__ (_post Beholster Shrine_) : _0 MP_. Steals 200 military power of your opponent.  
+__Lord of the Jammed__ (_post Ammo Shrine_) : _100 MP_. Regains lost military power after 3 turns, Jammed Army.  
+__Muzzle Flare__ (_post Glass Shrine_) : _200 MP_.  
+__Muzzle Wisp__ (_post Glass Shrine_) : _1000 MP_. Has 25% chance reducing military to 0 when attacking.  
+__Phaser Spider__ (_post Beholster Shrine_) : _20 MP_. 1/4 of the army power are direct damages.  
+__Shelleton__ (_post Ammo Shrine_) : _100 MP_. Military Power is multiplied by 1.5 for defence.  
+__Skullet__ (_post Cleanse Shrine_) : _40 MP_. Military Power is multiplied by 1.5 for defence.  
+__Skullmet__ (_post Cleanse Shrine_) : _100 MP_.  
+__Spectral Gun Nut__ (_post Blood Shrine_) : _100 MP_. 1/4 of the army power are direct damages.  
+
+### __Effect Moves :__
+
+__Alpha Bullet__ (_post Blank Shrine_) : First summon of the army has military power doubled.  
+__Ghost Bullets__ (_post Blank Shrine_) : 1/4 of the army power are direct damages.  
+__Glass Guon Stone__ (_post Glass Shrine_) : Improve defence by 40, destroyed when army destroyed. Is destroyed when the army is destroyed.  
+__Gold Junk__ (_post Junk Shrine_) : Increases STR by 1000. Stackable. Rare Appearance.  
+__Green Guon Stone__ (_post Glass Shrine_) : Improve defence by 20, 10% chance getting healed half of the raid damages. Is destroyed when the army is destroyed.  
+__Hot Lead__ (_post Blank Shrine_) : Successful attacks leaves 100 damages per turn.  
+__Junk__ (_post Junk Shrine_) : Increases STR by 200. Stackable. Rare Appearance.  
+__Lies__ (_post Junk Shrine_) : Steals all junk of the opponent. Rare Appearance.  
+__Omega Bullets__ (_post Blank Shrine_) : Last summon of the army has military power doubled.  
+__Red Guon Stone__ (_post Glass Shrine_) : Improve defence by 20, 10% chance inflicting 100 dmg for [nb_red_stones] turns when raided. Is destroyed when the army is destroyed.  
+__Ser Junkan__ (_post Junk Shrine_) : Grants 40*[number_of_junks] defence. Rare Appearance.  
+__Silver Bullets__ (_post Blank Shrine_) : Doubles damage against jammed army.  
+
+### __Raid Moves :__
+
+__Abyssal Tentacle__ (_post Challenge Shrine_) : Multiplies Military Power by 1.5 if jammed.  
+__Face Melter__ (_post YV Shrine_) : If successful raid, opponent skips his turn if hasn't played yet.  
+__Hyper Light Blaster__ (_post Cleanse Shrine_) : Half of damages are not reduced by the opponent's defence.  
+__Makeshift Cannon__ (_post Blood Shrine_) : Replaces military power by 750.  
+__Rad Gun__ (_post Junk Shrine_) : If has Ser Junkan, increase military power by 80*[number_of_junks].  
+__Rusty Sidearm	__ : Raid with no side effect.  
+__Vorpal Gun__ (_post Dice Shrine_) : Has 20% chance to double military power.  
+__Yari Launcher__ (_post Beholster Shrine_) : If successful raid, destroys a random shrine.  
 
 ## ___Events :___
 
