@@ -429,19 +429,31 @@ Raids moves are the different raid moves. When a raid happens, military power is
 
 ### __Shrines :__
 
-__Ammo Shrine__ (post _Familiar Shrine_) : Grants access to the _Agonizer_, _Gunreaper_, _Lord of the Jammed_ and _Shelleton_ units.  
+__Ammo Shrine__ (_post Familiar Shrine_) : Grants access to the _Agonizer_, _Gunreaper_, _Lord of the Jammed_ and _Shelleton_ units, and to the _Challenge Shrine_.  
 
-__Angel Shrine__ : .  
+__Angel Shrine__ (_post Peace Shrine_) : Grants 500 STR.  
 
-__Beholster Shrine__ : .  
+__Beholster Shrine__ (_post Familiar Shrine_) : Grants access to the _Killithid_ and _Phaser Spider_ units, and to the _Yari Launcher_ raid move.  
 
-__Blank Shrine__ : .  
+__Blank Shrine__ (_post Familiar Shrine_) : Grants access to the _Alpha Bullet_, _Omega Bullets_, _Ghost Bullets_, _Silver Bullets_ and _Hot Lead_ effect moves.  
 
-__Blood Shrine__ : .  
+__Blood Shrine__ (_post Ammo Shrine_) : Grants access to the _Chain Gunner_, _Gun Nut_ and _Spectral Gun Nut_ units, and to the _Makeshift Cannon_ raid move.  
 
-__Challenge Shrine__ : .  
+__Challenge Shrine__ (_post Ammo Shrine_) : Grants access to the _Confirmed_ unit, and to the _Abyssal Tentacle_ raid move.  
 
-__Cleanse Shrine__ : .  
+__Cleanse Shrine__ : Grants access to the _Skullet_ and _Skullmet_ units, and to the _Hyper Light Blaster_ raid move.  
+
+__Dice Shrine__ : Grants a movepool of 10 instead of 5, and grants access to the _Vorpal Gun_ raid move.  
+
+__Familiar Shrine__ : Grants access to the _Bullet Kin_ and _Bandana Bullet Kin_ units, and to the _Ammo_, _Beholster_ and _Blank_ Shrines.  
+
+__Glass Shrine__ : Grants access to the _Cubelead_, _Cubulon_, _Muzzle Flare_ and _Muzzle Wisp_ units, and to the _Glass Guon Stone_, _Green Guon Stone_ and _Red Guon Stone_ effect moves.  
+
+__Junk Shrine__ : Grants access to the _Junk_, _Gold Junk_, _Lies_ and _Ser Junkan_ effect moves, and to the _Rad Gun_ raid move.  
+
+__Peace Shrine__ : Grants 500 STR, and grants access to the _Angel_ Shrine.  
+
+__YV Shrine__ : Grants 25% chance to get 100 STR per turn, and grants access to the _Face Melter_ raid move.  
 
 
 ## ___Events :___
