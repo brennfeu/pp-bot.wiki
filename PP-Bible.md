@@ -495,7 +495,7 @@ __Face Melter__ (_post YV Shrine_) : If successful raid, opponent skips his turn
 __Hyper Light Blaster__ (_post Cleanse Shrine_) : Half of damages are not reduced by the opponent's defence.  
 __Makeshift Cannon__ (_post Blood Shrine_) : Replaces military power by 750.  
 __Rad Gun__ (_post Junk Shrine_) : If has Ser Junkan, increase military power by 80*[number_of_junks].  
-__Rusty Sidearm	__ : Raid with no side effect.  
+__Rusty Sidearm__ : Raid with no side effect.  
 __Vorpal Gun__ (_post Dice Shrine_) : Has 20% chance to double military power.  
 __Yari Launcher__ (_post Beholster Shrine_) : If successful raid, destroys a random shrine.  
 
