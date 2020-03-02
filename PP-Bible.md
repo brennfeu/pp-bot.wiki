@@ -427,7 +427,7 @@ Units increases your military power, and may give your army special powers. This
 Effects grants you bonuses regarding your army, your defence, or other useful stuff.  
 Raids moves are the different raid moves. When a raid happens, military power is used to attack/defend, and if military power is at 0, its properties are nullified. Raiding your opponent also nullify your army.  
 
-"_post X Shrine_" means that you have to use the X Shrine move ot get access to this move.  
+"_post X Shrine_" means that you have to use the X Shrine move to get access to this move.  
 "_X MP_" means that it grants X Military Power.  
 
 ### __Shrine Moves :__
