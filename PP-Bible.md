@@ -451,25 +451,25 @@ __YV Shrine__ : Grants 25% chance to get 100 STR per turn, and grants access to 
 When summoning an unit, it has 5% chance to be jammed. It multiplies its military power by 2 and grants the "Jammed" tag to the army.  
 Army effects do not stack, having multiple units that grants the same effect won't grant the effect multiple times.  
 
-__Agonizer__ (_post Familiar Shrine_) : _500 MP_. Army resets in 3 turns.  
-__Bandana Bullet Kin__ (_post Familiar Shrine_) : _60 MP_.  
-__Bullet Kin__ (_post Familiar Shrine_) : _40 MP_.  
-__Chain Gunner__ (_post Blood Shrine_) : _300 MP_.  
-__Chancebulon__ (_post Dice Shrine_) : _20*[1-20] MP_. When a raid is successful, triggers a raid again with available military power.  
-__Confirmed__ (_post Challenge Shrine_) : _500 MP_. Has 50% chance of double damage.  
-__Cubelead__ (_post Glass Shrine_) : _240 MP_.  
-__Cubulon__ (_post Glass Shrine_) : _200 MP_. When a raid is successful, triggers a raid again with available military power.  
-__Gun Nut__ (_post Blood Shrine_) : _200 MP_.    
-__Gunreaper__ (_post Ammo Shrine_) : _60 MP_. Regains lost military power after 3 turns.  
-__Killithid__ (_post Beholster Shrine_) : _0 MP_. Steals 200 military power of your opponent.  
-__Lord of the Jammed__ (_post Ammo Shrine_) : _100 MP_. Regains lost military power after 3 turns, Jammed Army.  
-__Muzzle Flare__ (_post Glass Shrine_) : _200 MP_.  
-__Muzzle Wisp__ (_post Glass Shrine_) : _1000 MP_. Has 25% chance reducing military to 0 when attacking.  
-__Phaser Spider__ (_post Beholster Shrine_) : _20 MP_. 1/4 of the army power are direct damages.  
-__Shelleton__ (_post Ammo Shrine_) : _100 MP_. Military Power is multiplied by 1.5 for defence.  
-__Skullet__ (_post Cleanse Shrine_) : _40 MP_. Military Power is multiplied by 1.5 for defence.  
-__Skullmet__ (_post Cleanse Shrine_) : _100 MP_.  
-__Spectral Gun Nut__ (_post Blood Shrine_) : _100 MP_. 1/4 of the army power are direct damages.  
+__Agonizer__ (_post Familiar Shrine_) : 500 MP. Army resets in 3 turns.  
+__Bandana Bullet Kin__ (_post Familiar Shrine_) : 60 MP.  
+__Bullet Kin__ (_post Familiar Shrine_) : 40 MP.  
+__Chain Gunner__ (_post Blood Shrine_) : 300 MP.  
+__Chancebulon__ (_post Dice Shrine_) : 20*[1-20] MP. When a raid is successful, triggers a raid again with available military power.  
+__Confirmed__ (_post Challenge Shrine_) : 500 MP. Has 50% chance of double damage.  
+__Cubelead__ (_post Glass Shrine_) : 240 MP.  
+__Cubulon__ (_post Glass Shrine_) : 200 MP. When a raid is successful, triggers a raid again with available military power.  
+__Gun Nut__ (_post Blood Shrine_) : 200 MP.    
+__Gunreaper__ (_post Ammo Shrine_) : 60 MP. Regains lost military power after 3 turns.  
+__Killithid__ (_post Beholster Shrine_) : 0 MP. Steals 200 military power of your opponent.  
+__Lord of the Jammed__ (_post Ammo Shrine_) : 100 MP. Regains lost military power after 3 turns, Jammed Army.  
+__Muzzle Flare__ (_post Glass Shrine_) : 200 MP.  
+__Muzzle Wisp__ (_post Glass Shrine_) : 1000 MP. Has 25% chance reducing military to 0 when attacking.  
+__Phaser Spider__ (_post Beholster Shrine_) : 20 MP. 1/4 of the army power are direct damages.  
+__Shelleton__ (_post Ammo Shrine_) : 100 MP. Military Power is multiplied by 1.5 for defence.  
+__Skullet__ (_post Cleanse Shrine_) : 40 MP. Military Power is multiplied by 1.5 for defence.  
+__Skullmet__ (_post Cleanse Shrine_) : 100 MP.  
+__Spectral Gun Nut__ (_post Blood Shrine_) : 100 MP. 1/4 of the army power are direct damages.  
 
 ### __Effect Moves :__
 
