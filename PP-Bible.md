@@ -422,6 +422,8 @@ __Witherfall__ : Stops time for 1 turn. The opponent looses his requiem. Gives +
 ## ___Civilisation Mode :___
 
 In this mode, each fighter are the rulers of a city, and must raid the other city until its destruction. Both fighters play simustaneously, each having his own movepool.  
+When winning this battle mode, both fighter are then able to continue the fight and the winner gets 50% chance to get a random bonus every turn.  
+
 Shrines allow you to gain access to other moves or grants special effects. They don't appear anymore once used.  
 Units increases your military power, and may give your army special powers. This is what is used to attack the enemy.  
 Effects grants you bonuses regarding your army, your defence, or other useful stuff.  
