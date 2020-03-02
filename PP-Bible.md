@@ -233,7 +233,7 @@ ___Special Effects :___ Starts with 100 STR.
 
 ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
-__Special move :__ Multiply strength by 1000, then uses the move "Punch PP Really Hard".  
+__Special move :__ Multiply strength by 10, then uses the move "Punch PP Really Hard".  
 ___Special Effects :___ Starts with another random god.  
 
 ___- Espinoza___ _(Greatest Waifu Stealer)_ ___:___  
