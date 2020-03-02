@@ -419,6 +419,30 @@ __Majestic__ : Stops time for 1 turn. Gets an extra life, that when used will ge
 __Porcupine Tree__ : Stops time for 10 turns. Cancels all PP Arbitrator messages for 3 turns.  
 __Witherfall__ : Stops time for 1 turn. The opponent looses his requiem. Gives +10% chance to randomly stop time for 1 turn every turn.  
 
+## ___Civilisation Mode :___
+
+In this mode, each fighter are the rulers of a city, and must raid the other city until its destruction. Both fighters play simustaneously, each having his own movepool.  
+Shrines allow you to gain access to other moves or grants special effects. They don't appear anymore once used.  
+Units increases your military power, and may give your army special powers. This is what is used to attack the enemy.  
+Effects grants you bonuses regarding your army, your defence, or other useful stuff.  
+Raids moves are the different raid moves. When a raid happens, military power is used to attack/defend, and if military power is at 0, its properties are nullified. Raiding your opponent also nullify your army.  
+
+### __Shrines :__
+
+__Ammo Shrine__ (post _Familiar Shrine_) : Grants access to the _Agonizer_, _Gunreaper_, _Lord of the Jammed_ and _Shelleton_ units.  
+
+__Angel Shrine__ : .  
+
+__Beholster Shrine__ : .  
+
+__Blank Shrine__ : .  
+
+__Blood Shrine__ : .  
+
+__Challenge Shrine__ : .  
+
+__Cleanse Shrine__ : .  
+
 
 ## ___Events :___
 
