@@ -509,6 +509,7 @@ __Wild Start__ : Has 5% chance occuring at the beginning of a duel. Both fighter
 Other events have 1% chance to play each turn and only one event can occur per turn. Some events can only appear after a number of used moves.  
 
 __Accidental Summoning__ (30+ moves) : Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
+__Alternate PP Universe__ : Some moves have slightly different effects.  
 __Ascension__ : Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Ascension Requiem__ (100+ moves) : Someone accidentaly plays Ascend [EarRape Version] 20k Subscribers Special on his phone and both players gets a Requiem Ability.  
 __Bizarre PP Battle__ : Both players get a Stånd.  
