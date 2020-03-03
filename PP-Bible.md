@@ -56,31 +56,31 @@ __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this
 ### __Other Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed). Always plays first.  
-__Big Guy__ : Has 33% to make your opponent at 0 DEX next turn (even if move failed).  
+__Big Guy__ : Puts your opponent's DEX at 0 next turn (even if move failed).  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX to hit.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
-__Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(15%).  
+__Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(25%).  
 __Bronan Slam__ : Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed.  
 __Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DEX to hit.    
-__Chest Burst__ : Gives you a Big PP for the battle.   
+__Chest Burst__ : Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
 __Confused / Interrogation Point__ : Plays a random move.  
-__Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX.  
+__Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
-__Drinking 007__ : Gives you a Drunken PP for the battle and +10 DEX.  
+__Drinking 007__ : Gives you a Drunken PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney Curse by one.  
-__HoBro__ : Will reverse healing and damage for this and next turn (even if move failed). Always plays first.  
+__HoBro__ : Will reverse healing and damage for this turn (even if move failed). Always plays first.  
 __High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
 __Knockback / Swap__ : Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__ : Gives you 50 STR per moves your opponent missed. Illegal(20%).  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX (even if move failed). Illegal(98%).  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
-__Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR. Works only once.  
+__Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
@@ -95,7 +95,7 @@ __Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed). Always plays first.  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
-__Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle.  
+__Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
 __Turkey__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
@@ -392,8 +392,8 @@ __Brolander__ : Stackable effect that grants +3 at all damages and heals and +1 
 __Eldritch Pudding__ : Looses 50 STR. Stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
 __Freedom__ : Removes the opponent's mask.  
 __HellDog Head__ : Puts on the Intimidation Mask. Opponents gets -20 DEX.  
-__Lost Soul__ : Inflicts (1+this.STR/10)*[consecutive_uses] damages.  
-__Mech__ : If only the opponent plays his move, inflicts 30 damages to the opponent.  
+__Lost Soul__ : Inflicts (5+this.STR/10)*[consecutive_uses] damages.  
+__Mech__ : If ONLY the opponent plays his move, inflicts 50 damages to the opponent.  
 __Rage Satan__ : Inflicts 20 + this.STR/8 damages.  
 __Satan Head__ : Puts on the Satan Mask. +50 STR.  
 __Satan Hand__ : Gets a Requiem Ability for the cost of 10 quickening charges.  
