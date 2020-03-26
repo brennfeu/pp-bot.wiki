@@ -166,8 +166,8 @@ __Regular move :__ Jew priests are now illegal (20%).
 __Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
 
 ___- Jew :___  
-__Regular move :__ Steals 2*[number of turns] DEX from the opponent.  
-__Special move :__ Gets a new Special Charge.  
+__Regular move :__ Gets a new Special Charge in 3 turns.  
+__Special move :__ Gets a new Regular Charge in 3 turns.  
 
 ___- LeprePruds :___  
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
