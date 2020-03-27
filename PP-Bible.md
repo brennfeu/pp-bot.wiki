@@ -525,6 +525,7 @@ __Huge Gay Night__ : Each fighter choses his opponent's move for this turn.
 __Kaiju Attack__ (30+ moves) : A random fighter takes 150 damages. If in civilisation mode, instead, a random fighter has to fight a 1000 STR Kaiju before attacking the opponent.  
 __Mega Movepool__ : 20 random moves are allowed for this turn.  
 __Nudist Beach__ : Both fighters gets negative effects removed.  
+__Obama__ : Movepool gives access to 3 more moves : Obamahedron (both players gets random STR), Obamasphere (both players gets random DEX) and Obomba (kills both fighters).  
 __PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
 __PP Blessing__ (30+ moves) : Every fighter gets every god and every fighting style.  
 __PP Enlightenment__ : All moves can now be used for this turn. Illegal moves are still illegal.  
