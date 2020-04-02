@@ -545,5 +545,7 @@ __hug @someone__ : starts a christian duel against the tagged person.
 __simpleduel @someone__ : starts a simplified version of a duel against the tagged person (you should use this if you are a new player instead of the duel command).  
 __help__ : gets a link to the PP Bible.  
 __quit__ : abandons the battle.  
+__rank__ : sends your global rank.  
+__ranks__ : sends the top 10 PP Puncher.  
 __training__ : starts a battle against the bot.  
 __tutorial__ : starts the tutorial.  
