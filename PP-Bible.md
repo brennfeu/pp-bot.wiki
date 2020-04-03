@@ -82,7 +82,7 @@ __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcise
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
-__Pig__ : Removes the boner and gives you 4 (stackable) STR per turn.  
+__Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
 __Root of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
