@@ -505,7 +505,9 @@ __PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter ge
 __Infernal Fireland__ : Plays when 1 000 moves or more have been used. Grants access to new moves, who have unique effects for both fighters.  
 __Heat Death of the Universe__ : Plays when 10 000 moves or more have been used. All duels automatically ends.  
 __Christian Game__ : Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
+__Root of Nuisance__ : Has 5% chance occuring at the beginning of a duel. Boss fights random summon during the fight.  
 __Wild Start__ : Has 5% chance occuring at the beginning of a duel. Both fighters gets + 1 000 000 000 STR.  
+__Weeb__ : Has 10% chance occuring at the beginning of a duel. Boss fight.  
 
 Other events have 1% chance to play each turn and only one event can occur per turn. Some events can only appear after a number of used moves.  
 
