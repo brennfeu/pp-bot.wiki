@@ -254,7 +254,7 @@ ___Special Effects :___ Starts with 5 stacks of RedPill addiction.
 ### __Gods Synergies :__
 
 ___- A Sad Witness :___  
-__Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Uses the Bronan Slam move freely every turn.  
+__Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Builds up 10 damages every turn.  
 
 ___- Holy Brenn Trinity :___  
 __Brenn__ + __Chad Brenn__ + __Country Music Brenn__ = Grants 5 STR per turn.  
