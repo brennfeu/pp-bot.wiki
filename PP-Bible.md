@@ -335,6 +335,10 @@ ___- Cybion :___
 __Summon Combo :__ Steel, Perhaps, LivingGod.  
 __Special Effects :__ Is immune to negative effects. Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
 
+___- Fantasien 1998 :___  
+__Summon Combo :__ Steel, Perhaps, LivingGod.  
+__Special Effects :__ If lower STR than the opponent, sword moves inflicts opponent.STR - this.STR.  
+
 ___- Illud Divinum Insanus :___  
 __Summon Combo :__ Flex, LivingGod, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
@@ -378,6 +382,10 @@ __Special Effects :__ Each attack gives the opponent a madness stack. It gives 3
 ___- The Sham Mirrors :___  
 __Summon Combo :__ Satan, Alert, Steel.  
 __Special Effects :__ Has 25% chance to reflect damages.  
+
+___- Titans of Creation :___  
+__Summon Combo :__ Flex, Steel.  
+__Special Effects :__ Gets healed instead of damaged for 3 turns.  
 
 ___- Virus :___  
 __Summon Combo :__ MeatBro, RedPill, YES.  
