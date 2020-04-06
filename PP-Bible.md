@@ -537,12 +537,12 @@ __Kaiju Attack__ (30+ moves) : A random fighter takes 150 damages. If in civilis
 __Mega Movepool__ : 20 random moves are allowed for this turn.  
 __Nudist Beach__ : Both fighters gets negative effects removed.  
 __Obama__ : Movepool gives access to 3 more moves : Obamahedron (both players gets random STR), Obamasphere (both players gets random DEX) and Obomba (kills both fighters).  
+__Penis Inquisition__ : The fighter with the higher STR value gets damaged by STR/10.  
 __PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
 __PP Blessing__ (30+ moves) : Every fighter gets every god and every fighting style.  
 __PP Enlightenment__ : All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__ : Illegal moves can now be used freely but the judge can still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
-__Spanish Inquisition__ : The fighter with the higher STR value gets damaged by STR/10.  
 __Tragedy__ : Skips a turn.  
 
 ## ___Commands :___
