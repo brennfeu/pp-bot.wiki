@@ -277,6 +277,9 @@ __Salt King__ + __Brenn__ = Cannot have a negative DEX.
 ___- Eldritch Gang :___  
 __DickDickSon666__ + __[Any Eldritch God]__ = Has 10% chance for attacks to happen twice.  
 
+___- Extreme Karma :___  
+__Leprepuds__ + __Salt King__ = If takes critical damage, next damages will be critical.  
+
 ___- Garbage Music Maker :___  
 __Brenn__ + __Country Music Brenn__ = The opponent gets +1 haemorrhage per turn.  
 
@@ -288,6 +291,9 @@ __700IQ__ + __Time Cube__ = Reverses the use of RootOfNuisance to the opponent (
 
 ___- Jew-Hitler Paradox :___  
 __Hitler__ + __Jew__ = Gets 10% chance to change the current move by the confused move.  
+
+___- Master of Time :___  
+__Time Cube__ + __Kurisu__ = Doubles time stop durations.  
 
 ___- Obvious Tentacle Joke :___  
 __Cthulhu__ + __[Any Waifu]__ = Each tentacle attack gives 1 stack of acid.  
