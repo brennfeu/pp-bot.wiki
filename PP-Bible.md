@@ -249,7 +249,7 @@ ___Special Effects :___ Cannot get possessed by the "Satan" move and plays all 1
 ___- Time Cube___ _(4 Simultaneous Days Theory)_ ___:___  
 __Regular move :__ Gets a special charge, and stops time for 3 turn.  
 __Special move :__ Multiply STR and DEX by 50.  
-___Special Effects :___ Starts with 5 stacks of RedPill addiction.  
+___Special Effects :___ Starts with 3 stacks of RedPill addiction.  
 
 ### __Gods Synergies :__
 
