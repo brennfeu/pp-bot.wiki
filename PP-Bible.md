@@ -183,7 +183,7 @@ __Special move :__ Fire 2 bullets, damage x2 if the enemy is a furry.
 
 ___- Salt King :___  
 __Regular move :__ Opponent's bleed damage are 5 times stronger.  
-__Special move :__ Steals half of DEX of the opponent.  
+__Special move :__ Steals 1/4 of DEX of the opponent.  
 
 ___- STFU Isaac :___  
 __Regular move :__ Forces a random person from the server to use the Save move.  
@@ -221,9 +221,9 @@ __Special move :__ Gets +200 STR and +20 DEX. Looses 20 STR per turn. Stops at 4
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except you can get a 4th god if it is an eldritch one.  
 
-___- Ancient Fongus___ _(Demonic Truffle Historian)_ ___:___  
+___- Ancient Fungus___ _(Demonic Truffle Historian)_ ___:___  
 __Regular move :__ Gets a special charge, removes the opponent's charges.  
-__Special move :__ Plays 500 random moves.  
+__Special move :__ Plays 50 random moves.  
 ___Special Effects :___ Starts with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
 ___- Cthulhu___ _(Great Priest of the Outer Gods)_ ___:___  
