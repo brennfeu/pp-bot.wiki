@@ -64,7 +64,6 @@ __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.
 __Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(25%).  
 __Bronan Slam__ : Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed.  
 __Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DEX to hit.    
-__Chest Burst__ : Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
 __Confused / Interrogation Point__ : Plays a random move.  
 __Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
@@ -82,6 +81,7 @@ __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcise
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
+__Pregnant Bro__ : Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
 __Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
