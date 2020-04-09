@@ -474,7 +474,7 @@ __Bullet Kin__ (_post Familiar Shrine_) : 40 MP.
 __Chain Gunner__ (_post Blood Shrine_) : 300 MP.  
 __Chancebulon__ (_post Dice Shrine_) : 20*[1-20] MP. When a raid is successful, triggers a raid again with available military power.  
 __Confirmed__ (_post Challenge Shrine_) : 500 MP. Has 50% chance of double damage.  
-__Cubelead__ (_post Glass Shrine_) : 240 MP.  
+__Cubulead__ (_post Glass Shrine_) : 240 MP.  
 __Cubulon__ (_post Glass Shrine_) : 200 MP. When a raid is successful, triggers a raid again with available military power.  
 __Gun Nut__ (_post Blood Shrine_) : 200 MP.    
 __Gunreaper__ (_post Ammo Shrine_) : 60 MP. Regains lost military power after 3 turns.  
