@@ -248,8 +248,8 @@ __Special move :__ Next move will be played 10 times.
 ___Special Effects :___ Cannot get possessed by the "Satan" move and plays all 10 "BigSatan" moves.  
 
 ___- Time Cube___ _(4 Simultaneous Days Theory)_ ___:___  
-__Regular move :__ Gets a special charge, and stops time for 3 turn.  
-__Special move :__ Multiply STR and DEX by 50.  
+__Regular move :__ Skips player turn and forces them to use to use a random move.  
+__Special move :__ Stops time for 1 turn.  
 ___Special Effects :___ Starts with 3 stacks of RedPill addiction.  
 
 ### __Gods Synergies :__
