@@ -479,7 +479,7 @@ __Cubulon__ (_post Glass Shrine_) : 200 MP. When a raid is successful, triggers 
 __Gun Nut__ (_post Blood Shrine_) : 200 MP.    
 __Gunreaper__ (_post Ammo Shrine_) : 60 MP. Regains lost military power after 3 turns.  
 __Killithid__ (_post Beholster Shrine_) : 0 MP. Steals 200 military power of your opponent.  
-__Lord of the Jammed__ (_post Ammo Shrine_) : 100 MP. Regains lost military power after 3 turns, Jammed Army.  
+__Lord Of The Jammed__ (_post Ammo Shrine_) : 100 MP. Regains lost military power after 3 turns, Jammed Army.  
 __Muzzle Flare__ (_post Glass Shrine_) : 200 MP.  
 __Muzzle Wisp__ (_post Glass Shrine_) : 1000 MP. Has 25% chance reducing military to 0 when attacking.  
 __Phaser Spider__ (_post Beholster Shrine_) : 20 MP. 1/4 of the army power are direct damages.  
