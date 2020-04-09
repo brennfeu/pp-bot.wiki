@@ -48,7 +48,7 @@ Having them all during the battle grants the __Ultimate PP II__, which gives 100
 ### __Common Moves :__
 
 __Flex__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
-__High Five__ : If both fighters use this move, they both win.  
+__High Five Bro__ : If both fighters use this move, they both win.  
 __Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
 __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this turn.  
@@ -64,10 +64,10 @@ __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.
 __Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(25%).  
 __Bronan Slam__ : Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed.  
 __Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DEX to hit.    
+__Cheers Bro__ : Gives you a Drunken PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Confused / Interrogation Point__ : Plays a random move.  
 __Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Disembowled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
-__Drinking 007__ : Gives you a Drunken PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
@@ -97,7 +97,7 @@ __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move).
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
-__Turkey__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
+__Turkey Bomb__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 
 ### __Animated Moves :__
