@@ -21,7 +21,7 @@ If you don't have a charge but try using a priest move, you have 80% (regular mo
 You always get caught cheating animated moves.  
 
 If you get caught cheating and/or using an illegal move, you get -10 STR and -20 DEX, and you skip your turn. You have 10% chance being disqualified and automatically loses the fight.  
-You can't get caught if the arbitratory is blind.  
+You can't get caught if the arbitrator is blind.  
 
 ## ___Stats :___
 
@@ -554,7 +554,7 @@ __Tragedy__ : Skips a turn.
 
 ## ___Commands :___
 
-To use a command, send a message following the template : "(tagTheBot) (command) (optionalArgument)".  
+To use a command, send a message following the template : "(tag the bot) (command) (optional argument)".  
 Commands :  
 __cheatpanel__ : allows you to react to any emote, allowing to cheat every move if you don't have access to the emote.  
 __custom__ : allows you to change your PP fighting style and your gods.  
