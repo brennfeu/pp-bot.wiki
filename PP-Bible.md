@@ -67,7 +67,7 @@ __Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DE
 __Cheers Bro__ : Gives you a Drunken PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Confused / Interrogation Point__ : Plays a random move.  
 __Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
-__Disembowled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
+__Disemboweled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
 __Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
@@ -85,7 +85,7 @@ __Pregnant Bro__ : Gives you a Big PP for the battle. If you didn't have one, ge
 __Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
-__Root of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
+__Root Of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
 __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(30%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX to hit.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
