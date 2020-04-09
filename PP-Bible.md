@@ -554,7 +554,7 @@ __Tragedy__ : Skips a turn.
 
 ## ___Commands :___
 
-To use a command, send a message following the template : "(tag_the_bot) (command) (optional_argument)".  
+To use a command, send a message following the template : "(tagTheBot) (command) (optionalArgument)".  
 Commands :  
 __cheatpanel__ : allows you to react to any emote, allowing to cheat every move if you don't have access to the emote.  
 __custom__ : allows you to change your PP fighting style and your gods.  
