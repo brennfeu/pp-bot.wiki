@@ -384,7 +384,7 @@ __Special Effects :__ Is immune to negative effects. Gets a random ability from 
 
 ___- The Scythe of Cosmic Chaos :___  
 __Summon Combo :__ SawBlade, YES, Satan.  
-__Special Effects :__ Each attack gives the opponent a madness stack. It gives 3% chance per stack to damage itself. Each attack also has 10+[madness_stacks]% chance to put the opponent's DEX at 0 for next turn.  
+__Special Effects :__ Each attack gives the opponent a madness stack. It gives 3% chance per stack to damage itself. Each attack also has 10+[madness stacks]% chance to put the opponent's DEX at 0 for next turn.  
 
 ___- The Sham Mirrors :___  
 __Summon Combo :__ Satan, Alert, Steel.  
