@@ -170,7 +170,7 @@ ___- Jew :___
 __Regular move :__ Gets a new Special Charge in 3 turns.  
 __Special move :__ Gets a new Regular Charge in 3 turns.  
 
-___- LeprePruds :___  
+___- LeprePuds :___  
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
 
