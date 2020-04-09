@@ -270,7 +270,7 @@ ___- Avatar of Tz'arkan :___
 __Hermit__ + __Satan__ = +50 STR.  
 
 ___- Big Nose :___  
-__Hermit__ + __Satan__ = Makes espinoza's moves twice as powerful.  
+__Jew__ + __Espinoza__ = Makes espinoza's moves twice as powerful.  
 
 ___- Debilus Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
@@ -312,7 +312,7 @@ ___- Too smart and too powerful :___
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
 
 ___- Waifu Body Pillow :___  
-__Chad Brenn__ + __Mikasa__ = Direct damages are reduced by 10.  
+__Chad Brenn__ + __[Any Waifu]__ = Direct damages are reduced by 10.  
 
 ___- Wild Mage :___  
 __Brenn__ + __Cthulhu__ = Gets 10% chance to change the current move by any move.  
