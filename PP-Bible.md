@@ -47,7 +47,7 @@ Having them all during the battle grants the __Ultimate PP II__, which gives 100
 
 ### __Common Moves :__
 
-__Flex__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
+__Flex Bro__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
 __High Five Bro__ : If both fighters use this move, they both win.  
 __Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
