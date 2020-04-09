@@ -200,7 +200,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 ### __Waifus :__
 
-When you become a PP Expert, you get access to Waifus. They work the exact same way as gods.  
+When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.  
 
 ___- Akiho :___  
 __Regular move :__ Opponent has 0 DEX next turn.  
