@@ -72,7 +72,7 @@ __Confused / Interrogation Point__ : Plays a random move.
 __Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Disemboweled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
 __Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
-_(Alternate Effect)_ (only appear after "Suicide Mook" has been used) : If has N-Word pass, the opponent gets 5000 damages, else self inflict the damages.  
+_(Alternate Effect)_ : If has N-Word pass, the opponent gets 5000 damages, else self inflict the damages.  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney Curse by one.  
