@@ -447,7 +447,7 @@ __Xenomorph__ : Inflicts this.DEX/2 damages.
 
 ### __Requiems :__
 
-Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the __diamond_sword3 move__ that can appear randomly. To evolve, one's Stånd must have at least 10 Quickening Charges (see "Brolander" move) and use the "Satan Hand" move.  
+Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the __SpecialAbility move__ that can appear randomly. To evolve, one's Stånd must have at least 10 Quickening Charges (see "Brolander" move) and use the "Satan Hand" move.  
 Requiem moves always happens, no matter the DEX. Requiem moves have a 5 turns cooldown and add 1000 to the move count.  
 When the time stops, damages are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
 
