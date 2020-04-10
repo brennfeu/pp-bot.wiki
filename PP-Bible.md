@@ -527,7 +527,7 @@ __Junk__ (_post Junk Shrine_) : Increases STR by 200. Stackable. Rare Appearance
 __Lies__ (_post Junk Shrine_) : Steals all junk of the opponent. Rare Appearance.  
 __Omega Bullets__ (_post Blank Shrine_) : Last summon of the army has military power doubled.  
 __Red Guon Stone__ (_post Glass Shrine_) : Improve defence by 20, 10% chance inflicting 100 dmg for [nb_red_stones] turns when raided. Is destroyed when the army is destroyed.  
-__Ser Junkan__ (_post Junk Shrine_) : Grants 40*[number_of_junks] defence. Rare Appearance.  
+__Ser Junkan__ (_post Junk Shrine_) : Grants 40*[number of junks] defence. Rare Appearance.  
 __Silver Bullets__ (_post Blank Shrine_) : Doubles damage against jammed army.  
 
 ### __Raid Moves :__
