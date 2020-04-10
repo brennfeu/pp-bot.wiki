@@ -79,7 +79,7 @@ __Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney C
 __HoBro__ : Will reverse healing and damage for this turn (even if move failed). Always plays first.  
 __High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
 __Knockback / Swap__ : Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
-__Laughing Soul__ : Uses a random gods regular and special moves. Illegal(20%).  
+__Laughing Soul__ : Uses a random gods regular and special moves. Works for both fighters when used by non-fighters. Illegal(20%).  
 _(Alternate Effect)_ : Gives you 50 STR per moves your opponent missed.  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX (even if move failed). Illegal(98%).  
 _(Alternate Effect)_ : Gets a random Requiem.  
