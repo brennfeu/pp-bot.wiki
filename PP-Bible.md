@@ -49,7 +49,7 @@ Having them all during the battle grants the __Ultimate PP II__, which gives 100
 
 __Flex Bro__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
 __High Five Bro__ : If both fighters use this move, they both win.  
-__High Five Bro__ _(Alternate Effect)_ : If both fighters use this move, they both win, if move passes, inflicts 10 + this.STR/10 damages.  
+_(Alternate Effect)_ : If both fighters use this move, they both win, if move passes, inflicts 10 + this.STR/10 damages.  
 __Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX for this turn.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
 __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this turn.  
@@ -57,7 +57,7 @@ __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this
 ### __Other Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages (even if move failed). Always plays first.  
-__Barrel__ _(Alternate Effect)_ : Both fighters take 200 damage.  
+_(Alternate Effect)_ : Both fighters take 200 damage.  
 __Big Guy__ : Puts your opponent's DEX at 0 next turn (even if move failed).  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX to hit.  
 __Big Satan__ _(Alternate Effect)_ : All damages are sent back to the opponent for 3 turns.  
@@ -72,7 +72,7 @@ __Confused / Interrogation Point__ : Plays a random move.
 __Dead Bro__ : Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Disemboweled / Kidney Stone__ : Both players get 25 damages. Increase Kidney Curse by 1.  
 __Explosion__ (only appear after "Suicide Mook" has been used) : If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
-__Explosion__ _(Alternate Effect)_ (only appear after "Suicide Mook" has been used) : If has N-Word pass, the opponent gets 5000 damages, else self inflict the damages.  
+_(Alternate Effect)_ (only appear after "Suicide Mook" has been used) : If has N-Word pass, the opponent gets 5000 damages, else self inflict the damages.  
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney Curse by one.  
@@ -80,13 +80,13 @@ __HoBro__ : Will reverse healing and damage for this turn (even if move failed).
 __High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
 __Knockback / Swap__ : Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__ : Uses a random gods regular and special moves. Illegal(20%).  
-__Laughing Soul__ _(Alternate Effect)_ : Gives you 50 STR per moves your opponent missed.  
+_(Alternate Effect)_ : Gives you 50 STR per moves your opponent missed.  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX (even if move failed). Illegal(98%).  
-__Living God / Soup Calhoun__ _(Alternate Effect)_ : Gets a random Requiem.  
+_(Alternate Effect)_ : Gets a random Requiem.  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
-__Mook Grenade / Doom Reverse__ _(Alternate Effect)_ : Opponent takes 50 damage and has 0 DEX next turn.  
+_(Alternate Effect)_ : Opponent takes 50 damage and has 0 DEX next turn.  
 __Perhaps__ : Only Ultimate PPs can make something out of this move...  
 __Pregnant Bro__ : Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
 __Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence.  
@@ -101,14 +101,14 @@ __Scout__ : Gets +20 DEX next turn (even if move failed).
 __Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 to hit.  
 __Steel__ : All damages inflicts 10% of the original damages (even if move failed). Always plays first.  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
-__Suicide Mook__ _(Alternate Effect)_ : Gets N-Word Pass (allows to use the "Explosion" move).  
+_(Alternate Effect)_ : Gets N-Word Pass (allows to use the "Explosion" move).  
 __Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
 __Trap Sign / Ready to burst__ _(Alternate Effect)_ : If move passes, gets a doom-reverse.  
 __Turkey Bomb__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
-__YES / Truffle Historian__ _(Alternate Effect)_ : Gets a random new god.  
+_(Alternate Effect)_ : Gets a random new god.  
 
 ### __Animated Moves :__
 These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
