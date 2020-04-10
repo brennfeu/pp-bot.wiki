@@ -60,7 +60,7 @@ __Barrel__ : All damages inflicts 200% of the original damages (even if move fai
 _(Alternate Effect)_ : Both fighters take 200 damage.  
 __Big Guy__ : Puts your opponent's DEX at 0 next turn (even if move failed).  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX to hit.  
-__Big Satan__ _(Alternate Effect)_ : All damages are sent back to the opponent for 3 turns.  
+_(Alternate Effect)_ : All damages are sent back to the opponent for 3 turns.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
