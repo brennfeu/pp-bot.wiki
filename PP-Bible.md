@@ -132,8 +132,8 @@ __Hive Pack__ : Grants 10% chance every turn to put the opponent's DEX to 0 for 
 __Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
 __0x33s Aviators__ : /.  
 __Royal Gel__ : If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the boss attack the opponent next turn. Illegal(50%).  
-__Brain of Confusion__ : Makes the opponent choose a random move next turn.  
-__Shield of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks. Charges stacks.  
+__Brain Of Confusion__ : Makes the opponent choose a random move next turn.  
+__Shield Of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks. Charges stacks.  
 __Demon Heart__ : Gets a random eldritch god and 5 madness points.  
 __Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
 __Bone Glove__ : Applies a bleed that's based on the next attacks damage. It applies the full damage as bleed. Illegal(60%).  
@@ -144,7 +144,7 @@ __Shrimpy Truffle__ : A pet that will save you when you will take the decisive d
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
   
-__Eye of Truth__ : Generates and plays 3 moves based on your discord ID.  
+__Eye Of Truth__ : Generates and plays 3 moves based on your discord ID.  
 __Fherla Strawberry Girl__ : Both players gets insane amounts of damage (or heal if in christian mode).  
 __Melodia__ (has 33% chance to appear the 1st turn) : Activates uwu talk. Other moves can now change how the bot speaks.  
 __sex__ : Boss fight that if beaten, doubles the PP points given by the fight.  
