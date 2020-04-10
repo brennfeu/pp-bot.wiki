@@ -105,7 +105,7 @@ _(Alternate Effect)_ : Gets N-Word Pass (allows to use the "Explosion" move).
 __Tank__ : Cannot get damaged this turn. Always plays., inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
-__Trap Sign / Ready to burst__ _(Alternate Effect)_ : If move passes, gets a doom-reverse.  
+_(Alternate Effect)_ : If move passes, gets a doom-reverse.  
 __Turkey Bomb__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
 _(Alternate Effect)_ : Gets a random new god.  
