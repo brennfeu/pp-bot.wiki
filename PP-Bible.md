@@ -127,19 +127,19 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 ### __Infernal Moves :__
 These moves can appear in the movepool during Infernal Fireland. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
   
-__Worm Scarf__ : /.  
-__Hive Pack__ : Grants 10% chance every turn to put the opponent's DEX to 0 for 1 or 2 turns. +5% for other uses.  
-__Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
 __0x33s Aviators__ : /.  
-__Royal Gel__ : If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the boss attack the opponent next turn. Illegal(50%).  
-__Brain Of Confusion__ : Makes the opponent choose a random move next turn.  
-__Shield Of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks. Charges stacks.  
-__Demon Heart__ : Gets a random eldritch god and 5 madness points.  
-__Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
 __Bone Glove__ : Applies a bleed that's based on the next attacks damage. It applies the full damage as bleed. Illegal(60%).  
-__Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.  
+__Brain Of Confusion__ : Makes the opponent choose a random move next turn.  
+__Demon Heart__ : Gets a random eldritch god and 5 madness points.  
 __Gravity Globe__ : In reversed gravity, lower DEX allows to hit while higher doesn't. Always plays.  
+__Hive Pack__ : Grants 10% chance every turn to put the opponent's DEX to 0 for 1 or 2 turns. +5% for other uses.  
+__Royal Gel__ : If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the boss attack the opponent next turn. Illegal(50%).  
+__Shield Of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks. Charges stacks.  
+__Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.  
 __Shrimpy Truffle__ : A pet that will save you when you will take the decisive damages.  
+__Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
+__Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
+__Worm Scarf__ : /.  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
