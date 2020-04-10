@@ -585,6 +585,7 @@ __Tragedy__ : Skips a turn.
 To use a command, send a message following the template : "(tag the bot) (command) (optional argument)".  
 Commands :  
 __cheatpanel__ : allows you to react to any emote, allowing to cheat every move if you don't have access to the emote.  
+__civilisation__ : starts a battle against the bot, forces civilisation mode.  
 __custom__ : allows you to change your PP fighting style and your gods.  
 __duel @someone__ : starts a duel against the tagged person.  
 __hug @someone__ : starts a christian duel against the tagged person.  
