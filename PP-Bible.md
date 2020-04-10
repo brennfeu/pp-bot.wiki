@@ -526,9 +526,10 @@ __Yari Launcher__ (_post Beholster Shrine_) : If successful raid, destroys a ran
 
 ## ___Events :___
 
-__PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR.  
-__Infernal Fireland__ : Plays when 1 000 moves or more have been used. Grants access to new moves, who have unique effects for both fighters.  
+__PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR. Grants access to new moves.  
+__Infernal Fireland__ : Plays when 1 000 moves or more have been used. Grants access to new moves.  
 __Heat Death of the Universe__ : Plays when 10 000 moves or more have been used. All duels automatically ends.  
+
 __Christian Game__ : Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
 __Root of Nuisance__ : Has 5% chance occuring at the beginning of a duel. Boss fights random summon during the fight.  
 __Wild Start__ : Has 5% chance occuring at the beginning of a duel. Both fighters gets + 1 000 000 000 STR.  
