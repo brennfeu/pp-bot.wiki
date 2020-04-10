@@ -18,7 +18,7 @@ When a STR value is at 0 or below, it means you lost !
 ### __Cheats and illegal moves :__
 You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught.  
 If you don't have a charge but try using a priest move, you have 80% (regular move) or 95% (special move) chance getting caught.  
-You always get caught cheating animated moves.  
+You always get caught cheating animated / infernal moves.  
 
 If you get caught cheating and/or using an illegal move, you get -10 STR and -20 DEX, and you skip your turn. You have 10% chance being disqualified and automatically loses the fight.  
 You can't get caught if the arbitrator is blind.  
@@ -34,7 +34,7 @@ __Big PP :__ +10 STR, -5 DEX.
 __Fast PP :__ +5 DEX, -10 STR.  
 __Drunken PP :__ -15 DEX, 1/2 chance to be immune to pain and get no damage.  
 __Alien PP :__ -10 STR, +3 haemorrhage on opponent when attacked.  
-__Hockey Puck PP__ : -45 STR, -45 DEX ha ha ha you asked for it !  
+__Hockey Puck PP__ : -45 STR, -45 DEX hahaha ! 
 
 Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.  
 Having them all during the battle grants the __Ultimate PP II__, which gives 100 STR and 100 DEX.  
@@ -47,19 +47,19 @@ Having them all during the battle grants the __Ultimate PP II__, which gives 100
 
 ### __Common Moves :__
 
-__Flex Bro__ : Gives to the fighter between 30 and 200 STR. -20 DEX for this turn.  
+__Flex Bro__ : Gives to the fighter between 30 and 200 STR. -20 DEX to hit.  
 __High Five Bro__ : If both fighters use this move, they both win.  
 _(Alternate Effect)_ : If both fighters use this move, they both win, if move passes, inflicts 10 + this.STR/10 damages.  
-__Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX for this turn.  
+__Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX to hit.  
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
-__Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this turn.  
+__Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX to hit.  
 
 ### __Other Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
-__Barrel__ : All damages inflicts 200% of the original damages. Always plays. Always plays first.  
+__Barrel__ : All damages inflicts 200% of the original damages. Always plays, gets priority.  
 _(Alternate Effect)_ : Both fighters take 200 damage.  
 __Big Guy__ : Puts your opponent's DEX at 0 next turn. Always plays.  
-__Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX to hit.  
+__Big Satan__ : Each fighter makes 5 random moves. (3 out of them are forced to be legal ones). Cannot abandon randomly. -20 DEX to hit.  
 _(Alternate Effect)_ : All damages are sent back to the opponent for 3 turns.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
@@ -76,38 +76,38 @@ _(Alternate Effect)_ : If has N-Word pass, the opponent gets 5000 damages, else 
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney Curse by one.  
-__HoBro__ : Will reverse healing and damage for this turn. Always plays. Always plays first.  
+__HoBro__ : Will reverse healing and damage for this turn. Always plays, gets priority.  
 __High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
 __Knockback / Swap__ : Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__ : Uses a random gods regular and special moves. Works for both fighters when used by non-fighters. Illegal(20%).  
 _(Alternate Effect)_ : Gives you 50 STR per moves your opponent missed.  
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. Always plays. Illegal(98%).  
 _(Alternate Effect)_ : Gets a random Requiem.  
-__Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
+__Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX to hit.  
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 _(Alternate Effect)_ : Opponent takes 50 damage and has 0 DEX next turn.  
-__Perhaps__ : Only Ultimate PPs can make something out of this move..  
+__Perhaps__ : Skips your turn. however if you have Ultimate PP, it has 4 possible outcome : Forces events to happen every turn, try to use the "Living God" move (33% chance), doubles natural stats of both fighters, or forcing both fighters' DEX to 0.  
 __Pregnant Bro__ : Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
-__Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence.  
+__Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence, and starts at 5.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
 __Root Of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
 __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(30%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX to hit.  
-__Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
+__Save Me Sign__ : Heals 50 STR, can be used by non-fighters in which case both fighters gets healed.  
 __SawBlade__ : +5 haemorrhage on the opponent.  
 __Scout__ : Gets +20 DEX next turn. Always plays.  
-__Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 to hit.  
-__Steel__ : All damages inflicts 10% of the original damages. Always plays. Always plays first.  
+__Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX to hit.  
+__Steel__ : All damages inflicts 10% of the original damages. Always plays, gets priority.  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
 _(Alternate Effect)_ : Gets N-Word Pass (allows to use the "Explosion" move).  
-__Tank__ : Cannot get damaged this turn. Always plays., inflicts 1000 damage. Illegal(80%).  
+__Tank__ : Cannot get damaged this turn, inflicts 1000 damage. The protection always plays .Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
 _(Alternate Effect)_ : If move passes, gets a doom-reverse.  
 __Turkey Bomb__ : Both players gets 300 STR, but they also explode in 5 turns. Eating again resets the clock. Removes circumcision and makes overcircumcision into circumcision for both players.  
-__YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX for this turn. Illegal(10%).  
+__YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX to hit.  
 _(Alternate Effect)_ : Gets a random new god.  
 
 ### __Animated Moves :__
@@ -152,6 +152,7 @@ __sex__ : Boss fight that if beaten, doubles the PP points given by the fight.
 ## ___Gods :___
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
+You can also select gods instead of having them randomly chosen, by using the "custom" command.
 
 ___- 700IQ :___  
 __Regular move :__ Heals half of the total taken damages.  
@@ -247,7 +248,7 @@ __Special move :__ Gets +200 STR and +20 DEX. Looses 20 STR per turn. Stops at 4
 
 ### __Eldritch Ones :__
 
-When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except you can get a 4th god if it is an eldritch one.  
+When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except they all have a passive ability, and you cannot have more than one eldritch god.  
 
 ___- Ancient Fungus___ _(Demonic Truffle Historian)_ ___:___  
 __Regular move :__ Gets a special charge, removes the opponent's charges.  
@@ -447,7 +448,9 @@ __Xenomorph__ : Inflicts this.DEX/2 damages.
 
 ### __Requiems :__
 
-Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the __SpecialAbility move__ that can appear randomly. To evolve, one's Stånd must have at least 10 Quickening Charges (see "Brolander" move) and use the "Satan Hand" move.  
+Stånds can evolve into a "Requiem" version of itself. This makes the Stånd have +200 STR and +30 DEX as well as having a new random ability. This new ability is triggered when performing the __SpecialAbility move__ that can appear randomly.  
+To evolve, one's Stånd must have at least 10 Quickening Charges (see "Brolander" move) and use the "Satan Hand" move.  
+
 Requiem moves always happens, no matter the DEX. Requiem moves have a 5 turns cooldown and add 1000 to the move count.  
 When the time stops, damages are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
 
