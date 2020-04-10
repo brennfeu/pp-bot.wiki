@@ -56,16 +56,16 @@ __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX for this
 
 ### __Other Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
-__Barrel__ : All damages inflicts 200% of the original damages (even if move failed). Always plays first.  
+__Barrel__ : All damages inflicts 200% of the original damages. Always plays. Always plays first.  
 _(Alternate Effect)_ : Both fighters take 200 damage.  
-__Big Guy__ : Puts your opponent's DEX at 0 next turn (even if move failed).  
+__Big Guy__ : Puts your opponent's DEX at 0 next turn. Always plays.  
 __Big Satan__ : Each player makes 5 random moves. (3 legal moves and 2 moves that can be legal or not). Cannot abandon randomly. -20 DEX to hit.  
 _(Alternate Effect)_ : All damages are sent back to the opponent for 3 turns.  
 __Boomerang__ : During the next 3 turns, your attacks will happen twice.  
 __Bombardment__ : Inflicts 1000 damages to both fighters. Illegal(60%).  
 __Brennijov / Brenn__ : Each stats of every players gets between +50 and -50.  
 __Brocketeer Dive__ : Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(25%).  
-__Bronan Slam__ : Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed.  
+__Bronan Slam__ : Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed. Always plays if already charging.  
 __Bullet__ : Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DEX to hit.    
 __Cheers Bro__ : Gives you a Drunken PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
 __Confused / Interrogation Point__ : Plays a random move.  
@@ -76,18 +76,18 @@ _(Alternate Effect)_ : If has N-Word pass, the opponent gets 5000 damages, else 
 __Facehugged__ : Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__ : Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
 __Headless / Big Kidney Stone__ : Both players get 50 damages. Increase Kidney Curse by one.  
-__HoBro__ : Will reverse healing and damage for this turn (even if move failed). Always plays first.  
+__HoBro__ : Will reverse healing and damage for this turn. Always plays. Always plays first.  
 __High Five Emote__ : Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
 __Knockback / Swap__ : Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__ : Uses a random gods regular and special moves. Works for both fighters when used by non-fighters. Illegal(20%).  
 _(Alternate Effect)_ : Gives you 50 STR per moves your opponent missed.  
-__Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX (even if move failed). Illegal(98%).  
+__Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. Always plays. Illegal(98%).  
 _(Alternate Effect)_ : Gets a random Requiem.  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX for this turn.  
 __MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 _(Alternate Effect)_ : Opponent takes 50 damage and has 0 DEX next turn.  
-__Perhaps__ : Only Ultimate PPs can make something out of this move...  
+__Perhaps__ : Only Ultimate PPs can make something out of this move..  
 __Pregnant Bro__ : Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
 __Pig__ : Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence.  
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
@@ -97,12 +97,12 @@ __Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn.
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX to hit.  
 __Save Me Sign__ : Both players get 50 STR, can be used by non-fighters.  
 __SawBlade__ : +5 haemorrhage on the opponent.  
-__Scout__ : Gets +20 DEX next turn (even if move failed).  
+__Scout__ : Gets +20 DEX next turn. Always plays.  
 __Spook Bro / Overcircumcised__ : Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 to hit.  
-__Steel__ : All damages inflicts 10% of the original damages (even if move failed). Always plays first.  
+__Steel__ : All damages inflicts 10% of the original damages. Always plays. Always plays first.  
 __Suicide Mook__ : Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
 _(Alternate Effect)_ : Gets N-Word Pass (allows to use the "Explosion" move).  
-__Tank__ : Cannot get damaged this turn (even if move failed), inflicts 1000 damage. Illegal(80%).  
+__Tank__ : Cannot get damaged this turn. Always plays., inflicts 1000 damage. Illegal(80%).  
 __Time Kick / Hockey Puck__ : Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__ : If the opponent uses his move this turn, he will have 0 DEX next turn.  
 __Trap Sign / Ready to burst__ _(Alternate Effect)_ : If move passes, gets a doom-reverse.  
@@ -116,13 +116,30 @@ These moves can appear in the movepool during PP Armageddon. They can also very 
 __Boom Loop__ : All damages are doubled for 7 turns.  
 __Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
 __Cageless__ : Grants an extra life. When used, the characted is reset.  
-__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results (even if move failed).  
+__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results. Always plays.  
 __Flag__ : Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
 __Satan Laughing__ : Reset all stats to 10 and remove all haemorrhage for both players.  
 __Sign__ : Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
 __Super Checkpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
 __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the opponent uses the "RootOfNuisance" move.  
+
+### __Infernal Moves :__
+These moves can appear in the movepool during Infernal Fireland. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
+  
+__Worm Scarf__ : /.  
+__Hive Pack__ : Grants 10% chance every turn to put the opponent's DEX to 0 for 1 or 2 turns. +5% for other uses.  
+__Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
+__0x33s Aviators__ : /.  
+__Royal Gel__ : If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the boss attack the opponent next turn. Illegal(50%).  
+__Brain of Confusion__ : Makes the opponent choose a random move next turn.  
+__Shield of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks. Charges stacks.  
+__Demon Heart__ : Gets a random eldritch god and 5 madness points.  
+__Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
+__Bone Glove__ : Applies a bleed that's based on the next attacks damage. It applies the full damage as bleed. Illegal(60%).  
+__Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.  
+__Gravity Globe__ : In reversed gravity, lower DEX allows to hit while higher doesn't. Always plays.  
+__Shrimpy Truffle__ : A pet that will save you when you will take the decisive damages.  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
@@ -240,7 +257,7 @@ ___Special Effects :___ Starts with the "eldritch friendly" effect (see the "Dic
 ___- Cthulhu___ _(Great Priest of the Outer Gods)_ ___:___  
 __Regular move :__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn.  
 __Special move :__ Gives the opponent 15 madness stacks (see "The Scythe of Cosmic Chaos" ability).  
-___Special Effects :___ Starts with 100 STR.  
+___Special Effects :___ Starts with 100 STR and a Cthulhu Shield stack.  
 
 ___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
 __Regular move :__ Gets a special charge, overcircumcised and +10DEX.  
@@ -556,7 +573,7 @@ __Mega Movepool__ : 20 random moves are allowed for this turn.
 __Nudist Beach__ : Both fighters gets negative effects removed.  
 __Obamium__ (1000+ moves) : Movepool gives access to 3 more moves : Obamahedron (both players gets random STR), Obamasphere (both players gets random DEX) and Obomba (kills both fighters).  
 __Penis Inquisition__ : The fighter with the higher STR value gets damaged by STR/10.  
-__PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers...  
+__PP-Net Rising__ (5% chance) : PP-Net grows more sentient and gets more powers..  
 __PP Blessing__ (30+ moves) : Every fighter gets every god and every fighting style.  
 __PP Enlightenment__ : All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__ : Illegal moves can now be used freely but the judge can still see you if you use unavailable moves.  
