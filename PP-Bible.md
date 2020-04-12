@@ -238,6 +238,10 @@ ___- Kurisu :___
 __Regular move :__ +15 DEX for 5 turns. Skips the last turn.  
 __Special move :__ Cancels all 5 last taken damages attacks.  
 
+___- Lan Fan :___  
+__Regular move :__ Inflicts 10 + this.STR/10 damages. Has 50% chance to critical hit.  
+__Special move :__ Gets +10 DEX. If has higher DEX, attacks will also inflict the difference of DEX damages.  
+
 ___- Mikasa :___  
 __Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
 __Special move :__ Will now use the moves twice. Stacks with the boomerang.  
