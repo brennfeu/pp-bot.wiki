@@ -84,7 +84,7 @@ _(Alternate Effect)_ : Gives you 50 STR per moves your opponent missed.
 __Living God / Soup Calhoun__ : Gets 10 000 STR and 10 000 DEX. Always plays. Illegal(98%).  
 _(Alternate Effect)_ : Gets a random Requiem.  
 __Meat Bro / Circumcised__ : Removes any bad status effect. Cannot be circumcised after that. +20 DEX to hit.  
-__MeltBro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
+__Melt Bro__ : Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
 __Mook Grenade / Doom Reverse__ : If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 _(Alternate Effect)_ : Opponent takes 50 damage and has 0 DEX next turn.  
 __Perhaps__ : Skips your turn. however if you have Ultimate PP, it has 4 possible outcome : Forces events to happen every turn, try to use the "Living God" move (33% chance), doubles natural stats of both fighters, or forcing both fighters' DEX to 0.  
