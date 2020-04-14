@@ -228,11 +228,7 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 ### __Waifus :__
 
-When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.  
-
-___- Akiho :___  
-__Regular move :__ Opponent has 0 DEX next turn.  
-__Special move :__ In 10 turns, gets a robot that tanks 1000 damages and inflicts 25 per turn.  
+When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.   
 
 ___- Kurisu :___  
 __Regular move :__ +15 DEX for 5 turns. Skips the last turn.  
@@ -241,6 +237,10 @@ __Special move :__ Cancels all 5 last taken damages attacks.
 ___- Lan Fan :___  
 __Regular move :__ Inflicts 10 + this.STR/10 damages. Has 50% chance to critical hit.  
 __Special move :__ Gets +10 DEX. If has higher DEX, attacks will also inflict the difference of DEX damages.  
+
+___- Megumin :___  
+__Regular move :__ Grants 1 explosion magic points.  
+__Special move :__ Inflicts this.STR * [magic points] / 10 damages. Has 0 DEX for the next 3 turns.  
 
 ___- Mikasa :___  
 __Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
