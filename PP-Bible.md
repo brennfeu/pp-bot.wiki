@@ -190,17 +190,17 @@ ___- Hermit :___
 __Regular move :__ Gets a random eldritch god every 2 uses.  
 __Special move :__ Gets a random Stand ability.  
 
-___- Hitler :___  
-__Regular move :__ Jew priests are now illegal (20%).  
-__Special move :__ The opponent uses the RootOfNuisance move if he is a jew priest.  
-
-___- Jew :___  
-__Regular move :__ Gets a new Special Charge in 3 turns.  
-__Special move :__ Gets a new Regular Charge in 3 turns.  
+___- Despot :___  
+__Regular move :__ Minecraft Villager priests are now illegal (20% every turn).  
+__Special move :__ The opponent uses the RootOfNuisance move if he is a Minecraft Villager priest.  
 
 ___- LeprePuds :___  
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move :__ If negative DEX, get DEX = 0, then get +20 DEX.  
+
+___- Minecraft Villager :___  
+__Regular move :__ Gets a new Special Charge in 3 turns.  
+__Special move :__ Gets a new Regular Charge in 3 turns.  
 
 ___- Mongo :___  
 __Regular move :__ Heals 50HP.  
@@ -302,10 +302,13 @@ ___- Avatar of Tz'arkan :___
 __Hermit__ + __Satan__ = +50 STR.  
 
 ___- Big Nose :___  
-__Jew__ + __Espinoza__ = Makes espinoza's moves twice as powerful.  
+__Minecraft Villager__ + __Espinoza__ = Makes espinoza's moves twice as powerful.  
 
 ___- Debilus Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
+
+___- Despot Villager Paradox :___  
+__Despot__ + __Minecraft Villager__ = Gets 10% chance to change the current move by the confused move.  
 
 ___- Eldritch Gang :___  
 __DickDickSon666__ + __[Any Eldritch God]__ = Has 10% chance for attacks to happen twice.  
@@ -321,9 +324,6 @@ __Mongo__ + __Satan__ = Can cheat the "Sword" move.
 
 ___- Infinite Intellect :___  
 __700IQ__ + __Time Cube__ = Reverses the use of RootOfNuisance to the opponent (when chosen move).  
-
-___- Jew-Hitler Paradox :___  
-__Hitler__ + __Jew__ = Gets 10% chance to change the current move by the confused move.  
 
 ___- Master of Time :___  
 __Time Cube__ + __Kurisu__ = Doubles time stop durations.  
