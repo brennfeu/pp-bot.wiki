@@ -170,6 +170,10 @@ ___- Country Music Brenn :___
 __Regular move :__ The Pig buff gets 3 times more efficient.  
 __Special move :__ The Opponent gets an Hockey Puck PP.   
 
+___- Despot :___  
+__Regular move :__ Minecraft Villager priests are now illegal (20% every turn).  
+__Special move :__ The opponent uses the RootOfNuisance move if he is a Minecraft Villager priest.  
+
 ___- DickDickSon666 :___  
 __Regular move :__ +20% of power when chosen by TruffleHistorian / YES move and cancels all the opponent's eldritch god moves. If both fighters have used this move, summons Cthulhu next turn.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
@@ -189,10 +193,6 @@ __Special move :__ Gets as much natural DEX as natural STR.
 ___- Hermit :___  
 __Regular move :__ Gets a random eldritch god every 2 uses.  
 __Special move :__ Gets a random Stand ability.  
-
-___- Despot :___  
-__Regular move :__ Minecraft Villager priests are now illegal (20% every turn).  
-__Special move :__ The opponent uses the RootOfNuisance move if he is a Minecraft Villager priest.  
 
 ___- LeprePuds :___  
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
