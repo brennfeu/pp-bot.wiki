@@ -132,7 +132,7 @@ __Bone Glove__ : Applies a bleed that's based on the next attacks damage. It app
 __Brain Of Confusion__ : Makes the opponent choose a random move next turn.  
 __Demon Heart__ : Gets a random eldritch god and 5 madness points.  
 __Gravity Globe__ : In reversed gravity, lower DEX allows to hit while higher doesn't. Always plays.  
-__Hive Pack__ : Grants 10% chance every turn to put the opponent's DEX to 0 for 1 or 2 turns. +5% for other uses.  
+__Hive Pack__ : Grants 10% chance every turn to put the opponent's DEX to 0 for 1 or 2 turns. +20% for first use.  
 __Royal Gel__ : If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the boss attack the opponent next turn. Illegal(50%).  
 __Shield Of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks. Charges stacks.  
 __Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.  
@@ -239,8 +239,8 @@ __Regular move :__ Inflicts 10 + this.STR/10 damages. Has 50% chance to critical
 __Special move :__ Gets +10 DEX. If has higher DEX, attacks will also inflict the difference of DEX damages.  
 
 ___- Megumin :___  
-__Regular move :__ Grants 1 explosion magic points.  
-__Special move :__ Inflicts this.STR * [magic points] / 10 damages. Has 0 DEX for the next 3 turns.  
+__Regular move :__ Grants 5 explosion magic points.  
+__Special move :__ Grants 3 explosion magic points and inflicts this.STR * [magic points] / 10 damages. Has 0 DEX for the next 3 turns.  
 
 ___- Mikasa :___  
 __Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
