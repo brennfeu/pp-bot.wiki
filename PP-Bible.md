@@ -139,7 +139,7 @@ __Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.
 __Shrimpy Truffle__ : A pet that will save you when you will take the decisive damages.  
 __Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
 __Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
-__Worm Scarf__ : /.  
+__Worm Scarf__ : Becomes immune to attacks for 3 turns. Illegal(40%).  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
@@ -382,10 +382,6 @@ ___- Illud Divinum Insanus :___
 __Summon Combo :__ Flex, LivingGod, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
 
-___- Iron Maiden :___  
-__Summon Combo :__ LaughSoul, MeatBro, Steel.  
-__Special Effects :__ Cannot be damaged for the first 3 turns and all damages are reduced by 10.  
-
 ___- Parallel Minds :___  
 __Summon Combo :__ Perhaps, Perhaps.  
 __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX.  
@@ -393,6 +389,10 @@ __Special Effects :__ If both stands does the same move, gets +15 STR and +5 DEX
 ___- Shadow Gallery :___  
 __Summon Combo :__ Trap, Satan, RootOfNuisance.  
 __Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.   
+
+___- Somewhere in Time :___  
+__Summon Combo :__ LaughSoul, MeatBro, Steel.  
+__Special Effects :__ Has +5 DEX and all damages are reduced by 10.  
 
 ___- Space Metal :___  
 __Summon Combo :__ Facehugger, Steel.  
