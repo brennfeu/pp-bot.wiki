@@ -575,7 +575,7 @@ __Free Lives Riot__ (2% chance) : Another boss fight, but easier, and it desn't 
 __Gods Birthday Gift__ (10% chance) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chances) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter choses his opponent's move for this turn.  
-__Kaiju Attack__ (30+ moves) : A random fighter takes 150 damages. If in civilisation mode, instead, a random fighter has to fight a 1000 STR Kaiju before attacking the opponent.  
+__Kaiju Attack__ (30+ moves) : In civilisation mode, a random fighter has to fight a 1000 STR Kaiju before attacking the opponent.  
 __Mega Movepool__ : 20 random moves are allowed for this turn.  
 __Nudist Beach__ : Both fighters gets negative effects removed.  
 __Obamium__ (1000+ moves) : Movepool gives access to 3 more moves : Obamahedron (both players gets random STR), Obamasphere (both players gets random DEX) and Obomba (kills both fighters).  
