@@ -170,10 +170,6 @@ ___- Country Music Brenn :___
 __Regular move :__ The Pig buff gets 3 times more efficient.  
 __Special move :__ The Opponent gets an Hockey Puck PP.   
 
-___- Despot :___  
-__Regular move :__ Minecraft Villager priests are now illegal (20% every turn).  
-__Special move :__ The opponent uses the RootOfNuisance move if he is a Minecraft Villager priest.  
-
 ___- DickDickSon666 :___  
 __Regular move :__ +20% of power when chosen by TruffleHistorian / YES move and cancels all the opponent's eldritch god moves. If both fighters have used this move, summons Cthulhu next turn.  
 __Special move :__ BigSatan is the only available move until its 1/4 chance to stop.  
@@ -193,6 +189,10 @@ __Special move :__ Gets as much natural DEX as natural STR.
 ___- Hermit :___  
 __Regular move :__ Gets a random eldritch god every 2 uses.  
 __Special move :__ Gets a random Stand ability.  
+
+___- Hitler :___  
+__Regular move :__ Minecraft Villager priests are now illegal (20% every turn).  
+__Special move :__ The opponent uses the RootOfNuisance move if he is a Minecraft Villager priest.  
 
 ___- LeprePuds :___  
 __Regular move :__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
@@ -307,9 +307,6 @@ __Minecraft Villager__ + __Espinoza__ = Makes espinoza's moves twice as powerful
 ___- Debilus Team :___  
 __Salt King__ + __Brenn__ = Cannot have a negative DEX.  
 
-___- Despot Villager Paradox :___  
-__Despot__ + __Minecraft Villager__ = Gets 10% chance to change the current move by the confused move.  
-
 ___- Eldritch Gang :___  
 __DickDickSon666__ + __[Any Eldritch God]__ = Has 10% chance for attacks to happen twice.  
 
@@ -330,6 +327,9 @@ __Time Cube__ + __Kurisu__ = Doubles time stop durations.
 
 ___- Obvious Tentacle Joke :___  
 __Cthulhu__ + __[Any Waifu]__ = Each tentacle attack gives 1 stack of acid.  
+
+___- Racial Paradox :___  
+__Hitler__ + __Minecraft Villager__ = Gets 10% chance to change the current move by the confused move.  
 
 ___- Salt Master :___  
 __Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damages the opponent by the same amount.  
