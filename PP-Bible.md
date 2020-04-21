@@ -127,7 +127,7 @@ __Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings
 ### __Infernal Moves :__
 These moves can appear in the movepool during Infernal Fireland. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
   
-__0x33s Aviators__ : /.  
+__0x33s Aviators__ : Makes infernal abilities (guitar/synth solos) moves twice as long.  
 __Bone Glove__ : Applies a bleed that's based on the next attacks damage. It applies the full damage as bleed. Illegal(60%).  
 __Brain Of Confusion__ : Makes the opponent choose a random move next turn.  
 __Demon Heart__ : Gets a random eldritch god and 5 madness points.  
