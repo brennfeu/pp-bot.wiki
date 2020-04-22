@@ -234,10 +234,6 @@ ___- Kurisu :___
 __Regular move :__ +15 DEX for 5 turns. Skips the last turn.  
 __Special move :__ Cancels all 5 last taken damages attacks.  
 
-___- Lan Fan :___  
-__Regular move :__ Inflicts 10 + this.STR/10 damages. Has 50% chance to critical hit.  
-__Special move :__ Gets +10 DEX. If has higher DEX, attacks will also inflict the difference of DEX damages.  
-
 ___- Megumin :___  
 __Regular move :__ Grants 5 explosion magic points.  
 __Special move :__ Grants 3 explosion magic points and inflicts this.STR * [magic points] / 10 damages. Has 0 DEX for the next 3 turns.  
