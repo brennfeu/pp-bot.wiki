@@ -139,7 +139,7 @@ __Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.
 __Shrimpy Truffle__ : A pet that will save you when you will take the decisive damages.  
 __Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
 __Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
-__Worm Scarf__ : Becomes immune to attacks for 3 turns. Illegal(40%).  
+__Worm Scarf__ : Becomes immune to attacks for 3 turns. Illegal(20%).  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
@@ -326,6 +326,9 @@ __Cthulhu__ + __[Any Waifu]__ = Each tentacle attack gives 1 stack of acid.
 
 ___- Racial Paradox :___  
 __Hitler__ + __Minecraft Villager__ = Gets 10% chance to change the current move by the confused move.  
+
+___- Ram Ranch :___  
+__Fabio__ + __Country Music Brenn__ = Event that plays at the start of the match (won't work if acquired later in the battle). Both fighters starts with boner status effect.  
 
 ___- Salt Master :___  
 __Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damages the opponent by the same amount.  
