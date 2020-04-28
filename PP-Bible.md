@@ -246,6 +246,10 @@ ___- Mikasa :___
 __Regular move :__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
 __Special move :__ Will now use the moves twice. Stacks with the boomerang.  
 
+___- Priestess :___  
+__Regular move :__ Heals 10 STR.  
+__Special move :__ Opponent cannot use his gods' powers.  
+
 ___- Ryuko :___  
 __Regular move :__ Stackable Effect that grants +5% critical hit.  
 __Special move :__ Gets +200 STR and +20 DEX. Looses 20 STR per turn. Stops at 40- STR.  
