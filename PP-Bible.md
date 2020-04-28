@@ -230,6 +230,10 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.   
 
+___- Jibril :___  
+__Regular move :__ If has higher DEX, attacks will also inflict the difference of DEX damages.  
+__Special move :__ Inflicts this.STR*5 damages. Loses 90% of STR.
+
 ___- Kurisu :___  
 __Regular move :__ +15 DEX for 5 turns. Skips the last turn.  
 __Special move :__ Cancels all 5 last taken damages attacks.  
