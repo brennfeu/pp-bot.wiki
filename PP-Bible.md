@@ -593,7 +593,7 @@ __PP Enlightenment__ : All moves can now be used for this turn. Illegal moves ar
 __PP Purge__ : Illegal moves can now be used freely but the judge can still see you if you use unavailable moves.  
 __Sexual Confusion__ : PPs are now only able to use the confused move for this turn.  
 __Tragedy__ : Skips a turn.  
-__Wyndoella kills Pudding__ : Ultimate Boss Fight. Only Heat Death of the Universe allows to win.  
+__Wyndoella kills Pudding__ (1000+ moves) : Ultimate Boss Fight. Only Heat Death of the Universe allows to win.  
 
 ## ___Commands :___
 
