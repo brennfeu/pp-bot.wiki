@@ -415,7 +415,7 @@ __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is bei
 
 ___- The House of Atreus :___  
 __Summon Combo :__ God Regular Move, Alert.  
-__Special Effects :__ Can use the God Regular Move ("punchpp") which inflicts 10 damages and heals 10 HP.  
+__Special Effects :__ Can use the SpecialAbiilty Move which heals 30 HP.  
 
 ___- The Perfect Machine :___  
 __Summon Combo :__ Steel, LivingGod.  
@@ -431,7 +431,7 @@ __Special Effects :__ Has 25% chance to reflect damages.
 
 ___- Titans of Creation :___  
 __Summon Combo :__ Flex, Steel.  
-__Special Effects :__ Gets healed instead of damaged for 3 turns.  
+__Special Effects :__ Gets healed instead of damaged for 3 turns. Each successful hit heals 10 HP.  
 
 ___- Virus :___  
 __Summon Combo :__ MeatBro, RedPill, YES.  
@@ -509,25 +509,25 @@ __YV Shrine__ : Grants 25% chance to get 100 STR per turn, and grants access to 
 When summoning an unit, it has 5% chance to be jammed. It multiplies its military power by 2 and grants the "Jammed" tag to the army.  
 Army effects do not stack, having multiple units that grants the same effect won't grant the effect multiple times.  
 
-__Agonizer__ (_post Familiar Shrine_) : 500 MP. Army resets in 3 turns.  
-__Bandana Bullet Kin__ (_post Familiar Shrine_) : 60 MP.  
-__Bullet Kin__ (_post Familiar Shrine_) : 40 MP.  
-__Chain Gunner__ (_post Blood Shrine_) : 300 MP.  
-__Chancebulon__ (_post Dice Shrine_) : 20*[1-20] MP. When a raid is successful, triggers a raid again with available military power.  
-__Confirmed__ (_post Challenge Shrine_) : 500 MP. Has 50% chance of double damage.  
-__Cubulead__ (_post Glass Shrine_) : 240 MP.  
-__Cubulon__ (_post Glass Shrine_) : 200 MP. When a raid is successful, triggers a raid again with available military power.  
-__Gun Nut__ (_post Blood Shrine_) : 200 MP.    
-__Gunreaper__ (_post Ammo Shrine_) : 60 MP. Regains lost military power after 3 turns.  
+__Agonizer__ (_post Familiar Shrine_) : 1000 MP. Army resets in 3 turns.  
+__Bandana Bullet Kin__ (_post Familiar Shrine_) : 120 MP.  
+__Bullet Kin__ (_post Familiar Shrine_) : 80 MP.  
+__Chain Gunner__ (_post Blood Shrine_) : 600 MP.  
+__Chancebulon__ (_post Dice Shrine_) : 40*[1-40] MP. When a raid is successful, triggers a raid again with available military power.  
+__Confirmed__ (_post Challenge Shrine_) : 1000 MP. Has 50% chance of double damage.  
+__Cubulead__ (_post Glass Shrine_) : 480 MP.  
+__Cubulon__ (_post Glass Shrine_) : 400 MP. When a raid is successful, triggers a raid again with available military power.  
+__Gun Nut__ (_post Blood Shrine_) : 400 MP.    
+__Gunreaper__ (_post Ammo Shrine_) : 120 MP. Regains lost military power after 3 turns.  
 __Killithid__ (_post Beholster Shrine_) : 0 MP. Steals 200 military power of your opponent.  
-__Lord Of The Jammed__ (_post Ammo Shrine_) : 100 MP. Regains lost military power after 3 turns, Jammed Army.  
-__Muzzle Flare__ (_post Glass Shrine_) : 200 MP.  
-__Muzzle Wisp__ (_post Glass Shrine_) : 1000 MP. Has 25% chance reducing military to 0 when attacking.  
-__Phaser Spider__ (_post Beholster Shrine_) : 20 MP. 1/4 of the army power are direct damages.  
-__Shelleton__ (_post Ammo Shrine_) : 100 MP. Military Power is multiplied by 1.5 for defence.  
-__Skullet__ (_post Cleanse Shrine_) : 40 MP. Military Power is multiplied by 1.5 for defence.  
-__Skullmet__ (_post Cleanse Shrine_) : 100 MP.  
-__Spectral Gun Nut__ (_post Blood Shrine_) : 100 MP. 1/4 of the army power are direct damages.  
+__Lord Of The Jammed__ (_post Ammo Shrine_) : 200 MP. Regains lost military power after 3 turns, Jammed Army.  
+__Muzzle Flare__ (_post Glass Shrine_) : 400 MP.  
+__Muzzle Wisp__ (_post Glass Shrine_) : 2000 MP. Has 25% chance reducing military to 0 when attacking.  
+__Phaser Spider__ (_post Beholster Shrine_) : 40 MP. 1/4 of the army power are direct damages.  
+__Shelleton__ (_post Ammo Shrine_) : 200 MP. Military Power is multiplied by 1.5 for defence.  
+__Skullet__ (_post Cleanse Shrine_) : 80 MP. Military Power is multiplied by 1.5 for defence.  
+__Skullmet__ (_post Cleanse Shrine_) : 200 MP.  
+__Spectral Gun Nut__ (_post Blood Shrine_) : 200 MP. 1/4 of the army power are direct damages.  
 
 ### __Effect Moves :__
 
