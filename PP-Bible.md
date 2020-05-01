@@ -110,20 +110,6 @@ __Turkey Bomb__ : Both players gets 300 STR, but they also explode in 5 turns. E
 __YES / Truffle Historian__ : A random fighter plays between 1 and 25 random moves. -20 DEX to hit.  
 _(Alternate Effect)_ : Gets a random new god.  
 
-### __Animated Moves :__
-These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
-  
-__Boom Loop__ : All damages are doubled for 7 turns.  
-__Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
-__Cageless__ : Grants an extra life. When used, the characted is reset.  
-__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results. Always plays.  
-__Flag__ : Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
-__Satan Laughing__ : Reset all stats to 10 and remove all haemorrhage for both players.  
-__Sign__ : Uses all moves except for the animated moves and "Root of Nuisance".  
-__Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
-__Super Checkpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
-__Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the opponent uses the "RootOfNuisance" move.  
-
 ### __Infernal Moves :__
 These moves can appear in the movepool during Infernal Fireland. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
   
@@ -140,6 +126,20 @@ __Shrimpy Truffle__ : A pet that will save you when you will take the decisive d
 __Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
 __Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
 __Worm Scarf__ : Becomes immune to attacks for 3 turns. Illegal(20%).  
+
+### __Animated Moves :__
+These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
+  
+__Boom Loop__ : All damages are doubled for 7 turns.  
+__Cage / Sacrifice__ : Uses the normal and special moves of 5 random gods.  
+__Cageless__ : Grants an extra life. When used, the characted is reset.  
+__Dual Boom Loop__ : All fighters use their moves for 7 turns, no matter the DEX test results. Always plays.  
+__Flag__ : Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
+__Satan Laughing__ : Reset all stats to 10 and remove all haemorrhage for both players.  
+__Sign__ : Uses all moves except for the animated moves and "Root of Nuisance".  
+__Singular Explosion__ : Inflicts 1 000 000 000 damages to both players in 5 turns. Using the move again resets the clock.  
+__Super Checkpoint__ : Saves the current state of the battle. When the battle ends, it will go back to the save state.  
+__Triggered__ : Transforms one god to Salt King. If the fighter has 3 Salt Kings, the opponent uses the "RootOfNuisance" move.  
 
 ### __Rare Moves :__
 These moves can appear very rarely at any moment.  
@@ -557,8 +557,8 @@ __Yari Launcher__ (_post Beholster Shrine_) : If successful raid, destroys a ran
 
 ## ___Events :___
 
-__PP Armageddon__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR. Grants access to new moves.  
-__Infernal Fireland__ : Plays when 1 000 moves or more have been used. Grants access to new moves.  
+__Infernal Fireland__ : Plays when 100 moves or more have been used. Each fighter gets 1 000 STR. Grants access to new moves. Also grants access to the SpecialAbility move which allows to trigger your instrument's special powers.  
+__PP Armageddon__ : Plays when 1 000 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR. Grants access to new moves.  
 __Heat Death of the Universe__ : Plays when 10 000 moves or more have been used. All duels automatically ends.  
 
 __Christian Game__ : Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
