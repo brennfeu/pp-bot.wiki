@@ -635,7 +635,7 @@ __Spawn condition :__ "PP Net Rising" Event (step 4 & 5).
 
 ___- PP-Net Hive-Mind :___  
 __Stats :__ 20 000 HP, deals 100 damages.  
-__Spawn condition :__ "PP Net Rising" Event (step 6).  
+__Spawn condition :__ "PP Net Rising" Event (step 8).  
 __Special :__ Triggers PP Terminator boss fight when defeated.  
 
 ___- PP Terminator :___  
