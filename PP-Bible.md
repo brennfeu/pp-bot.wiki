@@ -599,56 +599,56 @@ __Wyndoella kills Pudding__ (1000+ moves) : Ultimate Boss Fight. Only Heat Death
 
 The game features many bosses to fight. During a boss fight, both fighters' moves always pass. Killing a boss grants +1DEX and +30STR for 10 turns.  
   
-___ - Cthulhu :___  
+___- Cthulhu :___  
 __Stats :__ 10 000 HP, deals 50 damages.  
 __Spawn condition :__ "Cthulhu Awakening" Event.  
 __Special :__ Both fighter wins when killed.  
 
-___ - Espinoza Raid Boss :___  
+___- Espinoza Raid Boss :___  
 __Stats :__ 1 HP, deals 30 damages.  
 __Spawn condition :__ When a boss dies, it has a low chance to be revealed that it was in fact Espinoza.  
 __Special :__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
-___ - Free Lives HQ :___  
+___- Free Lives HQ :___  
 __Stats :__ 500 HP, deals 20 damages.  
 __Spawn condition :__ "Free Lives Riot" Event.  
 
-___ - Moon Lord :___  
+___- Moon Lord :___  
 __Stats :__ 500 000 HP, deals 2 000 damages.  
 __Spawn condition :__ "Cthulhu Awakening" Event when there already is a Cthulhu boss fight.  
 __Special :__ Grants the "PP Expert" role when defeated, which allows to get eldritch gods, and up to 4 gods instead of 3.  
 The "Cthulhu Awakening" Event grants the Moon Lord 500 000 additional HP.  
 The "Blood Moon" Event grants the Moon Lord twice the damages for this turn only.  
 
-___ - Obamium Espinoza :___  
+___- Obamium Espinoza :___  
 __Stats :__ 1 HP, deals 30 damages.  
 __Spawn condition :__ If the "Obamium" event has been played, has 75% to spawn instead of Raid Boss Espinoza.  
 __Special :__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
-___ - PP Harvester :___  
+___- PP Harvester :___  
 __Stats :__ 1 500 HP, deals 50 damages.  
 __Spawn condition :__ "PP Net Rising" Event (step 6).  
 
-___ - PP Police :___  
+___- PP Police :___  
 __Stats :__ 750 (1st time) / 2000 (2nd time) HP, deals 30 damages.  
 __Spawn condition :__ "PP Net Rising" Event (step 4 & 5).  
 
-___ - PP-Net Hive-Mind :___  
+___- PP-Net Hive-Mind :___  
 __Stats :__ 20 000 HP, deals 100 damages.  
 __Spawn condition :__ "PP Net Rising" Event (step 6).  
 __Special :__ Triggers PP Terminator boss fight when defeated.  
 
-___ - PP Terminator :___  
+___- PP Terminator :___  
 __Stats :__ 1 500 HP, deals 25 damages.  
 __Spawn condition :__ When PP-Net Hive-Mind has been defeated.  
 __Special :__ Both fighter are in their start-game state.  
 
-___ - Pudding Blob :___  
+___- Pudding Blob :___  
 __Stats :__ 10*(number of played moves) HP, deals 2*(number of played moves) damages.  
 __Spawn condition :__ "Root of Nuisance" Event.  
 __Special :__ Grants the Boss-Killer effect for 3 turns instead of 10.  
 
-___ - Satan :___  
+___- Satan :___  
 __Stats :__ 500 000 HP, deals 1 000 damages.  
 __Spawn condition :__ "Eldritch Gate" Event.  
 __Special :__ Each turn, a random fighter gets possessed by his opponent.  
@@ -656,24 +656,24 @@ The "Eldritch Gate" Event grants Satan 50 000 additional HP and 100 attack damag
 Cancel the use of BigSatan during the fight.  
 Triggers Satan True Form when defeated.
 
-___ - Satan True Form :___  
+___- Satan True Form :___  
 __Stats :__ 100 000 000 HP, deals 100 000 damages.  
 __Spawn condition :__ When Satan is defeated.  
 __Special :__ Each turn, a random fighter gets possessed by his opponent.  
 The "Eldritch Gate" Event grants Satan True Form 500 000 additional HP and 1 000 attack damage.  
 Cancel the use of BigSatan during the fight.  
 
-___ - Sex-Starved Mongo :___  
+___- Sex-Starved Mongo :___  
 __Stats :__ (Sum of the fighters' STR)*10000 HP, deals 0 damages.  
 __Spawn condition :__ "sex" Rare Move.  
 __Special :__ When defeated, the fight will grant double the amount of PP Points.  
 Does not attack every turn. Instead, plays a random move from the same movepool the players have access to.  
 
-___ - Weeb :___  
+___- Weeb :___  
 __Stats :__ 1 HP, deals 30 damages.  
 __Spawn condition :__ "Weeb" Event.  
 
-___ - Wyndoella :___  
+___- Wyndoella :___  
 __Stats :__ 10^99 HP, deals 10^99 damages.  
 __Spawn condition :__ "Wyndoella kills Pudding" Event.  
 __Special :__ Heat Death of the Universe kills Wyndoella, and both fighters win. However, if Wyndoella is killed by any other way, both fighter lose.  
