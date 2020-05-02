@@ -605,7 +605,7 @@ __Spawn condition :__ "Cthulhu Awakening" Event.
 __Special :__ Both fighter wins when killed.  
 
 ___- Espinoza Raid Boss :___  
-__Stats :__ 1 HP, deals 30 damages.  
+__Stats :__ 1 000 000 HP, deals 1 000 damages.  
 __Spawn condition :__ When a boss dies, it has a low chance to be revealed that it was in fact Espinoza.  
 __Special :__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
@@ -621,7 +621,7 @@ The "Cthulhu Awakening" Event grants the Moon Lord 500 000 additional HP.
 The "Blood Moon" Event grants the Moon Lord twice the damages for this turn only.  
 
 ___- Obamium Espinoza :___  
-__Stats :__ 1 HP, deals 30 damages.  
+__Stats :__ 10^10 HP, deals 1 000 000 damages.  
 __Spawn condition :__ If the "Obamium" event has been played, has 75% to spawn instead of Raid Boss Espinoza.  
 __Special :__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
