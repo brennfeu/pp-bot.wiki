@@ -20,4 +20,5 @@
 [Effect Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#effect-moves-)  
 [Raid Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#raid-moves-)  
 ### [Events](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#events-)
+### [Bosses](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#bosses-)
 ### [Commands](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#commands-)
