@@ -578,10 +578,11 @@ __Brenn Ejaculates__ (50+ moves) : Triggers every other event except boss events
 __Cthulhu Awakens__ (30+ moves) : You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Day of the PP Equality__ : All moves grants no DEX modifier for this turn.  
 __Eldritch Gate__ (1000+ moves) : Boss Fight against Satan.  
-__Free Lives Riot__ (2% chance) : Another boss fight, but easier, and it desn't end the fight when it's defeated.  
+__Free Lives Riot__ (2% chance) : Boss fight, desn't end the fight when it's defeated.  
 __Gods Birthday Gift__ (10% chance, 10+ moves) : Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chances, 25+ moves) : Gives a special priest move charge to both fighters.  
 __Huge Gay Night__ : Each fighter choses his opponent's move for this turn.  
+__Ikea Riot__ : Boss fight, desn't end the fight when it's defeated.  
 __Kaiju Attack__ (30+ moves) : In civilisation mode, a random fighter has to fight a 1000 STR Kaiju before attacking the opponent.  
 __Mega Movepool__ : 20 random moves are allowed for this turn.  
 __Nudist Beach__ : Both fighters gets negative effects removed.  
@@ -612,6 +613,10 @@ __Special :__ Grants the "Weeb PP" role when defeated, which allows to get waifu
 ___- Free Lives HQ :___  
 __Stats :__ 500 HP, deals 20 damages.  
 __Spawn condition :__ "Free Lives Riot" Event.  
+
+___- Ikea :___  
+__Stats :__ 500 HP, deals 40 damages.  
+__Spawn condition :__ "Ikea Riot" Event.  
 
 ___- Moon Lord :___  
 __Stats :__ 500 000 HP, deals 2 000 damages.  
