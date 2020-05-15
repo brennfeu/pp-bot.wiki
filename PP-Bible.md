@@ -93,7 +93,7 @@ __Pig__ : Removes the boner and gives you some STR per turn. It stacks based on 
 __Red Pill__ : Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__ : Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
 __Root Of Nuisance / Pudding__ : Abandons the fight (puts self health at -999999999).  
-__Roundhouse Kick__ : Inflicts (20 + this.STR)*3 damages. -10 DEX for this turn. Illegal(30%).  
+__Roundhouse Kick__ : Inflicts (20 + this.STR/5)*3 damages. -10 DEX for this turn. Illegal(30%).  
 __Satan__ : Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX to hit.  
 __Save Me Sign__ : Heals 50 STR, can be used by non-fighters in which case both fighters gets healed.  
 __SawBlade__ : +5 haemorrhage on the opponent.  
