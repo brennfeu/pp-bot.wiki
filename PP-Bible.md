@@ -371,6 +371,10 @@ ___- Above the Light :___
 __Summon Combo :__ LivingGod, Satan, BigSatan.  
 __Special Effects :__ Heals 1/3 of the damages inflicted.  
 
+___- Beyond The Space, Beyond The Time :___  
+__Summon Combo :__ BigSatan, Alert, Alert.  
+__Special Effects :__ Gets a random synergy every turn.  
+
 ___- Black Clouds & Silver Linings :___  
 __Summon Combo :__ Trap, MookGrenade, Boomerang.  
 __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
