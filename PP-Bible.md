@@ -256,6 +256,10 @@ ___- Ryuko :___
 __Regular move :__ Stackable Effect that grants +5% critical hit.  
 __Special move :__ Gets +200 STR and +20 DEX. Looses 20 STR per turn. Stops at 40- STR.  
 
+___- Tohru :___  
+__Regular move :__ Triggers Infernal Fireland, allows to play any Infernal Fireland next turn, skips the opponent's next turn.  
+__Special move :__ Triggers PP Armageddon, allows to play any PP Armageddon next turn, skips the opponent's next turn.  
+
 ### __Eldritch Ones :__
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except they all have a passive ability, and you cannot have more than one eldritch god.  
