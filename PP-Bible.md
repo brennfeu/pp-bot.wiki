@@ -260,6 +260,10 @@ ___- Tohru :___
 __Regular move :__ Triggers Infernal Fireland, allows to play any Infernal Fireland next turn, skips the opponent's next turn.  
 __Special move :__ Triggers PP Armageddon, allows to play any PP Armageddon next turn, skips the opponent's next turn.  
 
+___- Zero Two :___  
+__Regular move :__ Gets stackable +20STR and +5DEX.  
+__Special move :__ Has 8 times 10% chance to inflict STR/10 damages when hit.  
+
 ### __Eldritch Ones :__
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except they all have a passive ability, and you cannot have more than one eldritch god.  
