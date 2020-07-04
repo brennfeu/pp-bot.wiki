@@ -232,6 +232,10 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.   
 
+___- Emilia :___  
+__Regular move :__ Next attack will inflict twice the damages.  
+__Special move :__ Heals opponent.STR HP.
+
 ___- Jibril :___  
 __Regular move :__ If has higher DEX, attacks will also inflict the difference of DEX damages.  
 __Special move :__ Inflicts this.STR*5 damages. Loses 90% of STR.
