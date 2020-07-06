@@ -260,6 +260,10 @@ ___- Ryuko :___
 __Regular move :__ Stackable Effect that grants +5% critical hit.  
 __Special move :__ Gets +200 STR and +20 DEX. Looses 20 STR per turn. Stops at 40- STR.  
 
+___- Senjougahara :___  
+__Regular move :__ Inflict this.STR/10 damages, and add this.STR/10 haemorrhage to the opponent.  
+__Special move :__ Opponent loses 20 DEX.  
+
 ___- Tohru :___  
 __Regular move :__ Triggers Infernal Fireland, allows to play any Infernal Fireland next turn, skips the opponent's next turn.  
 __Special move :__ Triggers PP Armageddon, allows to play any PP Armageddon next turn, skips the opponent's next turn.  
