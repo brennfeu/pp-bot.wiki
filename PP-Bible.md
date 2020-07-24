@@ -232,6 +232,10 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 
 When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.   
 
+___- Akame :___  
+__Regular move :__ Has doubled DEX for this turn and next turn.  
+__Special move :__ If manages to hit the opponent this or next turn, places a curse that will kill him at the end of the turn.
+
 ___- Emilia :___  
 __Regular move :__ Next attack will inflict twice the damages.  
 __Special move :__ Heals opponent.STR HP.
