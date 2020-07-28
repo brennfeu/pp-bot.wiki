@@ -312,8 +312,14 @@ ___Special Effects :___ Starts with 3 stacks of RedPill addiction.
 
 ### __Gods Synergies :__
 
+___- PP Harem :___  
+__[Every Regular Gods, Waifus and Eldritch Gods]__ = Doubles STR and DEX. The SpecialAbility move also triggers the Eye of Truth move.  
+
 ___- A Sad Witness :___  
 __Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Builds up 10 damages every turn.  
+
+___- Cosmopolitan :___  
+__[Any Regular God]__ + __[Any Waifu]__ + __[Any Eldritch God]__ = +5 DEX and +15 STR.  
 
 ___- Holy Brenn Trinity :___  
 __Brenn__ + __Chad Brenn__ + __Country Music Brenn__ = Grants 5 STR per turn.  
