@@ -54,7 +54,7 @@ __Hologram / Middle Finger__ : Inflicts 500 damages. -40 DEX to hit.
 __Punching PP__ : Inflicts 10 + this.STR/10 damages.  
 __Punching PP Really Hard__ : Inflicts 20 + this.STR/8 damages. -10 DEX to hit.  
 
-### __Other Moves :__
+### __Regular Moves :__
 __Alert / Exclamation Point__ : Plays the same move you picked the turn before.  
 __Barrel__ : All damages inflicts 200% of the original damages. Always plays, gets priority.  
 _(Alternate Effect)_ : Both fighters take 200 damage.  
