@@ -394,31 +394,31 @@ When this occurs, each fighter is now replaced by his Stånd, and only Stånds M
 Stånds starts with 150 STR and 40 DEX, and each one of them has a specific characteristic.
 
 ___- Above the Light :___  
-__Summon Combo :__ LivingGod, Satan, BigSatan.  
+__Summon Combo :__ Satan, BigSatan.  
 __Special Effects :__ Heals 1/3 of the damages inflicted.  
 
 ___- Beyond The Space, Beyond The Time :___  
-__Summon Combo :__ BigSatan, Alert, Alert.  
+__Summon Combo :__ BigSatan, Alert.  
 __Special Effects :__ Gets a random synergy every turn.  
 
 ___- Black Clouds & Silver Linings :___  
-__Summon Combo :__ Trap, MookGrenade, Boomerang.  
+__Summon Combo :__ MookGrenade, Boomerang.  
 __Special Effects :__ Starts with 80 STR and an Extra Life. Black Clouds has +50 STR, Silver Linings has +10 DEX.  
 
 ___- Concepts of Maths :___  
-__Summon Combo :__ RedPill, CheersBro, Perhaps.  
+__Summon Combo :__ RedPill, Perhaps.  
 __Special Effects :__ Gets a Quickening Stack every turn (See "Brolander" Stånd Move).  
 
 ___- Cybion :___  
-__Summon Combo :__ Steel, Perhaps, LivingGod.  
+__Summon Combo :__ Steel, Perhaps.  
 __Special Effects :__ Is immune to negative effects. Has 25% chance to perform a move twice. Has 25% chance to cancel the opponent's move.  
 
 ___- Fantasien 1998 :___  
-__Summon Combo :__ Steel, Perhaps, LivingGod.  
+__Summon Combo :__ PunchingPPReallyHard, RedPill.  
 __Special Effects :__ If lower STR than the opponent, sword moves inflicts opponent.STR - this.STR.  
 
 ___- Illud Divinum Insanus :___  
-__Summon Combo :__ Flex, LivingGod, YES.  
+__Summon Combo :__ Flex, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
 
 ___- Parallel Minds :___  
@@ -426,11 +426,11 @@ __Summon Combo :__ Perhaps, Perhaps.
 __Special Effects :__ If both stånds does the same move, gets +15 STR and +5 DEX.  
 
 ___- Shadow Gallery :___  
-__Summon Combo :__ Trap, Satan, RootOfNuisance.  
+__Summon Combo :__ Satan, RootOfNuisance.  
 __Special Effects :__ The fighter who loses the stånd fight uses the RootOfNuisance move and the one who wins gets an extra life.   
 
 ___- Somewhere in Time :___  
-__Summon Combo :__ LaughSoul, MeatBro, Steel.  
+__Summon Combo :__ MeatBro, Steel.  
 __Special Effects :__ Has +5 DEX and all damages are reduced by 10.  
 
 ___- Space Metal :___  
@@ -438,11 +438,11 @@ __Summon Combo :__ Facehugger, Steel.
 __Special Effects :__ Starts with 5 Quickening Charges and inflicts 2 stacks of acid every attack.  
 
 ___- Refuge Denied :___  
-__Summon Combo :__ LaughSoul, HighFiveBro, Bullet.  
+__Summon Combo :__ LaughSoul, Bullet.  
 __Special Effects :__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
 
 ___- The Boreal Flame :___  
-__Summon Combo :__ Barrel, MeltBro, Explosion.  
+__Summon Combo :__ Barrel, MeltBro.  
 __Special Effects :__ Gets +200 STR and +50 DEX 10 turns after the stånd is being triggered.  
 
 ___- The House of Atreus :___  
@@ -454,11 +454,11 @@ __Summon Combo :__ Steel, LivingGod.
 __Special Effects :__ Is immune to negative effects. Gets a random ability from other Stånds every turn. The opponent doesn't know which.  
 
 ___- The Scythe of Cosmic Chaos :___  
-__Summon Combo :__ SawBlade, YES, Satan.  
+__Summon Combo :__ Satan, YES.  
 __Special Effects :__ Each attack gives the opponent a madness stack. It gives 3% chance per stack to damage itself. Each attack also has 10+[madness stacks]% chance to put the opponent's DEX at 0 for next turn.  
 
 ___- The Sham Mirrors :___  
-__Summon Combo :__ Satan, Alert, Steel.  
+__Summon Combo :__ Satan, Alert.  
 __Special Effects :__ Has 25% chance to reflect damages.  
 
 ___- Titans of Creation :___  
@@ -466,7 +466,7 @@ __Summon Combo :__ Flex, Steel.
 __Special Effects :__ Gets healed instead of damaged for 3 turns. Each successful hit heals 10 HP.  
 
 ___- Virus :___  
-__Summon Combo :__ MeatBro, RedPill, YES.  
+__Summon Combo :__ MeatBro, RedPill.  
 __Special Effects :__ If STR is below or equal to 15, attacks inflicts 100 times the normal damages.  
 
 
