@@ -124,7 +124,7 @@ __Shield Of Cthulhu__ : Gets a shield that will reflect the next 3 boss attacks.
 __Shiny Stone__ : When moves miss, heals this.STR/10 HP. Always plays.  
 __Shrimpy Truffle__ : A pet that will save you when you will take the decisive damages.  
 __Soaring Insignia__ : Makes buffs have 50% chance to last a turn longer every turn.  
-__Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor countdown has 50% chance being ignored.  
+__Spore Sac__ : Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor has 75% chance to last a turn longer every turn.  
 __Suspicious Looking Tentacle__ : Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
 __Volatile Gelatin__ : Whatever move that opponent last played, you play 1-5 times.
 __Worm Scarf__ : Becomes immune to attacks for 3 turns. Illegal(20%).  
