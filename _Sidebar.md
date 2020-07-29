@@ -5,7 +5,7 @@
 ### [Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#moves-)
 [Common Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#common-moves-)  
 [Regular Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#regular-moves-)  
-[Infernal Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#infernal-moves-)
+[Infernal Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#infernal-moves-)  
 [Animated Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#animated-moves-)  
 [Rare Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#rare-moves-)  
 ### [Gods](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#gods-)
