@@ -26,7 +26,9 @@ You can't get caught if the arbitrator is blind.
 ## ___Stats :___
 
 70 __STR__ = The strength of your moves, and also is your __HP__.  
-30 __DEX__ = The probability to hit your move, against the DEX of your opponent.
+30 __DEX__ = The probability to hit your move, against the DEX of your opponent.  
+  
+Both stats have no cap, meaning they can go higher and higher. They can also be negative, though having negative STR means death.
 
 ### __Fighting Styles :__
 
