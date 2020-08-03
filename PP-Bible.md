@@ -421,6 +421,10 @@ ___- Illud Divinum Insanus :___
 __Summon Combo :__ Flex, YES.  
 __Special Effects :__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
 
+___- Metal Resistance :___  
+__Summon Combo :__ Steel, RiotShield.  
+__Special Effects :__ Has 25% chance to trigger a waifu regular move when damaged.  
+
 ___- Parallel Minds :___  
 __Summon Combo :__ Perhaps, Perhaps.  
 __Special Effects :__ If both stånds does the same move, gets +15 STR and +5 DEX.  
