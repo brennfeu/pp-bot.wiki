@@ -212,7 +212,7 @@ __Special move :__ Can cheat while having 1000 STR or more.
 
 ___- Ranger :___  
 __Regular move :__ Use both flex and intimidate.  
-__Special move :__ Fire 2 bullets, damage x2 if the enemy is a furry.  
+__Special move :__ Fire 2 bullets, twice the number of bullets if the enemy is a furry.  
 
 ___- Salt King :___  
 __Regular move :__ Opponent's bleed damage are 5 times stronger.  
@@ -233,6 +233,10 @@ __Special move :__ Both fighters gets a boner. Inflicts STR/2 damages.
 ### __Waifus :__
 
 When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.   
+
+___- Ais :___  
+__Regular move :__ Has 33% chance to trigger when attacked. Reduced damages to 50% and inflicts this.STR/10 damages. Do not stacks.  
+__Special move :__ Plays the "Sword" move 5 times.
 
 ___- Akame :___  
 __Regular move :__ Has doubled DEX for this turn and next turn.  
