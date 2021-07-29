@@ -1,7 +1,7 @@
-# ___Preface___
+# ___Steam Game___
 
 This bot is turning into a real game! It is on steam and the beta gets updated every few months!
-https://store.steampowered.com/app/1422150/PP_Puncher/
+You can take a look at it here: https://store.steampowered.com/app/1422150/PP_Puncher/
 
 # ___PP Arbitrator___
 
