@@ -1,3 +1,8 @@
+# ___Preface___
+
+This bot is turning into a real game! It is on steam and the beta gets updated every few months!
+https://store.steampowered.com/app/1422150/PP_Puncher/
+
 # ___PP Arbitrator___
 
 __Bot Invite Link :__ https://discordapp.com/oauth2/authorize?&client_id=535822887114768405&scope=bot  
