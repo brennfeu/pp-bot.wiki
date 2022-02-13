@@ -18,7 +18,7 @@ Else, only the one with the higher result do.
 When you miss a move, you get +5 DEX stackable effect. It gets back to normal when you manage to play a move.  
   
 Each move has specific actions, and only 5 are allowed for 1 turn. There are also events that may occur every turn.  
-When a STR value is at 0 or below, it means you lost !  
+When a STR value is at 0 or below, it means you lost!  
 
 ### __Cheats and illegal moves:__
 You can try to cheat by using another move not allowed for this turn, but you have 50% chance to get caught.  
@@ -41,7 +41,7 @@ __Big PP:__ +10 STR, -5 DEX.
 __Fast PP:__ +5 DEX, -10 STR.  
 __Drunken PP:__ -15 DEX, 1/2 chance to be immune to pain and get no damage.  
 __Alien PP:__ -10 STR, +3 haemorrhage on opponent when attacked.  
-__Hockey Puck PP__: -45 STR, -45 DEX hahaha ! 
+__Hockey Puck PP__: -45 STR, -45 DEX hahaha! 
 
 Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.  
 Having them all during the battle grants the __Ultimate PP II__, which gives 100 STR and 100 DEX.  
