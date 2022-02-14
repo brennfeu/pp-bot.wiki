@@ -103,7 +103,7 @@ __Root Of Nuisance / Pudding__: Abandons the fight (puts self health at -9999999
 __Roundhouse Kick__: Inflicts (20 + this.STR/5)*3 damages. -10 DEX for this turn. Illegal(30%).  
 __Satan__: Possess the enemy's PP, he will use the next attack as you in the next turn. -10 DEX to hit.  
 __Save Me Sign__: Heals 50 STR, can be used by non-fighters in which case both fighters gets healed.  
-__SawBlade__: +5 haemorrhage on the opponent.  
+__SawBlade__: +this.STR/15 haemorrhage on the opponent.  
 __Scout__: Gets +20 DEX next turn. Always plays.  
 __Spook Bro / Overcircumcised__: Gets immune to all bad status effect, gets STR/2. Cannot be overcircumcised or circumcised again after that. +20 DEX to hit.  
 __Steel__: All damages inflicts 10% of the original damages. Always plays, gets priority.  
