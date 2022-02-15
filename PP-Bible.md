@@ -155,7 +155,7 @@ These moves can appear very rarely at any moment.
   
 __Eye Of Truth__: Generates and plays 3 moves based on your discord ID.  
 __Fherla Strawberry Girl__: Both players gets insane amounts of damage (or heal if in christian mode).  
-__Melodia Mel__ (has 33% chance to appear the 1st turn): Activates uwu talk. Other moves can now change how the bot speaks.  
+__Melodia Mel__ (has 10% chance to appear the 1st turn): Activates uwu talk. Other moves can now change how the bot speaks.  
 __sex__: Boss fight that if beaten, doubles the PP points given by the fight.  
 
 ### __Faith Moves:__
