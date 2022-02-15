@@ -444,7 +444,7 @@ __Special Effects:__ If lower STR than the opponent, sword moves inflicts oppone
 
 ___- Illud Divinum Insanus:___  
 __Summon Combo:__ Flex, YES.  
-__Special Effects:__ Instead of dealing damages, it gives the opponents more DEX. If the opponent has more DEX than STR, it dies.  
+__Special Effects:__ If the opponent has more DEX than STR, he dies.  
 
 ___- Metal Resistance:___  
 __Summon Combo:__ Steel, RiotShield.  
