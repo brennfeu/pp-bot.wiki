@@ -158,6 +158,12 @@ __Fherla Strawberry Girl__: Both players gets insane amounts of damage (or heal 
 __Melodia Mel__ (has 33% chance to appear the 1st turn): Activates uwu talk. Other moves can now change how the bot speaks.  
 __sex__: Boss fight that if beaten, doubles the PP points given by the fight.  
 
+### __Faith Moves:__
+These moves can appear whenever one of the fighter has a regular charge or a special charge. See the Gods section for more informations.  
+  
+__punchPP__: Triggers all the fighter's gods regular moves.  
+__PUNCHPP__: Triggers all the fighter's gods special moves.  
+
 ## ___Gods:___
 
 Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each one of them grants special abilities that are used when using the __punchpp__ (regular) move or the __PUNCHPP__ (special) move. When using one of these 2 moves, you in fact use every regular or special move your Gods bless you with.  
