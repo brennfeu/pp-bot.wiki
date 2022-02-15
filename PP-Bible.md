@@ -163,10 +163,10 @@ These moves appear in the movepool only if specific conditions are met.
   
 __punchPP__: Triggers all the fighter's gods regular moves.  
 __PUNCHPP__: Triggers all the fighter's gods special moves.  
+__Special Ability__: If has a requiem ability, stops time. If has an instrument, uses its powers. If has the PP Harem synergy, uses the Eye of Truth move. If has the House of Atreus stånd, heals 30 HP.  
 __obamahedron__: Both fighters get insane amounts of STR.  
 __obamasphere__: Both fighters get insane amounts of DEX.  
 __obomba__: Both fighters get damaged the amount of their own STR.  
-__Special Ability__: If has a requiem ability, stops time. If has an instrument, uses its powers. If has the PP Harem synergy, uses the Eye of Truth move. If has the House of Atreus stånd, heals 30 HP.  
 __espinoze__: espinoze.  
 __FriedEspinoza__: FriedEspinoza.  
 
