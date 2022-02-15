@@ -158,11 +158,17 @@ __Fherla Strawberry Girl__: Both players gets insane amounts of damage (or heal 
 __Melodia Mel__ (has 10% chance to appear the 1st turn): Activates uwu talk. Other moves can now change how the bot speaks.  
 __sex__: Boss fight that if beaten, doubles the PP points given by the fight.  
 
-### __Faith Moves:__
-These moves can appear whenever one of the fighter has a regular charge or a special charge. See the Gods section for more informations.  
+### __Others:__
+These moves appear in the movepool only if specific conditions are met.  
   
 __punchPP__: Triggers all the fighter's gods regular moves.  
 __PUNCHPP__: Triggers all the fighter's gods special moves.  
+__obamahedron__: Both fighters get insane amounts of STR.  
+__obamasphere__: Both fighters get insane amounts of DEX.  
+__obomba__: Both fighters get damaged the amount of their own STR.  
+__Special Ability__: If has a requiem ability, stops time. If has an instrument, uses its powers. If has the PP Harem synergy, uses the Eye of Truth move. If has the House of Atreus stånd, heals 30 HP.  
+__espinoze__: espinoze.  
+__FriedEspinoza__: FriedEspinoza.  
 
 ## ___Gods:___
 
