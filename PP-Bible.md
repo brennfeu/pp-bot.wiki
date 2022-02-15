@@ -746,6 +746,7 @@ __Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. 
 To use a command, send a message following the template: "(tag the bot) (command) (optional argument)".  
 Commands:  
 __cheatpanel (category)__: allows you to react to any emote, allowing to cheat every move if you don't have access to the emote. If a cateory is specified, only that category will appear.  
+__cheat (emote name)__: reacts this emote for you.  
 __civilisation__: starts a battle against the bot, forces civilisation mode.  
 __custom__: allows you to change your PP fighting style and your gods.  
 __duel @someone__: starts a duel against the tagged person.  
@@ -754,6 +755,7 @@ __help__: gets a link to the PP Bible.
 __punch @someone__: Sends a PP Punch gif.  
 __quit__: abandons the battle.  
 __rank__: sends your global rank.  
+__react__: same as the cheat command.  
 __ranks__: sends the top 10 PP Punchers.  
 __training__: starts a battle against the bot.  
 __tutorial__: starts the tutorial.  
