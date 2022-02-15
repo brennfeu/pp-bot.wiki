@@ -260,6 +260,10 @@ ___- Akame:___
 __Regular move:__ Has doubled DEX for this turn and next turn.  
 __Special move:__ If manages to hit the opponent this or next turn, places a curse that will kill him at the end of the turn.
 
+___- C.C.:___  
+__Regular move:__ Allows to use the PP Colossus move with only 3 status effects, for a 10 times lesser version.  
+__Special move:__ Gets 5% chance to possess the enemy every turn.
+
 ___- Echidna:___  
 __Regular move:__ Next attack will inflict twice the damages.  
 __Special move:__ Heals opponent.STR HP.
