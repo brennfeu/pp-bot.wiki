@@ -253,9 +253,13 @@ ___- Akame:___
 __Regular move:__ Has doubled DEX for this turn and next turn.  
 __Special move:__ If manages to hit the opponent this or next turn, places a curse that will kill him at the end of the turn.
 
-___- Emilia:___  
+___- Echidna:___  
 __Regular move:__ Next attack will inflict twice the damages.  
 __Special move:__ Heals opponent.STR HP.
+
+___- Hu Tao:___  
+__Regular move:__ Sacrifices 30% of STR. For 5 turns, your attacks deal 5% of STR more damage, and will inflict 5% of the opponent's STR damage at his next turn.  
+__Special move:__ Inflicts this.STR/5 damage, and heals the same amount. If lower STR than your opponent, increase the value by 50%.
 
 ___- Jibril:___  
 __Regular move:__ If has higher DEX, attacks will also inflict the difference of DEX damages.  
