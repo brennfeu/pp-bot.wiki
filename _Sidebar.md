@@ -8,6 +8,7 @@
 [Infernal Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#infernal-moves)  
 [Animated Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#animated-moves)  
 [Rare Moves](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#rare-moves)  
+[Others](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#others)  
 ### [Gods](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#gods)
 [Waifus](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#waifus)  
 [Eldritch Ones](https://github.com/brennfeu/pp-bot/wiki/PP-Bible#eldritch-ones)  
