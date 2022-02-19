@@ -660,7 +660,7 @@ __Mega Movepool__: 20 random moves are allowed for this turn.
 __Nudist Beach__: Both fighters gets negative effects removed.  
 __Obamium__ (1000+ moves): Movepool gives access to 3 more moves: Obamahedron (both players gets random STR), Obamasphere (both players gets random DEX) and Obomba (kills both fighters).  
 __Penis Inquisition__: The fighter with the higher STR value gets damaged by STR/10.  
-__Punching Neighborhood__: The duel's move count increases every turn.  
+__Punching Neighborhood__ (3% chance): The duel's move count increases every turn.  
 __PP-Net Rising__ (10% chance): PP-Net grows more sentient and gets more powers...  
 __PP Blessing__ (30+ moves): Every fighter gets every god and every fighting style.  
 __PP Enlightenment__: All moves can now be used for this turn. Illegal moves are still illegal.  
