@@ -212,10 +212,6 @@ ___- Hermit:___
 __Regular move:__ Gets a random eldritch god every 2 uses.  
 __Special move:__ Gets a random Stand ability.  
 
-___- Hitler:___  
-__Regular move:__ Minecraft Villager priests are now illegal (20% every turn).  
-__Special move:__ The opponent uses the RootOfNuisance move if he is a Minecraft Villager priest.  
-
 ___- LeprePuds:___  
 __Regular move:__ Gets 50% chance not to get caught by the arbitartor for 3 turns, removes bad luck.  
 __Special move:__ If negative DEX, get DEX = 0, then get +20 DEX.  
@@ -395,9 +391,6 @@ __Time Cube__ + __Kurisu__ = Doubles time stop durations.
 
 ___- Obvious Tentacle Joke:___  
 __Cthulhu__ + __[Any Waifu]__ = Each tentacle attack gives 1 stack of acid.  
-
-___- Racial Paradox:___  
-__Hitler__ + __Minecraft Villager__ = Gets 10% chance to change the current move by the confused move.  
 
 ___- Ram Ranch:___  
 __Fabio__ + __Country Music Brenn__ = Event that plays at the start of the match (won't work if acquired later in the battle). Both fighters starts with boner status effect.  
