@@ -484,7 +484,7 @@ __Special Effects:__ Can use the SpecialAbiilty Move which heals 30 HP.
 
 ___- The Perfect Machine:___  
 __Summon Combo:__ Steel, LivingGod.  
-__Special Effects:__ Is immune to negative effects. Gets a random ability from other Stånds every turn. The opponent doesn't know which.  
+__Special Effects:__ Is immune to negative effects. Gets a random ability from other Stånds every turn.  
 
 ___- The Scythe of Cosmic Chaos:___  
 __Summon Combo:__ Satan, YES.  
