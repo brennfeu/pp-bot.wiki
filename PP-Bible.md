@@ -665,6 +665,7 @@ __Wyndoella kills Pudding__ (1000+ moves): Ultimate Boss Fight. Only Heat Death 
 ## ___Terrains:___
 
 When a duel starts, it picks a random terrain, each having their own specialty.  
+  
 __Anime Convention__: Increases the odds of encountering the Weeb boss.  
 __DIKEA__: Multiples Ikea's Boss HP by 4.  
 __High School__: Increases the event trigger odds.  
