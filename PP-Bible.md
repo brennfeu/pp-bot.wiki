@@ -662,23 +662,32 @@ __Sexual Confusion__: PPs are now only able to use the confused move for this tu
 __Tragedy__: Skips a turn.  
 __Wyndoella kills Pudding__ (1000+ moves): Ultimate Boss Fight. Only Heat Death of the Universe allows to win.  
 
+## ___Relics:___
+
+Gilgamesh will occasionaly spawn with random relics and attack you. When you beat someone that holds relics, you get them for yourself. Each relic is unique, so only one fighter may have a particular relic in each fight.  
+  
+__Holy Prepuce__: Has 25% chance to activate every turn. Heals either 10, or the fighter's DEX, whichever the higher number is.  
+__Legato__: ???.  
+__Nerdy Kiwi__: Has 10% chance to activate every turn, grants a random waifu god.  
+__Ultimate Bleach__: Attacks have 10% chance to make the enemy confused.  
+
 ## ___Terrains:___
 
 When a duel starts, it picks a random terrain, each having their own specialty.  
   
-__Anime Convention__: Increases the odds of encountering the Weeb boss.  
-__DIKEA__: Multiples Ikea's Boss HP by 4.  
-__High School__: Increases the event trigger odds.  
-__France__: Ending a level with HighFiveBro grants twice the number of PP Points (doesn't stack with Mongo's effect).  
-__Allfaiths Temple__: Increases the odds of getting faith charges.  
-__Christian Settlement__: Forces christian mode.  
 __Abandoned Island__: Forces a Stånd battle at the start of the duel.  
-__Ram Ranch__: Triggers the Ram Ranch Synergy.  
+__Allfaiths Temple__: Increases the odds of getting faith charges.  
+__Anime Convention__: Increases the odds of encountering the Weeb boss.  
+__Christian Settlement__: Forces christian mode.  
+__DIKEA__: Multiples Ikea's Boss HP by 4.  
 __Eldritch Cult HQ__: Randomly forces the Alternate PP Universe event.  
-__Infernal Fireland__: Triggers Infernal Fireland.  
-__Espinoza's Palace__: Triggers PP Armageddon and doubles Espinoza's chance to appear.  
 __Eldritch Realm__: Triggers PP Armageddon and all damages/heals gets multiplied by 1.5.  
+__Espinoza's Palace__: Triggers PP Armageddon and doubles Espinoza's chance to appear.  
+__France__: Ending a level with HighFiveBro grants twice the number of PP Points (doesn't stack with Mongo's effect).  
+__High School__: Increases the event trigger odds.  
+__Infernal Fireland__: Triggers Infernal Fireland.  
 __Infinite Space__: Triggers PP Armageddon and increases the odds of Wyndoella to spawn.  
+__Ram Ranch__: Triggers the Ram Ranch Synergy.  
 
 ## ___Bosses:___
 
