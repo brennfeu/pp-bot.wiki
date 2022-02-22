@@ -666,9 +666,15 @@ __Wyndoella kills Pudding__ (1000+ moves): Ultimate Boss Fight. Only Heat Death 
 
 Gilgamesh will occasionaly spawn with random relics and attack you. When you beat someone that holds relics, you get them for yourself. Each relic is unique, so only one fighter may have a particular relic in each fight.  
   
+__Aeolia__: ???.  
+__Amogus Plush__: When someone attacks the fighter, they have 50% chance to get a madness stack.  
+__Brocas Helm__: Reduces attack damages by 15%.  
+__Door Bro License__: When damaging an opponent, has a 25% chance to inflict 50% additional damage.  
 __Holy Prepuce__: Has 25% chance to activate every turn. Heals either 10, or the fighter's DEX, whichever the higher number is.  
 __Legato__: ???.  
 __Nerdy Kiwi__: Has 10% chance to activate every turn, grants a random waifu god.  
+__Senjougahara Figure__: Grants the Senjougahara god, and doubles the effect of their faith abilities.  
+__Shark Suit__: Grants +10% critical chance, +20 STR and +5 DEX.  
 __Ultimate Bleach__: Attacks have 10% chance to make the enemy confused.  
 
 ## ___Terrains:___
