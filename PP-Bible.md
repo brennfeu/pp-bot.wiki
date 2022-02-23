@@ -74,9 +74,9 @@ __Brennijov / Brenn__: Each stats of every players gets between +50 and -50.
 __Brocketeer Dive__: Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(25%).  
 __Bronan Slam__: Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed. Always plays if already charging.  
 __Bullet__: Inflicts 20 + this.STR/5 damages, both fighters get -20 DEX. -20 DEX to hit.    
-__Cheers Bro__: Gives you a Drunken PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
+__Cheers Bro__: Gives you a Drunken PP (and its bonuses) for the battle and +5 STR. If the player did not have a drunken PP, gets +10 DEX instead of +5 DEX. Always plays.   
 __Confused / Interrogation Point__: Plays a random move.  
-__Dead Bro__: Gives you a Fast PP for the battle and +10 DEX. If you didn't have one, gets +10 DEX.  
+__Dead Bro__: Gives you a Fast PP (and its bonuses) for the battle and +5 DEX. Always plays.  
 __Disemboweled / Kidney Stone__: Both players get 25 damages. Increase Kidney Curse by 1.  
 __Explosion__ (only appear after "Suicide Mook" has been used): If a suicide bombing has been planned, the opponent gets 5000 damages. Illegal(40%).  
 _(Alternate Effect)_: If has N-Word pass, the opponent gets 5000 damages, else self inflict the damages.  
@@ -95,7 +95,7 @@ __Melt Bro__: Gets an acid armor for 3 turns that damages the opponent (10 damag
 __Mook Grenade / Doom Reverse__: If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 _(Alternate Effect)_: Opponent takes 50 damage and has 0 DEX next turn.  
 __Perhaps__: Skips your turn. however if you have Ultimate PP, it has 4 possible outcome: Forces events to happen every turn, try to use the "Living God" move (33% chance), doubles natural stats of both fighters, or forcing both fighters' DEX to 0.  
-__Pregnant Bro__: Gives you a Big PP for the battle. If you didn't have one, gets +10 DEX.   
+__Pregnant Bro__: Gives you a Big PP (and its bonuses) for the battle and +20 STR. Always plays.   
 __Piggy__: Removes the boner and gives you some STR per turn. It stacks based on the Fibonacci sequence, and starts at 5.  
 __Red Pill__: Gets +5 STR and +3 DEX. Both values are multiplied by the number of times this move has been used by the fighter.  
 __Riot Shield__: Gets a shield that will reflect the next damage on the opponent. -20 DEX to hit.  
