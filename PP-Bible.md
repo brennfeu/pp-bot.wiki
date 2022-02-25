@@ -164,7 +164,7 @@ These moves appear in the movepool only if specific conditions are met.
 __punchPP__: Triggers all the fighter's gods regular moves.  
 __PUNCHPP__: Triggers all the fighter's gods special moves.  
 __Special Ability__: If has a requiem ability, stops time. If has an instrument, uses its powers. If has the PP Harem synergy, uses the Eye of Truth move. If has the House of Atreus stånd, heals 30 HP.  
-__PP Colossus__: If fighter has 5 or more status effects, gets both stats multiplied by 100 for one turn. 10 turns cooldown.  
+__PP Colossus__: If fighter has 5 or more status effects, gets both stats multiplied by 10 for one turn. 10 turns cooldown. Always plays.  
 __obamahedron__: Both fighters get insane amounts of STR.  
 __obamasphere__: Both fighters get insane amounts of DEX.  
 __obomba__: Both fighters get damaged the amount of their own STR.  
@@ -257,7 +257,7 @@ __Regular move:__ Has doubled DEX for this turn and next turn.
 __Special move:__ If manages to hit the opponent this or next turn, places a curse that will kill him at the end of the turn.
 
 ___- C.C.:___  
-__Regular move:__ Allows to use the PP Colossus move with only 3 status effects, for a 10 times lesser version.  
+__Regular move:__ Allows to use the PP Colossus move with only 3 status effects, for a 2 times lesser version.  
 __Special move:__ Gets 5% chance to possess the enemy every turn.
 
 ___- Echidna:___  
@@ -802,7 +802,7 @@ __hug @someone__: starts a christian duel against the tagged person.
 __help__: gets a link to the PP Bible.  
 __punch @someone__: Sends a PP Punch gif.  
 __quit__: abandons the battle.  
-__rank__: sends your global rank.  
+__rank (@someone)__: sends your/someone's global rank.  
 __ranks__: sends the top 10 PP Punchers.  
 __react__: same as the cheat command.  
 __training__: starts a battle against the bot.  
