@@ -140,7 +140,7 @@ __Worm Scarf__: Becomes immune to attacks for 3 turns. Illegal(20%).
 These moves can appear in the movepool during PP Armageddon. They can also very rarely appear in a normal fight, and they add 34 to the move count. You always get caught cheating these moves.  
   
 __Boom Loop__: All damages are doubled for 7 turns.  
-__Cage / Sacrifice__: Uses the normal and special moves of 5 random gods.  
+__Cage / Sacrifice__: Uses the normal and special moves of 5 random gods. Illegal(20%).  
 __Cageless__: Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__: All fighters use their moves for 7 turns, no matter the DEX test results. Always plays.  
 __Flag__: Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
