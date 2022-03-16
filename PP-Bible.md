@@ -786,7 +786,7 @@ __Spawn condition:__ "Weeb" Event.
 ___- Wyndoella:___  
 __Stats:__ 10^99 HP, deals 10^99 damages.  
 __Spawn condition:__ "Wyndoella kills Pudding" Event.  
-__Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. However, if Wyndoella is killed by any other way, both fighter lose.  
+__Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. However, if Wyndoella is killed by any other way, it resurrects.  
 
 
 ## ___Commands:___
