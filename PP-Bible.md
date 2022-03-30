@@ -240,7 +240,7 @@ ___- The Man Who made a Monster:___
 __Regular move:__ Heals 3 STR each turns. Effect stacks.  
 __Special move:__ In 3 turns, uses the Tank move.  
 
-___- UREGonnaGetRAPED:___  
+___- UREGonnaGetWHAT:___  
 __Regular move:__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-(this.DEX/2))/5 damages.  
 __Special move:__ Both fighters gets a boner. Inflicts STR/2 damages.  
 
