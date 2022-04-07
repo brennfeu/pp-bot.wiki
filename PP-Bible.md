@@ -43,8 +43,7 @@ __Drunken PP:__ -15 DEX, 1/2 chance to be immune to pain and get no damage.
 __Alien PP:__ -10 STR, +3 haemorrhage on opponent when attacked.  
 __Hockey Puck PP__: -45 STR, -45 DEX hahaha! 
 
-Having them all grants the __Ultimate PP__, which gives 50 STR and 50 DEX.  
-Having them all during the battle grants the __Ultimate PP II__, which gives 100 STR and 100 DEX.  
+Having them all grants the __Ultimate PP__, which grants 50+10*[number of styles obtained in battle] STR and DEX.   
 
 ## ___Moves:___
 
