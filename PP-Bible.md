@@ -67,8 +67,8 @@ _(Alternate Effect)_: Both fighters take 200 damage.
 __Big Guy__: Puts your opponent's DEX at 0 next turn. Always plays.  
 __Big Satan__: Each fighter makes 5 random moves. (3 out of them are forced to be legal ones). Cannot abandon randomly. -20 DEX to hit.  
 _(Alternate Effect)_: All damages are sent back to the opponent for 3 turns.  
-__Boomerang__: During the next 3 turns, your attacks will happen twice.  
 __Bombardment__: Inflicts 1000 damages to both fighters. Illegal(60%).  
+__Boomerang__: During the next 3 turns, your attacks will happen twice.  
 __Brennijov / Brenn__: Each stats of every players gets between +50 and -50.  
 __Brocketeer Dive__: Inflicts 10 + this.STR damages/10. Opponent gets 0 DEX next turn. Illegal(25%).  
 __Bronan Slam__: Next attack will deal 5 times the damages, gets 0 DEX until damages unleashed. Always plays if already charging.  
