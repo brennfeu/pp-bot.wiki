@@ -82,8 +82,8 @@ _(Alternate Effect)_: If has N-Word pass, the opponent gets 5000 damages, else s
 __Facehugged__: Illegal moves can be used freely next turn. Has 33% chance to be permanent. Illegal(60%).  
 __Facehugger__: Opponent gets STR/2, also gets Alien PP. -10 DEX to hit.  
 __Headless / Big Kidney Stone__: Both players get 50 damages. Increase Kidney Curse by one.  
-__HoBro__: Will reverse healing and damage for this turn. Always plays, gets priority.  
 __High Five Emote__: Holds the attack selection for the next turn and unblinds the arbitrator. If the arbitrator was blind, gets +20 DEX. The move always passes if the arbitratory is blind.  
+__HoBro__: Will reverse healing and damage for this turn. Always plays, gets priority.  
 __Knockback / Swap__: Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__: Uses a random gods regular and special moves. Works for both fighters when used by non-fighters. Illegal(20%).  
 _(Alternate Effect)_: Gives you 50 STR per moves your opponent missed.  
