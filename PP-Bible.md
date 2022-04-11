@@ -596,17 +596,17 @@ __Spectral Gun Nut__ (_post Blood Shrine_): 200 MP. 1/4 of the army power are di
 ### __Effect Moves:__
 
 __Alpha Bullet__ (_post Blank Shrine_): First summon of the army has military power doubled.  
-__Ghost Bullets__ (_post Blank Shrine_): 1/4 of the army power are direct damages.  
+__Ghost Bullet__ (_post Blank Shrine_): 1/4 of the army power are direct damages.  
 __Glass Guon Stone__ (_post Glass Shrine_): Improve defence by 40, destroyed when army destroyed. Is destroyed when the army is destroyed.  
 __Gold Junk__ (_post Junk Shrine_): Increases STR by 1000. Stackable. Rare Appearance.  
 __Green Guon Stone__ (_post Glass Shrine_): Improve defence by 20, 10% chance getting healed half of the raid damages. Is destroyed when the army is destroyed.  
 __Hot Lead__ (_post Blank Shrine_): Successful attacks leaves 100 damages per turn.  
 __Junk__ (_post Junk Shrine_): Increases STR by 200. Stackable. Rare Appearance.  
 __Lies__ (_post Junk Shrine_): Steals all junk of the opponent. Rare Appearance.  
-__Omega Bullets__ (_post Blank Shrine_): Last summon of the army has military power doubled.  
+__Omega Bullet__ (_post Blank Shrine_): Last summon of the army has military power doubled.  
 __Red Guon Stone__ (_post Glass Shrine_): Improve defence by 20, 10% chance inflicting 100 dmg for [nb_red_stones] turns when raided. Is destroyed when the army is destroyed.  
 __Ser Junkan__ (_post Junk Shrine_): Grants 40*[number of junks] defence. Rare Appearance.  
-__Silver Bullets__ (_post Blank Shrine_): Doubles damage against jammed army.  
+__Silver Bullet__ (_post Blank Shrine_): Doubles damage against jammed army.  
 
 ### __Raid Moves:__
 
