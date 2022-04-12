@@ -1,6 +1,6 @@
 # ___Steam Game___
 
-This bot is turning into a real game! It is on steam and the beta gets updated every few months!  
+There's a steam game inspired by the bot. It's still in beta and more or less abandoned, but it's there.  
 You can take a look at it here: https://store.steampowered.com/app/1422150/PP_Puncher/
 
 # ___PP Arbitrator___
