@@ -108,7 +108,7 @@ __Spook Bro / Overcircumcised__: Gets immune to all bad status effect, gets STR/
 __Steel__: All damages inflicts 10% of the original damages. Always plays, gets priority.  
 __Suicide Mook__: Plans a suicide bombing (allows to use the "Explosion" move). Illegal(40%).  
 _(Alternate Effect)_: Gets N-Word Pass (allows to use the "Explosion" move).  
-__Tank__: Cannot get damaged this turn, inflicts 1000 damage. The protection always plays .Illegal(80%).  
+__Tank__: Cannot get damaged this turn, inflicts 1000 damage. The protection always plays. Illegal(80%).  
 __Time Kick / Hockey Puck__: Gives you a Hockey Puck PP for the battle. If you didn't have one, gets +10 DEX.  
 __Trap Sign / Ready to burst__: If the opponent uses his move this turn, he will have 0 DEX next turn.  
 _(Alternate Effect)_: If move passes, gets a doom-reverse.  
