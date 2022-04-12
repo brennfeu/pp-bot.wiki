@@ -311,32 +311,32 @@ __Special move:__ Has 8 times 10% chance to inflict STR/10 damages when hit.
 
 When you become a PP Expert, you get access to Eldritch Gods. They work the exact same way as gods, except they all have a passive ability, and you cannot have more than one eldritch god.  
 
-___- Ancient Fungus___ _(Demonic Truffle Historian)_ ___:___  
+___- Ancient Fungus___ _(Demonic Truffle Historian)____:___  
 __Regular move:__ Gets a special charge, removes the opponent's charges.  
 __Special move:__ Plays 50 random moves.  
 ___Special Effects:___ Starts with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
-___- Cthulhu___ _(Great Priest of the Outer Gods)_ ___:___  
+___- Cthulhu___ _(Great Priest of the Outer Gods)____:___  
 __Regular move:__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn.  
 __Special move:__ Gives the opponent 15 madness stacks (see "The Scythe of Cosmic Chaos" ability).  
 ___Special Effects:___ Starts with 100 STR and a Cthulhu Shield stack.  
 
-___- D.I.C.K.___ _(Fallen King of PP Punching)_ ___:___  
+___- D.I.C.K.___ _(Fallen King of PP Punching)____:___  
 __Regular move:__ Gets a special charge, overcircumcised and +10DEX.  
 __Special move:__ Multiply strength by 10, then uses the move "Punch PP Really Hard".  
 ___Special Effects:___ Starts with another random god.  
 
-___- Espinoza___ _(Greatest Waifu Stealer)_ ___:___  
+___- Espinoza___ _(Greatest Waifu Stealer)____:___  
 __Regular move:__ Steals 10 DEX.  
 __Special move:__ Drains 1/3 of the opponent's HP.  
 ___Special Effects:___ Steals waifus after 30 played moves.  
 
-___- Satan___ _(Lord of Terror)_ ___:___  
+___- Satan___ _(Lord of Terror)____:___  
 __Regular move:__ Gets a special charge, remove all bad status and possess the opponent for 2 turns.  
 __Special move:__ Next move will be played 10 times.  
 ___Special Effects:___ Cannot get possessed by the "Satan" move and plays all 10 "BigSatan" moves.  
 
-___- Time Cube___ _(4 Simultaneous Days Theory)_ ___:___  
+___- Time Cube___ _(4 Simultaneous Days Theory)____:___  
 __Regular move:__ Skips player turn and forces them to use to use a random move.  
 __Special move:__ Stops time for 1 turn.  
 ___Special Effects:___ Starts with 3 stacks of RedPill addiction.  
