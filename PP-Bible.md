@@ -787,6 +787,16 @@ __Stats:__ 10^99 HP, deals 10^99 damages.
 __Spawn condition:__ "Wyndoella kills Pudding" Event.  
 __Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. However, if Wyndoella is killed by any other way, it resurrects.  
 
+## ___Achievements:___
+
+___Chosen by the Fungus:___ Obtain significant power from the Ancient Fungus!  
+___Don't Force Love:___ Possess your opponent and force them to high five you!  
+___Illegal but Powerful:___ Show your opponent what a good kick is!  
+___No Weak Point:___ Survive the hologram move through sheer strength alone!  
+___Punch PP:___ Win your first battle!  
+___Punch PP Really Hard:___ Beat the game!  
+___Unbeatable:___ Resurrect by cranking your hog!  
+
 
 ## ___Commands:___
 
