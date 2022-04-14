@@ -813,7 +813,7 @@ __help__: gets a link to the PP Bible.
 __punch @someone__: Sends a PP Punch gif.  
 __quit__: abandons the battle.  
 __rank (@someone)__: sends your/someone's global rank.  
-__ranks__: sends the top 10 PP Punchers.  
+__ranks (full)__: sends the top 10(500) PP Punchers.  
 __react__: same as the cheat command.  
 __training__: starts a battle against the bot.  
 __tutorial__: starts the tutorial.  
