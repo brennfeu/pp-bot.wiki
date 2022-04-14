@@ -792,6 +792,7 @@ __Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. 
 
 To use a command, send a message following the template: "(tag the bot) (command) (optional argument)".  
 Commands:  
+__achievements__: sends a list of all achievements.  
 __cheatpanel (category)__: allows you to react to any emote, allowing to cheat every move if you don't have access to the emote. If a cateory is specified, only that category will appear.  
 __cheat (emote name)__: reacts this emote for you.  
 __civilisation__: starts a battle against the bot, forces civilisation mode.  
