@@ -658,6 +658,7 @@ __PP-Net Rising__ (10% chance): PP-Net grows more sentient and gets more powers.
 __PP Blessing__ (30+ moves): Every fighter gets every god and every fighting style.  
 __PP Enlightenment__: All moves can now be used for this turn. Illegal moves are still illegal.  
 __PP Purge__: Illegal moves can now be used freely but the judge can still see you if you use unavailable moves.  
+__Root of Nuisance__: Triggers Pudding Blob boss fights throughout the duel.  
 __Sexual Confusion__: PPs are now only able to use the confused move for this turn.  
 __Tragedy__: Skips a turn.  
 __Wyndoella kills Pudding__ (1000+ moves): Ultimate Boss Fight. Only Heat Death of the Universe allows to win.  
