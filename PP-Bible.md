@@ -732,7 +732,7 @@ The "Blood Moon" Event grants the Moon Lord twice the damages for this turn only
 
 ___- Obamium Espinoza:___  
 __Stats:__ 10^10 HP, deals 1 000 000 damages.  
-__Spawn condition:__ If the "Obamium" event has been played, has 75% to spawn instead of Raid Boss Espinoza.  
+__Spawn condition:__ If the "Obamium" event has been played, spawn in place of Raid Boss Espinoza.  
 __Special:__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
 ___- PP Harvester:___  
