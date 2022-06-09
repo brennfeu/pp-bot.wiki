@@ -121,6 +121,7 @@ These moves can appear in the movepool during Infernal Fireland. They can also v
   
 __0x33s Aviators__: Makes infernal abilities (guitar/synth solos) moves twice as long.  
 __Bone Glove__: Applies a bleed that's based on the next attacks damage. It applies the full damage as bleed. Illegal(60%).  
+__Bone Helm__: Attacks damages are reduced by 10%, but 5% gets inflicted as bleed damage.  
 __Brain Of Confusion__: Makes the opponent choose a random move for 2 turns.  
 __Demon Heart__: Gets a random eldritch god and 5 madness points.  
 __Gravity Globe__: In reversed gravity, lower DEX allows to hit while higher doesn't. Always plays.  
