@@ -87,7 +87,7 @@ __HoBro__: Will reverse healing and damage for this turn. Always plays, gets pri
 __Knockback / Swap__: Reverses the natural STR values between you and your opponent. -10 DEX to hit.  
 __Laughing Soul__: Uses a random gods regular and special moves. Works for both fighters when used by non-fighters. Illegal(20%).  
 _(Alternate Effect)_: Gives you 50 STR per moves your opponent missed.  
-__Living God / Soup Calhoun__: Gets 10 000 STR and 10 000 DEX. Always plays. Illegal(98%).  
+__Living God / Soup Calhoun__: Gets 10000 STR and 10000 DEX. Always plays. Illegal(98%).  
 _(Alternate Effect)_: Gets a random Requiem.  
 __Meat Bro / Circumcised__: Removes any bad status effect. Cannot be circumcised after that. +20 DEX to hit.  
 __Melt Bro__: Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
