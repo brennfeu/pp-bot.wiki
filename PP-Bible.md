@@ -327,6 +327,11 @@ __Regular move:__ Gets a special charge, overcircumcised and +10DEX.
 __Special move:__ Multiply strength by 10, then uses the move "Punch PP Really Hard".  
 ___Special Effects:___ Starts with another random god.  
 
+___- Empress Theresa___ _(Eldritch Joan of Arc)____:___  
+__Regular move:__ Grants supply drops.  
+__Special move:__ Grants +150 STR and +20 DEX.  
+___Special Effects:___ Every time an Empress Theresa move is triggered, grants +5 DEX. Summons Wyndoella if used more than 5 times.  
+
 ___- Espinoza___ _(Greatest Waifu Stealer)____:___  
 __Regular move:__ Steals 10 DEX.  
 __Special move:__ Drains 1/3 of the opponent's HP.  
