@@ -329,7 +329,7 @@ ___Special Effects:___ Starts with another random god.
 
 ___- Empress Theresa___ _(Eldritch Joan of Arc)____:___  
 __Regular move:__ Grants supply drops.  
-__Special move:__ Grants +150 STR and +20 DEX.  
+__Special move:__ Gains +1 DEX every turn.  
 ___Special Effects:___ Every time an Empress Theresa move is triggered, grants +5 DEX. Summons Wyndoella if used more than 5 times.  
 
 ___- Espinoza___ _(Greatest Waifu Stealer)____:___  
