@@ -90,7 +90,7 @@ _(Alternate Effect)_: Gives you 50 STR per moves your opponent missed.
 __Living God / Soup Calhoun__: Gets 10000 STR and 10000 DEX. Always plays. Illegal(98%).  
 _(Alternate Effect)_: Gets a random Requiem.  
 __Meat Bro / Circumcised__: Removes any bad status effect. Cannot be circumcised after that. +20 DEX to hit.  
-__Melt Bro__: Gets an acid armor for 3 turns that damages the opponent (10 damages) every time you get damages.  
+__Melt Bro__: Gets an acid armor for 3 turns that returns 10% of the attacks damages.  
 __Mook Grenade / Doom Reverse__: If you get below 0 STR in the next 3 turns, you survive with 10 STR, but the item is used.  
 _(Alternate Effect)_: Opponent takes 50 damage and has 0 DEX next turn.  
 __Perhaps__: Skips your turn. however if you have Ultimate PP, it has 4 possible outcome: Forces events to happen every turn, try to use the "Living God" move (33% chance), doubles natural stats of both fighters, or forcing both fighters' DEX to 0.  
@@ -131,7 +131,7 @@ __Shield Of Cthulhu__: Gets a shield that will reflect the next 3 boss attacks. 
 __Shiny Stone__: When moves miss, heals this.STR/10 HP. Always plays.  
 __Shrimpy Truffle__: A pet that will save you when you will take the decisive damages.  
 __Soaring Insignia__: Makes buffs have 50% chance to last a turn longer every turn.  
-__Spore Sac__: Allows acid armor to inflicts damages/10 acid stacks to the opponent when triggered. Acid armor has 75% chance to last a turn longer every turn.  
+__Spore Sac__: Increases acid armor effect from 10% to 25%. Acid armor has 90% chance to last a turn longer every turn.  
 __Suspicious Looking Tentacle__: Gets a tentacle. For each tentacle, inflicts this.STR/10 damages.  
 __Volatile Gelatin__: Whatever move that opponent last played, you play 1-5 times.  
 __Worm Scarf__: Becomes immune to attacks for 3 turns. Illegal(20%).  
@@ -143,8 +143,8 @@ __Boom Loop__: All damages are doubled for 7 turns.
 __Cage / Sacrifice__: Uses the normal and special moves of 5 random gods. Illegal(20%).  
 __Cageless__: Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__: All fighters use their moves for 7 turns, no matter the DEX test results. Always plays.  
-__Flag__: Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
-__Satan Laughing__: Reduce STR of both fighters to 10%.  
+__Flag__: Removes all bad status and dying within the next 3 turns will reverse STR with your opponent.  
+__Satan Laughing__: Reduce STR of both fighters to 1%.  
 __Sign__: Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__: Inflicts 1000000000 damages to both players in 5 turns. Using the move again resets the clock.  
 __Super Checkpoint__: Saves the current state of the battle. When the battle ends, it will go back to the save state.  
