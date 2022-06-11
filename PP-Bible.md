@@ -144,7 +144,7 @@ __Cage / Sacrifice__: Uses the normal and special moves of 5 random gods. Illega
 __Cageless__: Grants an extra life. When used, the characted is reset.  
 __Dual Boom Loop__: All fighters use their moves for 7 turns, no matter the DEX test results. Always plays.  
 __Flag__: Removes all bad status and steals all the opponent's DEX. The opponents gets +200 DEX. Works only once.  
-__Satan Laughing__: Reset all stats to 10 and remove all haemorrhage for both players.  
+__Satan Laughing__: Reduce STR of both fighters to 10%.  
 __Sign__: Uses all moves except for the animated moves and "Root of Nuisance".  
 __Singular Explosion__: Inflicts 1000000000 damages to both players in 5 turns. Using the move again resets the clock.  
 __Super Checkpoint__: Saves the current state of the battle. When the battle ends, it will go back to the save state.  
