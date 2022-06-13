@@ -686,7 +686,7 @@ __Ultimate Bleach__: Attacks have 10% chance to make the enemy confused.
 
 ## ___Terrains:___
 
-When a duel starts, it picks a random terrain, each having their own specialty.  
+When a duel starts, it picks a random terrain, each having their own effects.  
   
 __Abandoned Island__: Forces a Stånd battle at the start of the duel.  
 __Allfaiths Temple__: Increases the odds of getting faith charges.  
