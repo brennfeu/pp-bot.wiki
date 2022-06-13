@@ -58,7 +58,7 @@ __High Five Bro__: If both fighters use this move, they both win.
 _(Alternate Effect)_: If both fighters use this move, they both win, if move passes, inflicts 10 + this.STR/10 damages.  
 __Hologram / Middle Finger__: Inflicts 500 damage to your opponent. -40 DEX to hit.  
 __Punching PP__: Inflicts 10 + this.STR/10 damage to your opponent.  
-__Punching PP Really Hard__: Inflicts 20 + this.STR/8 damages. -10 DEX to hit.  
+__Punching PP Really Hard__: Inflicts 20 + this.STR/8 damage to your opponent. -10 DEX to hit.  
 
 ### __Regular Moves:__
 __Alert__: Plays the same move you picked the turn before. If used as the first move, plays a random one instead.  
