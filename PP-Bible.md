@@ -285,7 +285,7 @@ __Regular move:__ Grants 5 explosion magic points.
 __Special move:__ Grants 3 explosion magic points and inflicts this.STR * [magic points] / 10 damages. Has 0 DEX for the next 3 turns.  
 
 ___- Mikasa:___  
-__Regular move:__ Gets +30 STR and +30 DEX for 3 turns. Builds up 50 damages.  
+__Regular move:__ Gets +50 STR and +10 DEX for 3 turns. Builds up 50 damages.  
 __Special move:__ Will now use the moves twice. Stacks with the boomerang.  
 
 ___- Priestess:___  
