@@ -553,7 +553,7 @@ When winning this battle mode, both fighter are then able to continue the fight 
 Shrines allow you to gain access to other moves or grants special effects. They don't appear anymore once used.  
 Units increases your military power, and may give your army special powers. This is what is used to attack the enemy.  
 Effects grants you bonuses regarding your army, your defence, or other useful stuff.  
-Raids moves are the different raid moves. When a raid happens, military power is used to attack/defend, and if military power is at 0, its properties are nullified. Raiding your opponent also nullify your army.  
+Raids moves are the different raid moves. When a raid happens, military power is used to attack/defend, and if its military power is at 0, its properties are nullified. Raiding your opponent also nullify your army.  
 
 "_post X Shrine_" means that you have to use the X Shrine move to get access to this move.  
 "_X MP_" means that it grants X Military Power.  
@@ -561,7 +561,7 @@ Raids moves are the different raid moves. When a raid happens, military power is
 ### __Shrine Moves:__
 
 __Ammo Shrine__ (_post Familiar Shrine_): Grants access to the _Agonizer_, _Gunreaper_, _Lord of the Jammed_ and _Shelleton_ units, and to the _Challenge Shrine_.  
-__Angel Shrine__ (_post Peace Shrine_): Grants 500 STR.  
+__Angel Shrine__ (_post Peace Shrine_): Grants 50000 STR.  
 __Beholster Shrine__ (_post Familiar Shrine_): Grants access to the _Killithid_ and _Phaser Spider_ units, and to the _Yari Launcher_ raid move.  
 __Blank Shrine__ (_post Familiar Shrine_): Grants access to the _Alpha Bullet_, _Omega Bullets_, _Ghost Bullets_, _Silver Bullets_ and _Hot Lead_ effect moves.  
 __Blood Shrine__ (_post Ammo Shrine_): Grants access to the _Chain Gunner_, _Gun Nut_ and _Spectral Gun Nut_ units, and to the _Makeshift Cannon_ raid move.  
@@ -571,47 +571,47 @@ __Dice Shrine__: Grants a movepool of 10 instead of 5, grants access to the _Cha
 __Familiar Shrine__: Grants access to the _Bullet Kin_ and _Bandana Bullet Kin_ units, and to the _Ammo_, _Beholster_ and _Blank_ Shrines.  
 __Glass Shrine__: Grants access to the _Cubelead_, _Cubulon_, _Muzzle Flare_ and _Muzzle Wisp_ units, and to the _Glass Guon Stone_, _Green Guon Stone_ and _Red Guon Stone_ effect moves.  
 __Junk Shrine__: Grants access to the _Junk_, _Gold Junk_, _Lies_ and _Ser Junkan_ effect moves, and to the _Rad Gun_ raid move.  
-__Peace Shrine__: Grants 500 STR, and grants access to the _Angel_ Shrine.  
-__YV Shrine__: Grants 25% chance to get 100 STR per turn, and grants access to the _Face Melter_ raid move.  
+__Peace Shrine__: Grants 25000 STR, and grants access to the _Angel_ Shrine.  
+__YV Shrine__: Grants 25% chance to get 5000 STR per turn, and grants access to the _Face Melter_ raid move.  
 
 ### __Unit Moves:__
 
-When summoning an unit, it has 5% chance to be jammed. It multiplies its military power by 2 and grants the "Jammed" tag to the army.  
-Army effects do not stack, having multiple units that grants the same effect won't grant the effect multiple times.  
+When summoning a unit, it has 5% chance to be jammed. It multiplies its military power by 2 and grants the "Jammed" tag to the army.  
+Army effects do not stack, having multiple units that grants the same effect won't grant that effect multiple times.  
 
-__Agonizer__ (_post Familiar Shrine_): 1000 MP. Army resets in 3 turns.  
-__Bandana Bullet Kin__ (_post Familiar Shrine_): 120 MP.  
-__Bullet Kin__ (_post Familiar Shrine_): 80 MP.  
-__Chain Gunner__ (_post Blood Shrine_): 600 MP.  
-__Chancebulon__ (_post Dice Shrine_): 40*[1-40] MP. When a raid is successful, triggers a raid again with available military power.  
-__Confirmed__ (_post Challenge Shrine_): 1000 MP. Has 50% chance of double damage.  
-__Cubulead__ (_post Glass Shrine_): 480 MP.  
-__Cubulon__ (_post Glass Shrine_): 400 MP. When a raid is successful, triggers a raid again with available military power.  
-__Gun Nut__ (_post Blood Shrine_): 400 MP.    
+__Agonizer__ (_post Familiar Shrine_): 50000 MP. Army resets in 3 turns.  
+__Bandana Bullet Kin__ (_post Familiar Shrine_): 6000 MP.  
+__Bullet Kin__ (_post Familiar Shrine_): 4000 MP.  
+__Chain Gunner__ (_post Blood Shrine_): 30000 MP.  
+__Chancebulon__ (_post Dice Shrine_): 2000*[1-40] MP. When a raid is successful, triggers a raid again with available military power.  
+__Confirmed__ (_post Challenge Shrine_): 50000 MP. Has 50% chance of double damage.  
+__Cubulead__ (_post Glass Shrine_): 24000 MP.  
+__Cubulon__ (_post Glass Shrine_): 20000 MP. When a raid is successful, triggers a raid again with available military power.  
+__Gun Nut__ (_post Blood Shrine_): 20000 MP.    
 __Gunreaper__ (_post Ammo Shrine_): 120 MP. Regains lost military power after 3 turns.  
-__Killithid__ (_post Beholster Shrine_): 0 MP. Steals 200 military power of your opponent.  
-__Lord Of The Jammed__ (_post Ammo Shrine_): 200 MP. Regains lost military power after 3 turns, Jammed Army.  
-__Muzzle Flare__ (_post Glass Shrine_): 400 MP.  
-__Muzzle Wisp__ (_post Glass Shrine_): 2000 MP. Has 25% chance reducing military to 0 when attacking.  
-__Phaser Spider__ (_post Beholster Shrine_): 40 MP. 1/4 of the army power are direct damages.  
-__Shelleton__ (_post Ammo Shrine_): 200 MP. Military Power is multiplied by 1.5 for defence.  
-__Skullet__ (_post Cleanse Shrine_): 80 MP. Military Power is multiplied by 1.5 for defence.  
-__Skullmet__ (_post Cleanse Shrine_): 200 MP.  
-__Spectral Gun Nut__ (_post Blood Shrine_): 200 MP. 1/4 of the army power are direct damages.  
+__Killithid__ (_post Beholster Shrine_): 0 MP. Steals 10000 military power of your opponent.  
+__Lord Of The Jammed__ (_post Ammo Shrine_): 10000 MP. Regains lost military power after 3 turns, Jammed Army.  
+__Muzzle Flare__ (_post Glass Shrine_): 20000 MP.  
+__Muzzle Wisp__ (_post Glass Shrine_): 100000 MP. Has 25% chance reducing military to 0 when attacking.  
+__Phaser Spider__ (_post Beholster Shrine_): 2000 MP. 1/4 of the army power are direct damages.  
+__Shelleton__ (_post Ammo Shrine_): 10000 MP. Military Power is multiplied by 1.5 for defence.  
+__Skullet__ (_post Cleanse Shrine_): 4000 MP. Military Power is multiplied by 1.5 for defence.  
+__Skullmet__ (_post Cleanse Shrine_): 10000 MP.  
+__Spectral Gun Nut__ (_post Blood Shrine_): 10000 MP. 1/4 of the army power are direct damages.  
 
 ### __Effect Moves:__
 
 __Alpha Bullet__ (_post Blank Shrine_): First summon of the army has military power doubled.  
 __Ghost Bullet__ (_post Blank Shrine_): 1/4 of the army power are direct damages.  
-__Glass Guon Stone__ (_post Glass Shrine_): Improve defence by 40, destroyed when army destroyed. Is destroyed when the army is destroyed.  
+__Glass Guon Stone__ (_post Glass Shrine_): Improve defence by 2000, destroyed when army destroyed. Is destroyed when the army is destroyed.  
 __Gold Junk__ (_post Junk Shrine_): Increases STR by 1000. Stackable. Rare Appearance.  
-__Green Guon Stone__ (_post Glass Shrine_): Improve defence by 20, 10% chance getting healed half of the raid damages. Is destroyed when the army is destroyed.  
+__Green Guon Stone__ (_post Glass Shrine_): Improve defence by 1000, 10% chance getting healed half of the raid damages. Is destroyed when the army is destroyed.  
 __Hot Lead__ (_post Blank Shrine_): Successful attacks leaves 100 damages per turn.  
-__Junk__ (_post Junk Shrine_): Increases STR by 200. Stackable. Rare Appearance.  
+__Junk__ (_post Junk Shrine_): Increases STR by 10000. Stackable. Rare Appearance.  
 __Lies__ (_post Junk Shrine_): Steals all junk of the opponent. Rare Appearance.  
 __Omega Bullet__ (_post Blank Shrine_): Last summon of the army has military power doubled.  
-__Red Guon Stone__ (_post Glass Shrine_): Improve defence by 20, 10% chance inflicting 100 dmg for [nb_red_stones] turns when raided. Is destroyed when the army is destroyed.  
-__Ser Junkan__ (_post Junk Shrine_): Grants 40*[number of junks] defence. Rare Appearance.  
+__Red Guon Stone__ (_post Glass Shrine_): Improve defence by 1000, 10% chance inflicting 100 dmg for [nb_red_stones] turns when raided. Is destroyed when the army is destroyed.  
+__Ser Junkan__ (_post Junk Shrine_): Grants 2000*[number of junks] defence. Rare Appearance.  
 __Silver Bullet__ (_post Blank Shrine_): Doubles damage against jammed army.  
 
 ### __Raid Moves:__
@@ -627,13 +627,13 @@ __Yari Launcher__ (_post Beholster Shrine_): If successful raid, destroys a rand
 
 ## ___Events:___
 
-__Infernal Fireland__: Plays when 100 moves or more have been used. Each fighter gets 1 000 STR. Grants access to new moves. Also grants access to the SpecialAbility move which allows to trigger your instrument's special powers.  
-__PP Armageddon__: Plays when 1 000 moves or more have been used. Each fighter gets 1 000 000 STR and 200 DEX. Each turn, they loose 5 000 STR. Grants access to new moves.  
-__Heat Death of the Universe__: Plays when 10 000 moves or more have been used. All duels automatically ends.  
+__Infernal Fireland__: Plays when 100 moves or more have been used. Each fighter gets 1000 STR. Grants access to new moves. Also grants access to the SpecialAbility move which allows to trigger your instrument's special powers.  
+__PP Armageddon__: Plays when 1 000 moves or more have been used. Each fighter gets 1000000 STR and 200 DEX. Each turn, they loose 5 000 STR. Grants access to new moves.  
+__Heat Death of the Universe__: Plays when 10000 moves or more have been used. All duels automatically ends.  
 
 __Christian Game__: Has 10% chance occuring at the beginning of a duel. Game uses christian vocabulary.  
 __Root of Nuisance__: Has 5% chance occuring at the beginning of a duel. Boss fights random summon during the fight.  
-__Wild Start__: Has 5% chance occuring at the beginning of a duel. Both fighters gets + 1 000 000 000 STR.  
+__Wild Start__: Has 5% chance occuring at the beginning of a duel. Both fighters gets +1000000000 STR.  
 __Weeb__: Has 10% chance occuring at the beginning of a duel. Boss fight.  
 
 Other events have 1% chance to play each turn and only one event can occur per turn. Some events can only appear after a number of used moves.  
