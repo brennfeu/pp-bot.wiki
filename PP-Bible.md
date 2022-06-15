@@ -588,7 +588,7 @@ __Confirmed__ (_post Challenge Shrine_): 50000 MP. Has 50% chance of double dama
 __Cubulead__ (_post Glass Shrine_): 24000 MP.  
 __Cubulon__ (_post Glass Shrine_): 20000 MP. When a raid is successful, triggers a raid again with available military power.  
 __Gun Nut__ (_post Blood Shrine_): 20000 MP.    
-__Gunreaper__ (_post Ammo Shrine_): 120 MP. Regains lost military power after 3 turns.  
+__Gunreaper__ (_post Ammo Shrine_): 6000 MP. Regains lost military power after 3 turns.  
 __Killithid__ (_post Beholster Shrine_): 0 MP. Steals 10000 military power of your opponent.  
 __Lord Of The Jammed__ (_post Ammo Shrine_): 10000 MP. Regains lost military power after 3 turns, Jammed Army.  
 __Muzzle Flare__ (_post Glass Shrine_): 20000 MP.  
