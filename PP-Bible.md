@@ -606,7 +606,7 @@ __Ghost Bullet__ (_post Blank Shrine_): 1/4 of the army power are direct damages
 __Glass Guon Stone__ (_post Glass Shrine_): Improve defence by 2000, destroyed when army destroyed. Is destroyed when the army is destroyed.  
 __Gold Junk__ (_post Junk Shrine_): Increases STR by 1000. Stackable. Rare Appearance.  
 __Green Guon Stone__ (_post Glass Shrine_): Improve defence by 1000, 10% chance getting healed half of the raid damages. Is destroyed when the army is destroyed.  
-__Hot Lead__ (_post Blank Shrine_): Successful attacks leaves 100 damages per turn.  
+__Hot Lead__ (_post Blank Shrine_): Successful attacks leaves 5000 damages per turn.  
 __Junk__ (_post Junk Shrine_): Increases STR by 10000. Stackable. Rare Appearance.  
 __Lies__ (_post Junk Shrine_): Steals all junk of the opponent. Rare Appearance.  
 __Omega Bullet__ (_post Blank Shrine_): Last summon of the army has military power doubled.  
