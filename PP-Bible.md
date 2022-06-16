@@ -353,7 +353,7 @@ ___- PP Harem:___
 __[Every Regular Gods, Waifus and Eldritch Gods]__ = Doubles STR and DEX. The SpecialAbility move also triggers the Eye of Truth move.  
 
 ___- A Sad Witness:___  
-__Espinoza__ + __UREGonnaGetRaped__ + __STFUIsaac__ = Builds up 10 damages every turn.  
+__Espinoza__ + __UREGonnaGetWHAT__ + __STFUIsaac__ = Builds up 10 damages every turn.  
 
 ___- Cosmopolitan:___  
 __[Any Regular God]__ + __[Any Waifu]__ + __[Any Eldritch God]__ = +5 DEX and +15 STR.  
@@ -365,7 +365,7 @@ ___- Roleplay Group:___
 __Hermit__ + __Salt King__ + __Brenn__ = Acid and Bleed damages are healing instead of damaging.  
 
 ___- Unholy Pudding Trinity:___  
-__HelloThere Puds__ + __UREGonnaGetRaped__ + __DickDickSon666__ = Inflicts 5 damages to the opponent every turn.  
+__HelloThere Puds__ + __UREGonnaGetWHAT__ + __DickDickSon666__ = Inflicts 5 damages to the opponent every turn.  
 
 ___- Avatar of Tz'arkan:___  
 __Hermit__ + __Satan__ = +50 STR.  
