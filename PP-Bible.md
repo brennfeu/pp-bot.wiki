@@ -797,12 +797,10 @@ __Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. 
 ## ___Game Progression:___
 
 ### __Basic PP Punching:__
-
 PP Level between 0 and 50. The game is limited to its most barebone state - only simple events and terrains can show up, regular moves only.  
 The goal of this phase is mainly to learn about how the game operates, and gaining as much PP Points as quickly as possible.  
 
 ### __PP Mayhem:__
-
 PP Level at 50 and above. Unlocks most events, terrains, and other mechanics such as gods, stands, infernal fireland, pp armageddon, etc.  
 Some other elements are unlocked through higher PP Levels, but no new game mechanic.  
 This phase's final boss is Wyndoella, that may only appear if Espinoza and Cthulhu have been beaten by the fighters previously.  
