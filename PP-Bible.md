@@ -545,85 +545,6 @@ __Majestic__: Stops time for 1 turn. Gets an extra life, that when used will get
 __Porcupine Tree__: Stops time for 10 turns. Cancels all PP Arbitrator messages for 3 turns.  
 __Witherfall__: Stops time for 1 turn. The opponent looses his requiem. Gives +10% chance to randomly stop time for 1 turn every turn.  
 
-## ___Civilisation Mode:___
-
-In this mode, each fighter are the rulers of a city, and must raid the other city until its destruction. Both fighters play simustaneously, each having his own movepool.  
-When winning this battle mode, both fighter are then able to continue the fight and the winner gets 50% chance to get a random bonus every turn.  
-
-Shrines allow you to gain access to other moves or grants special effects. They don't appear anymore once used.  
-Units increases your military power, and may give your army special powers. This is what is used to attack the enemy.  
-Effects grants you bonuses regarding your army, your defence, or other useful stuff.  
-Raids moves are the different raid moves. When a raid happens, military power is used to attack/defend, and if its military power is at 0, its properties are nullified. Raiding your opponent also nullify your army.  
-
-"_post X Shrine_" means that you have to use the X Shrine move to get access to this move.  
-"_X MP_" means that it grants X Military Power.  
-
-### __Shrine Moves:__
-
-__Ammo Shrine__ (_post Familiar Shrine_): Grants access to the _Agonizer_, _Gunreaper_, _Lord of the Jammed_ and _Shelleton_ units, and to the _Challenge Shrine_.  
-__Angel Shrine__ (_post Peace Shrine_): Grants 50000 STR.  
-__Beholster Shrine__ (_post Familiar Shrine_): Grants access to the _Killithid_ and _Phaser Spider_ units, and to the _Yari Launcher_ raid move.  
-__Blank Shrine__ (_post Familiar Shrine_): Grants access to the _Alpha Bullet_, _Omega Bullets_, _Ghost Bullets_, _Silver Bullets_ and _Hot Lead_ effect moves.  
-__Blood Shrine__ (_post Ammo Shrine_): Grants access to the _Chain Gunner_, _Gun Nut_ and _Spectral Gun Nut_ units, and to the _Makeshift Cannon_ raid move.  
-__Challenge Shrine__ (_post Ammo Shrine_): Grants access to the _Confirmed_ unit, and to the _Abyssal Tentacle_ raid move.  
-__Cleanse Shrine__: Grants access to the _Skullet_ and _Skullmet_ units, and to the _Hyper Light Blaster_ raid move.  
-__Dice Shrine__: Grants a movepool of 10 instead of 5, grants access to the _Chancebulon_ unit and grants access to the _Vorpal Gun_ raid move.  
-__Familiar Shrine__: Grants access to the _Bullet Kin_ and _Bandana Bullet Kin_ units, and to the _Ammo_, _Beholster_ and _Blank_ Shrines.  
-__Glass Shrine__: Grants access to the _Cubelead_, _Cubulon_, _Muzzle Flare_ and _Muzzle Wisp_ units, and to the _Glass Guon Stone_, _Green Guon Stone_ and _Red Guon Stone_ effect moves.  
-__Junk Shrine__: Grants access to the _Junk_, _Gold Junk_, _Lies_ and _Ser Junkan_ effect moves, and to the _Rad Gun_ raid move.  
-__Peace Shrine__: Grants 25000 STR, and grants access to the _Angel_ Shrine.  
-__YV Shrine__: Grants 25% chance to get 5000 STR per turn, and grants access to the _Face Melter_ raid move.  
-
-### __Unit Moves:__
-
-When summoning a unit, it has 5% chance to be jammed. It multiplies its military power by 2 and grants the "Jammed" tag to the army.  
-Army effects do not stack, having multiple units that grants the same effect won't grant that effect multiple times.  
-
-__Agonizer__ (_post Familiar Shrine_): 50000 MP. Army resets in 3 turns.  
-__Bandana Bullet Kin__ (_post Familiar Shrine_): 6000 MP.  
-__Bullet Kin__ (_post Familiar Shrine_): 4000 MP.  
-__Chain Gunner__ (_post Blood Shrine_): 30000 MP.  
-__Chancebulon__ (_post Dice Shrine_): 2000*[1-40] MP. When a raid is successful, triggers a raid again with available military power.  
-__Confirmed__ (_post Challenge Shrine_): 50000 MP. Has 50% chance of double damage.  
-__Cubulead__ (_post Glass Shrine_): 24000 MP.  
-__Cubulon__ (_post Glass Shrine_): 20000 MP. When a raid is successful, triggers a raid again with available military power.  
-__Gun Nut__ (_post Blood Shrine_): 20000 MP.    
-__Gunreaper__ (_post Ammo Shrine_): 6000 MP. Regains lost military power after 3 turns.  
-__Killithid__ (_post Beholster Shrine_): 0 MP. Steals 10000 military power of your opponent.  
-__Lord Of The Jammed__ (_post Ammo Shrine_): 10000 MP. Regains lost military power after 3 turns, Jammed Army.  
-__Muzzle Flare__ (_post Glass Shrine_): 20000 MP.  
-__Muzzle Wisp__ (_post Glass Shrine_): 100000 MP. Has 25% chance reducing military to 0 when attacking.  
-__Phaser Spider__ (_post Beholster Shrine_): 2000 MP. 1/4 of the army power are direct damages.  
-__Shelleton__ (_post Ammo Shrine_): 10000 MP. Military Power is multiplied by 1.5 for defence.  
-__Skullet__ (_post Cleanse Shrine_): 4000 MP. Military Power is multiplied by 1.5 for defence.  
-__Skullmet__ (_post Cleanse Shrine_): 10000 MP.  
-__Spectral Gun Nut__ (_post Blood Shrine_): 10000 MP. 1/4 of the army power are direct damages.  
-
-### __Effect Moves:__
-
-__Alpha Bullet__ (_post Blank Shrine_): First summon of the army has military power doubled.  
-__Ghost Bullet__ (_post Blank Shrine_): 1/4 of the army power are direct damages.  
-__Glass Guon Stone__ (_post Glass Shrine_): Improve defence by 2000, destroyed when army destroyed. Is destroyed when the army is destroyed.  
-__Gold Junk__ (_post Junk Shrine_): Increases STR by 1000. Stackable. Rare Appearance.  
-__Green Guon Stone__ (_post Glass Shrine_): Improve defence by 1000, 10% chance getting healed half of the raid damages. Is destroyed when the army is destroyed.  
-__Hot Lead__ (_post Blank Shrine_): Successful attacks leaves 5000 damages per turn.  
-__Junk__ (_post Junk Shrine_): Increases STR by 10000. Stackable. Rare Appearance.  
-__Lies__ (_post Junk Shrine_): Steals all junk of the opponent. Rare Appearance.  
-__Omega Bullet__ (_post Blank Shrine_): Last summon of the army has military power doubled.  
-__Red Guon Stone__ (_post Glass Shrine_): Improve defence by 1000, 10% chance inflicting 100 dmg for [nb_red_stones] turns when raided. Is destroyed when the army is destroyed.  
-__Ser Junkan__ (_post Junk Shrine_): Grants 2000*[number of junks] defence. Rare Appearance.  
-__Silver Bullet__ (_post Blank Shrine_): Doubles damage against jammed army.  
-
-### __Raid Moves:__
-
-__Abyssal Tentacle__ (_post Challenge Shrine_): Multiplies Military Power by 1.5 if jammed.  
-__Face Melter__ (_post YV Shrine_): If successful raid, opponent skips his turn if hasn't played yet.  
-__Hyper Light Blaster__ (_post Cleanse Shrine_): Half of damages are not reduced by the opponent's defence.  
-__Makeshift Cannon__ (_post Blood Shrine_): Replaces military power by 750.  
-__Rad Gun__ (_post Junk Shrine_): If has Ser Junkan, increase military power by 80*[number_of_junks].  
-__Rusty Sidearm__: Raid with no side effect.  
-__Vorpal Gun__ (_post Dice Shrine_): Has 20% chance to double military power.  
-__Yari Launcher__ (_post Beholster Shrine_): If successful raid, destroys a random shrine.  
 
 ## ___Events:___
 
@@ -653,7 +574,6 @@ __Gods Birthday Gift__ (10% chance, 10+ moves): Gives a regular priest move char
 __Gods Christmas Gift__ (3% chances, 25+ moves): Gives a special priest move charge to both fighters.  
 __Huge Gay Night__: Each fighter choses his opponent's move for this turn.  
 __Ikea Riot__: Boss fight, desn't end the fight when it's defeated.  
-__Kaiju Attack__ (30+ moves): In civilisation mode, a random fighter has to fight a 1000 STR Kaiju before attacking the opponent.  
 __King of Heroes__ (10% chance, 5+ moves): Boss fight against Gilgamesh.  
 __Mega Movepool__: 20 random moves are allowed for this turn.  
 __Nudist Beach__: Both fighters gets negative effects removed.  
