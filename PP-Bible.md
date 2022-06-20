@@ -725,9 +725,8 @@ PP Level at 50 and above. Unlocks most events, terrains, and other mechanics suc
 Some other elements are unlocked through higher PP Levels, but no new game mechanic.  
 This phase's final boss is Wyndoella, that may only appear if Espinoza and Cthulhu have been beaten by the fighters previously.  
 
-### __???:__
-
-TBD!  
+### __Infinite PP Annihilation:__
+When two fighters that have previously beaten Wyndoella fight each other, they will trigger world merging. Various random content packs will be added throughout world merges.  
 
 ## ___Achievements:___
 
