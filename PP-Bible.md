@@ -730,6 +730,8 @@ When two fighters that have previously beaten Wyndoella fight each other, they w
 
 ## ___Gungeon Battalion:___
 
+In this content pack, you can gain followers (units), and make them attack your opponent (guns). You can also pray to various shrines to gain buffs, but only one shrine's buff may be active at the same time.  
+
 ### __Shrines:__
 __Ammo Shrine__: TODO.  
 __Angel Shrine__: TODO.  
@@ -766,7 +768,8 @@ __Shelleton__: TODO.
 __Skullet__: TODO.  
 __Skullmet__: TODO.  
 __Spectral Gun Nut__: TODO.  
-  ### __Shrines:__
+  
+### __Guns:__
 __Abyssal Tentacle__: TODO.  
 __Face Melter__: TODO.  
 __Hyper Light Blaster__: TODO.  
