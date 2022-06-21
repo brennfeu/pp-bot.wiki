@@ -730,8 +730,7 @@ When two fighters that have previously beaten Wyndoella fight each other, they w
 
 ## ___Gungeon Battalion:___
 
-### __Moves:__
-
+### __Shrines:__
 __Ammo Shrine__: TODO.  
 __Angel Shrine__: TODO.  
 __Beholster Shrine__: TODO.  
@@ -747,6 +746,7 @@ __Junk Shrine__: TODO.
 __Peace Shrine__: TODO.  
 __YV Shrine__: TODO.  
   
+### __Units:__
 __Agonizer__: TODO.  
 __Bandana Bullet Kin__: TODO.  
 __Bullet Kin__: TODO.  
@@ -766,7 +766,7 @@ __Shelleton__: TODO.
 __Skullet__: TODO.  
 __Skullmet__: TODO.  
 __Spectral Gun Nut__: TODO.  
-  
+  ### __Shrines:__
 __Abyssal Tentacle__: TODO.  
 __Face Melter__: TODO.  
 __Hyper Light Blaster__: TODO.  
