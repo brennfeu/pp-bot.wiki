@@ -61,6 +61,7 @@ __Punching PP__: Inflicts 10 + this.STR/10 damage to your opponent.
 __Punching PP Really Hard__: Inflicts 20 + this.STR/8 damage to your opponent. -10 DEX to hit.  
 
 ### __Regular Moves:__
+
 __Alert__: Plays the same move you picked the turn before. If used as the first move, plays a random one instead.  
 __Barrel__: Doubles every damage for this turn. Always plays, has priority.  
 _(Alternate Effect)_: Both fighters take 200 damage.  
@@ -733,6 +734,7 @@ When two fighters that have previously beaten Wyndoella fight each other, they w
 In this content pack, you can gain followers (units), and make them attack your opponent (guns). You can also pray to various shrines to gain buffs, but only one shrine's buff may be active at the same time.  
 
 ### __Shrines:__
+
 __Ammo Shrine__: TODO.  
 __Angel Shrine__: TODO.  
 __Beholster Shrine__: TODO.  
@@ -749,6 +751,7 @@ __Peace Shrine__: TODO.
 __YV Shrine__: TODO.  
   
 ### __Units:__
+
 __Agonizer__: TODO.  
 __Bandana Bullet Kin__: TODO.  
 __Bullet Kin__: TODO.  
@@ -770,6 +773,7 @@ __Skullmet__: TODO.
 __Spectral Gun Nut__: TODO.  
   
 ### __Guns:__
+
 __Abyssal Tentacle__: TODO.  
 __Face Melter__: TODO.  
 __Hyper Light Blaster__: TODO.  
@@ -788,7 +792,6 @@ ___No Weak Point:___ Survive the hologram move through sheer strength alone!
 ___Punch PP:___ Win your first battle!  
 ___Punch PP Really Hard:___ Beat the game!  
 ___Unbeatable:___ Resurrect by cranking your hog!  
-
 
 ## ___Commands:___
 
