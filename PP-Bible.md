@@ -735,42 +735,42 @@ In this content pack, you can gain followers (units), and make them attack your 
 
 ### __Shrines:__
 
-__Ammo Shrine__: TODO.  
-__Angel Shrine__: TODO.  
-__Beholster Shrine__: TODO.  
-__Blank Shrine__: TODO.  
-__Blood Shrine__: TODO.  
-__Challenge Shrine__: TODO.  
-__Cleanse Shrine__: TODO.  
-__Dice Shrine__: TODO.  
-__Familiar Shrine__: TODO.  
-__Glass Shrine__: TODO.  
-__Hero Shrine__: TODO.  
-__Junk Shrine__: TODO.  
-__Peace Shrine__: TODO.  
-__YV Shrine__: TODO.  
+__Ammo Shrine__: TODO. Always plays.  
+__Angel Shrine__: TODO. Always plays.  
+__Beholster Shrine__: TODO. Always plays.  
+__Blank Shrine__: TODO. Always plays.  
+__Blood Shrine__: TODO. Always plays.  
+__Challenge Shrine__: TODO. Always plays.  
+__Cleanse Shrine__: TODO. Always plays.  
+__Dice Shrine__: TODO. Always plays.  
+__Familiar Shrine__: TODO. Always plays.  
+__Glass Shrine__: TODO. Always plays.  
+__Hero Shrine__: TODO. Always plays.  
+__Junk Shrine__: TODO. Always plays.  
+__Peace Shrine__: TODO. Always plays.  
+__YV Shrine__: TODO. Always plays.  
   
 ### __Units:__
 
-__Agonizer__: TODO.  
-__Bandana Bullet Kin__: TODO.  
-__Bullet Kin__: TODO.  
-__Chain Gunner__: TODO.  
-__Chancebulon__: TODO.  
-__Confirmed__: TODO.  
-__Cubulead__: TODO.  
-__Cubulon__: TODO.  
-__Gun Nut__: TODO.  
-__Gunreaper__: TODO.  
-__Killithid__: TODO.  
-__Lord Of The Jammed__: TODO.  
-__Muzzle Flare__: TODO.  
-__Muzzle Wisp__: TODO.  
-__Phaser Spider__: TODO.  
-__Shelleton__: TODO.  
-__Skullet__: TODO.  
-__Skullmet__: TODO.  
-__Spectral Gun Nut__: TODO.  
+__Agonizer__: TODO. Always plays.  
+__Bandana Bullet Kin__: TODO. Always plays.  
+__Bullet Kin__: TODO. Always plays.  
+__Chain Gunner__: TODO. Always plays.  
+__Chancebulon__: TODO. Always plays.  
+__Confirmed__: TODO. Always plays.  
+__Cubulead__: TODO. Always plays.  
+__Cubulon__: TODO. Always plays.  
+__Gun Nut__: TODO. Always plays.  
+__Gunreaper__: TODO. Always plays.  
+__Killithid__: TODO. Always plays.  
+__Lord Of The Jammed__: TODO. Always plays.  
+__Muzzle Flare__: TODO. Always plays.  
+__Muzzle Wisp__: TODO. Always plays.  
+__Phaser Spider__: TODO. Always plays.  
+__Shelleton__: TODO. Always plays.  
+__Skullet__: TODO. Always plays.  
+__Skullmet__: TODO. Always plays.  
+__Spectral Gun Nut__: TODO. Always plays.  
   
 ### __Guns:__
 
