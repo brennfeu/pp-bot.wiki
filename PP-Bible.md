@@ -728,6 +728,54 @@ This phase's final boss is Wyndoella, that may only appear if Espinoza and Cthul
 ### __Infinite PP Annihilation:__
 When two fighters that have previously beaten Wyndoella fight each other, they will trigger world merging. Various random content packs will be added throughout world merges.  
 
+## ___Gungeon Battalion:___
+
+### __Moves:__
+
+__Ammo Shrine__: TODO.  
+__Angel Shrine__: TODO.  
+__Beholster Shrine__: TODO.  
+__Blank Shrine__: TODO.  
+__Blood Shrine__: TODO.  
+__Challenge Shrine__: TODO.  
+__Cleanse Shrine__: TODO.  
+__Dice Shrine__: TODO.  
+__Familiar Shrine__: TODO.  
+__Glass Shrine__: TODO.  
+__Hero Shrine__: TODO.  
+__Junk Shrine__: TODO.  
+__Peace Shrine__: TODO.  
+__YV Shrine__: TODO.  
+  
+__Agonizer__: TODO.  
+__Bandana Bullet Kin__: TODO.  
+__Bullet Kin__: TODO.  
+__Chain Gunner__: TODO.  
+__Chancebulon__: TODO.  
+__Confirmed__: TODO.  
+__Cubulead__: TODO.  
+__Cubulon__: TODO.  
+__Gun Nut__: TODO.  
+__Gunreaper__: TODO.  
+__Killithid__: TODO.  
+__Lord Of The Jammed__: TODO.  
+__Muzzle Flare__: TODO.  
+__Muzzle Wisp__: TODO.  
+__Phaser Spider__: TODO.  
+__Shelleton__: TODO.  
+__Skullet__: TODO.  
+__Skullmet__: TODO.  
+__Spectral Gun Nut__: TODO.  
+  
+__Abyssal Tentacle__: TODO.  
+__Face Melter__: TODO.  
+__Hyper Light Blaster__: TODO.  
+__Makeshift Cannon__: TODO.  
+__Rad Gun__: TODO.  
+__Rusty Sidearm__: TODO.  
+__Vorpal Gun__: TODO.  
+__Yari Launcher__: TODO.  
+
 ## ___Achievements:___
 
 ___Chosen by the Fungus:___ Obtain significant power from the Ancient Fungus!  
