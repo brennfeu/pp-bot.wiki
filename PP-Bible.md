@@ -727,7 +727,7 @@ Some other elements are unlocked through higher PP Levels, but no new game mecha
 This phase's final boss is Wyndoella, that may only appear if Espinoza and Cthulhu have been beaten by the fighters previously.  
 
 ### __Infinite PP Annihilation:__
-When two fighters that have previously beaten Wyndoella fight each other, they will trigger world merging. Various random content packs will be added throughout world merges. The movepool increases in size for each world merged.  
+When two fighters that have previously beaten Wyndoella fight each other, they will trigger world merging. Various random content packs will be added throughout world merges, which use a new stat: AET. The movepool increases in size for each world merged.  
 
 ## ___Gungeon Battalion:___
 
@@ -752,10 +752,10 @@ __YV Shrine__: TODO. Always plays.
   
 ### __Units:__
 
-__Agonizer__: TODO. Always plays.  
-__Bandana Bullet Kin__: TODO. Always plays.  
-__Bullet Kin__: TODO. Always plays.  
-__Chain Gunner__: TODO. Always plays.  
+__Agonizer__: Grants this.AET+50 Battalion Power. Using a gun move will inflict an additional this.BP/2 damage but removes 50 Battalion Power. Always plays.  
+__Bandana Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.  
+__Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.  
+__Chain Gunner__: Grants 90 Battalion Power. Always plays.  
 __Chancebulon__: TODO. Always plays.  
 __Confirmed__: TODO. Always plays.  
 __Cubulead__: TODO. Always plays.  
@@ -767,9 +767,9 @@ __Lord Of The Jammed__: TODO. Always plays.
 __Muzzle Flare__: TODO. Always plays.  
 __Muzzle Wisp__: TODO. Always plays.  
 __Phaser Spider__: TODO. Always plays.  
-__Shelleton__: TODO. Always plays.  
-__Skullet__: TODO. Always plays.  
-__Skullmet__: TODO. Always plays.  
+__Shelleton__: Grants 78 Battalion Power. Always plays.  
+__Skullet__: Grants this.AET+16+(this.BP*0.2) Battalion Power. Always plays.  
+__Skullmet__: Grants this.AET+22+(this.BP*0.2) Battalion Power. Always plays.  
 __Spectral Gun Nut__: TODO. Always plays.  
   
 ### __Guns:__
@@ -779,7 +779,7 @@ __Face Melter__: TODO.
 __Hyper Light Blaster__: TODO.  
 __Makeshift Cannon__: TODO.  
 __Rad Gun__: TODO.  
-__Rusty Sidearm__: TODO.  
+__Rusty Sidearm__: Inflicts this.BP damage.  
 __Vorpal Gun__: TODO.  
 __Yari Launcher__: TODO.  
 
