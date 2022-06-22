@@ -779,7 +779,7 @@ __Face Melter__: TODO.
 __Hyper Light Blaster__: TODO.  
 __Makeshift Cannon__: TODO.  
 __Rad Gun__: TODO.  
-__Rusty Sidearm__: Inflicts this.BP damage.  
+__Rusty Sidearm__: Inflicts this.BP damage to your opponent.  
 __Vorpal Gun__: TODO.  
 __Yari Launcher__: TODO.  
 
