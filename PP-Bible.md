@@ -756,11 +756,11 @@ __Agonizer__: Grants this.AET+50 Battalion Power. Using a gun move will inflict 
 __Bandana Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.  
 __Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.  
 __Chain Gunner__: Grants 90 Battalion Power. Always plays.  
-__Chancebulon__: TODO. Always plays.  
-__Confirmed__: TODO. Always plays.  
-__Cubulead__: TODO. Always plays.  
-__Cubulon__: TODO. Always plays.  
-__Gun Nut__: TODO. Always plays.  
+__Chancebulon__: Grants 50 Battalion Power. Has 10% chance to multiply BP by 2. Always plays.  
+__Confirmed__: Grants 45 Battalion Power. Always plays.  
+__Cubulead__: Grants 19*<number_of_uses> Battalion Power. Has 50% chance to count as 2 uses. Always plays.  
+__Cubulon__: Grants 30*<number_of_uses> Battalion Power. Always plays.  
+__Gun Nut__: Grants 100 Battalion Power. Always plays.  
 __Gunreaper__: TODO. Always plays.  
 __Killithid__: TODO. Always plays.  
 __Lord Of The Jammed__: TODO. Always plays.  
