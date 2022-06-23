@@ -96,7 +96,7 @@ __Mook Grenade / Doom Reverse__: If you get below 0 STR in the next 3 turns, you
 _(Alternate Effect)_: Opponent takes 50 damage and has 0 DEX next turn.  
 __Perhaps__: Skips your turn. However if you have Ultimate PP, it has 4 possible outcome: Forces events to happen every turn, Tries to use the "Living God" move (33% chance), Doubles natural stats of both fighters, or Forces both fighters' DEX to 0.  
 __Pregnant Bro__: Grants Big PP (and its bonuses) for the battle and +20 STR. Always plays.   
-__Piggy__: Removes the boner and heals some STR per turn. It stacks based on the Fibonacci sequence, and starts at 5.  
+__Piggy__: Removes the boner and heals some STR per turn. It stacks based on the Fibonacci sequence, and moves up by 3 steps every time.  
 __Red Pill__: Grants +5 STR and +3 DEX. Both values are multiplied by the number of times this move has previously been used by the fighter.  
 __Riot Shield__: Grants a shield that will reflect the next attack damage on the opponent. Doesn't work on bosses. -20 DEX to hit.  
 __Root Of Nuisance / Pudding__: Abandons the fight (sets your health at -999999999).  
