@@ -755,33 +755,33 @@ __YV Shrine__: TODO. Always plays.
 __Agonizer__: Grants this.AET+50 Battalion Power. Using a gun move will inflict an additional this.BP/2 damage but removes 50 Battalion Power. Always plays.  
 __Bandana Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.  
 __Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.  
-__Chain Gunner__: Grants 90 Battalion Power. Always plays.  
-__Chancebulon__: Grants 50 Battalion Power. Has 10% chance to multiply BP by 2. Always plays.  
-__Confirmed__: Grants 45 Battalion Power. Always plays.  
-__Cubulead__: Grants 19*[number_of_uses] Battalion Power. Has 50% chance to count as 2 uses. Always plays.  
-__Cubulon__: Grants 30*[number_of_uses] Battalion Power. Always plays.  
-__Gun Nut__: Grants 100 Battalion Power. Always plays.  
-__Gunreaper__: TODO. Always plays.  
-__Killithid__: TODO. Always plays.  
-__Lord Of The Jammed__: TODO. Always plays.  
-__Muzzle Flare__: TODO. Always plays.  
-__Muzzle Wisp__: TODO. Always plays.  
-__Phaser Spider__: TODO. Always plays.  
+__Chain Gunner__: Grants this.AET+90 Battalion Power. Always plays.  
+__Chancebulon__: Grants this.AET+50 Battalion Power. Has 10% chance to multiply BP by 2. Always plays.  
+__Confirmed__: Grants this.AET+45 Battalion Power. Always plays.  
+__Cubulead__: Grants this.AET+19*[number_of_uses] Battalion Power. Has 50% chance to count as 2 uses. Always plays.  
+__Cubulon__: Grants this.AET+30*[number_of_uses] Battalion Power. Always plays.  
+__Gun Nut__: Grants this.AET+100 Battalion Power. Always plays.  
+__Gunreaper__: Grants this.AET Battalion Power. Makes using a Gun move grant 5 turns of Killer Adrenaline. Always plays.  
+__Killithid__: Grants this.AET+45+[steals 10% of your opponent's BP] Battalion Power. Always plays.  
+__Lord Of The Jammed__: Grants this.AET Battalion Power. Makes using a Gun move grant 5 turns of Killer Adrenaline. Always Jammed. Always plays.  
+__Muzzle Flare__: Grants this.AET+16 Battalion Power. Makes Gun moves always play. Always plays.  
+__Muzzle Wisp__: Grants this.AET+19 Battalion Power. Makes Gun moves always play. Always plays.  
+__Phaser Spider__: Grants this.AET+60 Battalion Power. Always plays.  
 __Shelleton__: Grants 78 Battalion Power. Always plays.  
 __Skullet__: Grants this.AET+16+(this.BP*0.2) Battalion Power. Always plays.  
 __Skullmet__: Grants this.AET+22+(this.BP*0.2) Battalion Power. Always plays.  
-__Spectral Gun Nut__: TODO. Always plays.  
+__Spectral Gun Nut__: Grants this.AET+54 Battalion Power. Always Jammed. Always plays.  
   
 ### __Guns:__
 
-__Abyssal Tentacle__: TODO.  
-__Face Melter__: TODO.  
-__Hyper Light Blaster__: TODO.  
-__Makeshift Cannon__: TODO.  
-__Rad Gun__: TODO.  
+__Abyssal Tentacle__: Inflicts this.BP damage to your opponent. +50% damage if jammed.  
+__Face Melter__: Inflicts this.BP damage to your opponent. Adds this.BP/10 haemorrhage to your opponent.  
+__Hyper Light Blaster__: Inflicts this.BP+this.DEX damage to your opponent.  
+__Makeshift Cannon__: Inflicts this.BP*3 damage to your opponent. Sets this.BP to 1.  
+__Rad Gun__: Inflicts this.BP damage to your opponent. +30% damage if not jammed.  
 __Rusty Sidearm__: Inflicts this.BP damage to your opponent.  
-__Vorpal Gun__: TODO.  
-__Yari Launcher__: TODO.  
+__Vorpal Gun__: Inflicts this.BP damage to your opponent. Has 20% chance to double damage.  
+__Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your opponent's shrine.  
 
 ## ___Achievements:___
 
