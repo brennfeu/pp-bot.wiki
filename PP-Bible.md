@@ -758,8 +758,8 @@ __Bullet Kin__: Grants this.AET+15+(this.BP*0.2) Battalion Power. Always plays.
 __Chain Gunner__: Grants this.AET+90 Battalion Power. Always plays.  
 __Chancebulon__: Grants this.AET+50 Battalion Power. Has 10% chance to multiply BP by 2. Always plays.  
 __Confirmed__: Grants this.AET+45 Battalion Power. Always plays.  
-__Cubulead__: Grants this.AET+19*[number_of_uses] Battalion Power. Has 50% chance to count as 2 uses. Always plays.  
-__Cubulon__: Grants this.AET+30*[number_of_uses] Battalion Power. Always plays.  
+__Cubulead__: Grants this.AET+19*[number of uses] Battalion Power. Has 50% chance to count as 2 uses. Always plays.  
+__Cubulon__: Grants this.AET+30*[number of uses] Battalion Power. Always plays.  
 __Gun Nut__: Grants this.AET+100 Battalion Power. Always plays.  
 __Gunreaper__: Grants this.AET Battalion Power. Makes using a Gun move grant 5 turns of Killer Adrenaline. Always plays.  
 __Killithid__: Grants this.AET+45+[steals 10% of your opponent's BP] Battalion Power. Always plays.  
