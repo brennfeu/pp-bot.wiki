@@ -767,7 +767,7 @@ __Lord Of The Jammed__: Grants this.AET Battalion Power. Makes using a Gun move 
 __Muzzle Flare__: Grants this.AET+16 Battalion Power. Makes Gun moves always play. Always plays.  
 __Muzzle Wisp__: Grants this.AET+19 Battalion Power. Makes Gun moves always play. Always plays.  
 __Phaser Spider__: Grants this.AET+60 Battalion Power. Always plays.  
-__Shelleton__: Grants 78 Battalion Power. Always plays.  
+__Shelleton__: Grants this.AET+78 Battalion Power. Always plays.  
 __Skullet__: Grants this.AET+16+(this.BP*0.2) Battalion Power. Always plays.  
 __Skullmet__: Grants this.AET+22+(this.BP*0.2) Battalion Power. Always plays.  
 __Spectral Gun Nut__: Grants this.AET+54 Battalion Power. Always Jammed. Always plays.  
