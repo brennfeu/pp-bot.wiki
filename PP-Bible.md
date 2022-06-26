@@ -737,7 +737,7 @@ In this content pack, you can gain followers (units), and make them attack your 
 
 __Ammo Shrine__: Guns have 10% chance to trigger a second time. Always plays.  
 __Angel Shrine__: Decreases STR by 35%, increases Gun moves damage by 25%. Always plays.  
-__Beholster Shrine__: Using a gun move has 10% chance to trigger another random gun move. Always plays.  
+__Beholster Shrine__: Skips the next 6 Guns moves, but uses a random one of those 6 moves every turn. Always plays.  
 __Blank Shrine__: Gets 20% chance to ignore the opponent's Guns move. Always plays.  
 __Blood Shrine__: Adds +this.haemorrhage to the Battalion Power to all Unit move. Always plays.  
 __Challenge Shrine__: Using a Unit move grants +1 DEX. Always plays.  
@@ -747,8 +747,8 @@ __Familiar Shrine__: Each unit grants this.BP*0.2 more Battalion Poin. Always pl
 __Glass Shrine__: Cancels the next Gun move of the opponent. The blessing is removed afterwards. Always plays.  
 __Hero Shrine__: Triples the probability to get a jammed unit. Jams the Battalion. Always plays.  
 __Junk Shrine__: TODO. Always plays.  
-__Peace Shrine__: TODO. Always plays.  
-__YV Shrine__: TODO. Always plays.  
+__Peace Shrine__: Not picking a Gun move when one is available heals the player 35% of STR. Always plays.  
+__YV Shrine__: Using a gun move has 10% chance to trigger another random gun move. Always plays.  
   
 ### __Units:__
 
