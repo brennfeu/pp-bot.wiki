@@ -732,6 +732,7 @@ When two fighters that have previously beaten Wyndoella fight each other, they w
 ## ___Gungeon Battalion:___
 
 In this content pack, you can gain followers (units), and make them attack your opponent (guns). You can also pray to various shrines to gain buffs, but only one shrine's buff may be active at the same time.  
+Using moves from this pack makes the fighters progress in the gungeon, going deeper and deeper through its 6 chambers. Chambers affect which Units moves may appear.  
 
 ### __Shrines:__
 
@@ -785,7 +786,7 @@ __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your oppone
   
 ### __Other Moves:__
 
-__Gnawed Key__: Appears only in the 3rd chamber, sends characters to the Resourceful Rat's Lair. Always plays.  
+__Gnawed Key__: Appears only in the 3rd chamber, sends both fighters to the Resourceful Rat's Lair. Always plays.  
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
   
 ### __Bosses:__
