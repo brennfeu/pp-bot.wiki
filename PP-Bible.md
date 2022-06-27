@@ -785,8 +785,8 @@ __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your oppone
   
 ### __Others:__
 
+__Gnawed Key__: Appears only in the 3rd chamber, sends character to the Resourceful Rat's Lair. Always plays.  
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
-__Rat Key__: Appears only in the 3rd chamber, sends character to the Resourceful Rat's Lair. Always plays.  
 
 ## ___Achievements:___
 
