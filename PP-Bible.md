@@ -746,7 +746,7 @@ __Dice Shrine__: Makes all unit moves have 10% chance to multiply BP by 2. Alway
 __Familiar Shrine__: Each unit grants this.BP*0.2 more Battalion Poin. Always plays.  
 __Glass Shrine__: Cancels the next Gun move of the opponent. The blessing is removed afterwards. Always plays.  
 __Hero Shrine__: Triples the probability to get a jammed unit. Jams the Battalion. Always plays.  
-__Junk Shrine__: TODO. Always plays.  
+__Junk Shrine__: Allows the Junk move to appear in the movepool. Always plays.  
 __Peace Shrine__: Not picking a Gun move when one is available heals the player 35% of STR. Always plays.  
 __YV Shrine__: Using a gun move has 10% chance to trigger another random gun move. Always plays.  
   
@@ -782,6 +782,11 @@ __Rad Gun__: Inflicts this.BP damage to your opponent. +30% damage if not jammed
 __Rusty Sidearm__: Inflicts this.BP damage to your opponent.  
 __Vorpal Gun__: Inflicts this.BP damage to your opponent. Has 20% chance to double damage.  
 __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your opponent's shrine.  
+  
+### __Others:__
+
+__Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
+__Rat Key__: Appears only in the 3rd chamber, sends character to the Resourceful Rat's Lair. Always plays.  
 
 ## ___Achievements:___
 
