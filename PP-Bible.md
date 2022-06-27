@@ -55,7 +55,7 @@ Having them all grants the __Ultimate PP__, which grants 50+10*[number of styles
 
 __Flex Bro__: Gives to the fighter between 30 and 200 STR. -20 DEX to hit.  
 __High Five Bro__: If both fighters use this move, they both win.  
-_(Alternate Effect)_: If both fighters use this move, they both win, if move passes, inflicts 10 + this.STR/10 damages.  
+_(Alternate Effect)_: If both fighters use this move, they both win, if move passes, inflicts 10 + this.STR/10 damage.  
 __Hologram / Middle Finger__: Inflicts 500 damage to your opponent. -40 DEX to hit.  
 __Punching PP__: Inflicts 10 + this.STR/10 damage to your opponent.  
 __Punching PP Really Hard__: Inflicts 20 + this.STR/8 damage to your opponent. -10 DEX to hit.  
@@ -67,7 +67,7 @@ __Barrel__: Doubles every damage for this turn. Always plays, has priority.
 _(Alternate Effect)_: Both fighters take 200 damage.  
 __Big Guy__: Sets your opponent's DEX at 0 next turn. Always plays.  
 __Big Satan__: Each fighter play 5 random moves. (3 out of them are forced to be legal ones). -20 DEX to hit.  
-_(Alternate Effect)_: Send back all attacks damages for 3 turns.  
+_(Alternate Effect)_: Send back all attacks damage for 3 turns.  
 __Bombardment__: Inflicts 1000 damage to both fighters. Illegal(60%).  
 __Boomerang__: Makes your moves happen twice for the next 3 turns.  
 __Brennijov / Brenn__: Randomly shuffles every fighter's STR and DEX (+-50).  
@@ -130,10 +130,10 @@ __Hive Pack__: Grants 10% chance every turn to put the opponent's DEX to 0 for 1
 __Royal Gel__: If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the current boss focus the opponent next turn. Illegal(50%).  
 __Shield Of Cthulhu__: Grants a shield that will reflect the next 3 boss attacks. Charges stacks.  
 __Shiny Stone__: Heals you this.STR/10 HP whenever your move misses. Always plays.  
-__Shrimpy Truffle__: Grants a pet that will save you when you will take the decisive damages.  
+__Shrimpy Truffle__: Grants a pet that will save you when you will take the decisive damage.  
 __Soaring Insignia__: Makes buffs have 50% chance to last a turn longer every turn.  
 __Spore Sac__: Increases acid armor effect from 10% to 25%. Acid armor has 90% chance to last a turn longer every turn.  
-__Suspicious Looking Tentacle__: Grants a tentacle. For each tentacle, inflicts this.STR/10 damages.  
+__Suspicious Looking Tentacle__: Grants a tentacle. For each tentacle, inflicts this.STR/10 damage.  
 __Volatile Gelatin__: Whatever move that opponent last played, you play 1-5 times.  
 __Worm Scarf__: Becomes immune to attacks for 3 turns. Illegal(20%).  
 
@@ -147,7 +147,7 @@ __Dual Boom Loop__: All fighters use their moves for 7 turns, no matter the DEX 
 __Flag__: Removes all bad status and dying within the next 3 turns will reverse STR with your opponent.  
 __Satan Laughing__: Reduces STR of both fighters to 1%.  
 __Sign__: Uses all moves except for the animated moves and "Root of Nuisance".  
-__Singular Explosion__: Inflicts 1000000000 damages to both players in 5 turns. Using the move again resets the clock.  
+__Singular Explosion__: Inflicts 1000000000 damage to both players in 5 turns. Using the move again resets the clock.  
 __Super Checkpoint__: Saves the current state of the battle. When the battle ends, it will go back to the save state.  
 __Triggered__: Transforms one god to Salt King. If the fighter has 3 Salt Kings, the opponent uses the "RootOfNuisance" move.  
 
@@ -178,7 +178,7 @@ Each fighter also gets 3 randomly chosen Gods from the Holy Pantheon of PP. Each
 You can also select gods instead of having them randomly chosen, by using the "custom" command.
 
 ___- 700IQ:___  
-__Regular move:__ Heals half of the total taken damages.  
+__Regular move:__ Heals half of the total taken damage.  
 __Special move:__ Transforms one of the opponent's god to 700IQ. If the opponent only has 700IQ Gods, the fighter wins.  
 
 ___- Brenn:___  
@@ -203,10 +203,10 @@ __Special move:__ For 5 turns, each fighter chose his opponent's move.
 
 ___- Fabulous Toast Man:___  
 __Regular move:__ If possible, gets a random new god that's not already in the movepool.  
-__Special move:__ Deals this.STR*[number of gods]/10 damages.  
+__Special move:__ Deals this.STR*[number of gods]/10 damage.  
 
 ___- Hello There Puds:___  
-__Regular move:__ Has [50 + this.STR - opponent.STR] % chance to inflict 100 damages.  
+__Regular move:__ Has [50 + this.STR - opponent.STR] % chance to inflict 100 damage.  
 __Special move:__ Gets as much natural DEX as natural STR.  
 
 ___- Hermit:___  
@@ -242,15 +242,15 @@ __Regular move:__ Heals 3 STR each turns. Effect stacks.
 __Special move:__ In 3 turns, uses the Tank move.  
 
 ___- UREGonnaGetWHAT:___  
-__Regular move:__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-(this.DEX/2))/5 damages.  
-__Special move:__ Both fighters gets a boner. Inflicts STR/2 damages.  
+__Regular move:__ Gets a boner (+50 STR and -20 DEX). Inflicts (this.STR-(this.DEX/2))/5 damage.  
+__Special move:__ Both fighters gets a boner. Inflicts STR/2 damage.  
 
 ### __Waifus:__
 
 When you get a Weeb PP, you get access to Waifus. They work the exact same way as gods.   
 
 ___- Ais:___  
-__Regular move:__ Has 33% chance to trigger when attacked. Reduced damages to 50% and inflicts this.STR/10 damages. Do not stacks.  
+__Regular move:__ Has 33% chance to trigger when attacked. Reduced damage to 50% and inflicts this.STR/10 damage. Do not stacks.  
 __Special move:__ Plays the "Sword" move 5 times.
 
 ___- Akame:___  
@@ -262,7 +262,7 @@ __Regular move:__ Allows to use the PP Colossus move with only 3 status effects,
 __Special move:__ Gets 5% chance to possess the enemy every turn.
 
 ___- Echidna:___  
-__Regular move:__ Next attack will inflict twice the damages.  
+__Regular move:__ Next attack will inflict twice the damage.  
 __Special move:__ Heals opponent.STR HP.
 
 ___- Hu Tao:___  
@@ -270,8 +270,8 @@ __Regular move:__ Sacrifices 30% of STR. For 5 turns, your attacks deal 5% of ST
 __Special move:__ Inflicts this.STR/5 damage, and heals the same amount. If lower STR than your opponent, increase the value by 50%.
 
 ___- Jibril:___  
-__Regular move:__ If has higher DEX, attacks will also inflict the difference of DEX damages.  
-__Special move:__ Inflicts this.STR*5 damages. Loses 90% of STR.
+__Regular move:__ If has higher DEX, attacks will also inflict the difference of DEX damage.  
+__Special move:__ Inflicts this.STR*5 damage. Loses 90% of STR.
 
 ___- Kaguya:___  
 __Regular move:__ Gets 10% chance to ignore illegality. Stacks.  
@@ -279,14 +279,14 @@ __Special move:__ Opponent has 75% chance not to play his move for 5 turns.
 
 ___- Kurisu:___  
 __Regular move:__ +15 DEX for 5 turns. Skips the last turn.  
-__Special move:__ Cancels all 5 last taken damages attacks.  
+__Special move:__ Cancels all 5 last taken damage attacks.  
 
 ___- Megumin:___  
 __Regular move:__ Grants 5 explosion magic points.  
-__Special move:__ Grants 3 explosion magic points and inflicts this.STR * [magic points] / 10 damages. Has 0 DEX for the next 3 turns.  
+__Special move:__ Grants 3 explosion magic points and inflicts this.STR * [magic points] / 10 damage. Has 0 DEX for the next 3 turns.  
 
 ___- Mikasa:___  
-__Regular move:__ Gets +50 STR and +10 DEX for 3 turns. Builds up 50 damages.  
+__Regular move:__ Gets +50 STR and +10 DEX for 3 turns. Builds up 50 damage.  
 __Special move:__ Will now use the moves twice. Stacks with the boomerang.  
 
 ___- Priestess:___  
@@ -298,7 +298,7 @@ __Regular move:__ Stackable Effect that grants +5% critical hit.
 __Special move:__ Gets +200 STR and +20 DEX. Looses 20 STR per turn. Stops at 40- STR.  
 
 ___- Senjougahara:___  
-__Regular move:__ Inflict this.STR/10 damages, and add this.STR/10 haemorrhage to the opponent.  
+__Regular move:__ Inflict this.STR/10 damage, and add this.STR/10 haemorrhage to the opponent.  
 __Special move:__ Opponent loses 20 DEX.  
 
 ___- Tohru:___  
@@ -307,7 +307,7 @@ __Special move:__ Triggers PP Armageddon, allows to play any PP Armageddon next 
 
 ___- Zero Two:___  
 __Regular move:__ Gets stackable +20STR and +5DEX.  
-__Special move:__ Has 8 times 10% chance to inflict STR/10 damages when hit.  
+__Special move:__ Has 8 times 10% chance to inflict STR/10 damage when hit.  
 
 ### __Eldritch Ones:__
 
@@ -319,7 +319,7 @@ __Special move:__ Plays 50 random moves.
 ___Special Effects:___ Starts with the "eldritch friendly" effect (see the "DickDickSon666" regular move).  
 
 ___- Cthulhu___ _(Great Priest of the Outer Gods)____:___  
-__Regular move:__ Gets a special charge, and a stackable effect that inflicts 10 damages per turn.  
+__Regular move:__ Gets a special charge, and a stackable effect that inflicts 10 damage per turn.  
 __Special move:__ Gives the opponent 15 madness stacks (see "The Scythe of Cosmic Chaos" ability).  
 ___Special Effects:___ Starts with 100 STR and a Cthulhu Shield stack.  
 
@@ -354,7 +354,7 @@ ___- PP Harem:___
 __[Every Regular Gods, Waifus and Eldritch Gods]__ = Doubles STR and DEX. The SpecialAbility move also triggers the Eye of Truth move.  
 
 ___- A Sad Witness:___  
-__Espinoza__ + __UREGonnaGetWHAT__ + __STFUIsaac__ = Builds up 10 damages every turn.  
+__Espinoza__ + __UREGonnaGetWHAT__ + __STFUIsaac__ = Builds up 10 damage every turn.  
 
 ___- Cosmopolitan:___  
 __[Any Regular God]__ + __[Any Waifu]__ + __[Any Eldritch God]__ = +5 DEX and +15 STR.  
@@ -363,10 +363,10 @@ ___- Holy Brenn Trinity:___
 __Brenn__ + __Chad Brenn__ + __Country Music Brenn__ = Grants 5 STR per turn.  
 
 ___- Roleplay Group:___  
-__Hermit__ + __Salt King__ + __Brenn__ = Acid and Bleed damages are healing instead of damaging.  
+__Hermit__ + __Salt King__ + __Brenn__ = Acid and Bleed damage are healing instead of damaging.  
 
 ___- Unholy Pudding Trinity:___  
-__HelloThere Puds__ + __UREGonnaGetWHAT__ + __DickDickSon666__ = Inflicts 5 damages to the opponent every turn.  
+__HelloThere Puds__ + __UREGonnaGetWHAT__ + __DickDickSon666__ = Inflicts 5 damage to the opponent every turn.  
 
 ___- Avatar of Tz'arkan:___  
 __Hermit__ + __Satan__ = +50 STR.  
@@ -381,7 +381,7 @@ ___- Eldritch Gang:___
 __DickDickSon666__ + __[Any Eldritch God]__ = Has 10% chance for attacks to happen twice.  
 
 ___- Extreme Karma:___  
-__Leprepuds__ + __Salt King__ = If takes critical damage, next damages will be critical.  
+__Leprepuds__ + __Salt King__ = If takes critical damage, next damage will be critical.  
 
 ___- Garbage Music Maker:___  
 __Brenn__ + __Country Music Brenn__ = The opponent gets +1 haemorrhage per turn.  
@@ -402,19 +402,19 @@ ___- Ram Ranch:___
 __Fabio__ + __Country Music Brenn__ = Event that plays at the start of the match (won't work if acquired later in the battle). Both fighters starts with boner status effect.  
 
 ___- Salt Master:___  
-__Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damages the opponent by the same amount.  
+__Salt King__ + __The Man who Made a Monster__ = Drinking salty tears also damage the opponent by the same amount.  
 
 ___- Super Predator:___  
 __700IQ__ + __Espinoza__ = +10 DEX.  
 
 ___- Too Much Dicks:___  
-__DickDickSon666__ + __D.I.C.K.__ = Increase direct damages by 10.  
+__DickDickSon666__ + __D.I.C.K.__ = Increase direct damage by 10.  
 
 ___- Too smart and too powerful:___  
 __700IQ__ + __The Man who Made a Monster__ = Never get disqualified when getting caught.  
 
 ___- Waifu Body Pillow:___  
-__Chad Brenn__ + __[Any Waifu]__ = Direct damages are reduced by 10.  
+__Chad Brenn__ + __[Any Waifu]__ = Direct damage are reduced by 10.  
 
 ___- Wild Mage:___  
 __Brenn__ + __Cthulhu__ = Gets 10% chance to change the current move by any move.  
@@ -430,7 +430,7 @@ Stånds starts with 150 STR and 40 DEX, and each one of them has a specific char
 
 ___- Above the Light:___  
 __Summon Combo:__ Satan, BigSatan.  
-__Special Effects:__ Heals 1/3 of the damages inflicted.  
+__Special Effects:__ Heals 1/3 of the damage inflicted.  
 
 ___- Beyond The Space, Beyond The Time:___  
 __Summon Combo:__ BigSatan, Alert.  
@@ -470,7 +470,7 @@ __Special Effects:__ The fighter who loses the stånd fight uses the RootOfNuisa
 
 ___- Somewhere in Time:___  
 __Summon Combo:__ MeatBro, Steel.  
-__Special Effects:__ Has +5 DEX and all damages are reduced by 10.  
+__Special Effects:__ Has +5 DEX and all damage are reduced by 10.  
 
 ___- Space Metal:___  
 __Summon Combo:__ Facehugger, Steel.  
@@ -478,7 +478,7 @@ __Special Effects:__ Starts with 5 Quickening Charges and inflicts 2 stacks of a
 
 ___- Refuge Denied:___  
 __Summon Combo:__ LaughSoul, Bullet.  
-__Special Effects:__ When dealing 30 damages or more in one attack, gets +30 STR and +10 DEX.  
+__Special Effects:__ When dealing 30 damage or more in one attack, gets +30 STR and +10 DEX.  
 
 ___- The Boreal Flame:___  
 __Summon Combo:__ Barrel, MeltBro.  
@@ -498,7 +498,7 @@ __Special Effects:__ Each attack gives the opponent a madness stack. It gives 3%
 
 ___- The Sham Mirrors:___  
 __Summon Combo:__ Satan, Alert.  
-__Special Effects:__ Has 25% chance to reflect damages.  
+__Special Effects:__ Has 25% chance to reflect damage.  
 
 ___- Titans of Creation:___  
 __Summon Combo:__ Flex, Steel.  
@@ -506,27 +506,27 @@ __Special Effects:__ Gets healed instead of damaged for 3 turns. Each successful
 
 ___- Virus:___  
 __Summon Combo:__ MeatBro, RedPill.  
-__Special Effects:__ If STR is below or equal to 15, attacks inflicts 100 times the normal damages.  
+__Special Effects:__ If STR is below or equal to 15, attacks inflicts 100 times the normal damage.  
 
 
 ### __Stånds Moves:__
 
-__Acid Shot__: Opponents gets between 5 and 10 stackable damages and inflicts 10 damages when get hit for 5 turns.  
+__Acid Shot__: Opponents gets between 5 and 10 stackable damage and inflicts 10 damage when get hit for 5 turns.  
 __AmmoCrate__: Next move will happen 3 times.  
-__Brolander__: Stackable effect that grants +3 at all damages and heals and +1 DEX.  
-__Eldritch Pudding__: Looses 50 STR. Stackable effect that inflicts 10 damages per turn. Has 10% chance to get the effect 100 times stronger.  
+__Brolander__: Stackable effect that grants +3 at all damage and heals and +1 DEX.  
+__Eldritch Pudding__: Looses 50 STR. Stackable effect that inflicts 10 damage per turn. Has 10% chance to get the effect 100 times stronger.  
 __Freedom__: Removes the opponent's mask.  
 __HellDog Head__: Puts on the Intimidation Mask. Opponents gets -20 DEX.  
-__Lost Soul__: Inflicts (5+this.STR/10)*[consecutive_uses] damages.  
-__Mech__: If ONLY the opponent plays his move, inflicts 50 damages to the opponent.  
-__Rage Satan__: Inflicts 20 + this.STR/8 damages.  
+__Lost Soul__: Inflicts (5+this.STR/10)*[consecutive_uses] damage.  
+__Mech__: If ONLY the opponent plays his move, inflicts 50 damage to the opponent.  
+__Rage Satan__: Inflicts 20 + this.STR/8 damage.  
 __Satan Head__: Puts on the Satan Mask. +50 STR.  
 __Satan Hand__: Gets a Requiem Ability for the cost of 10 quickening charges.  
-__Satan Skull__: Inflicts 20 + this.STR/8 damages twice. -20 DEX for this turn.  
-__Signpost__: Gets +10 DEX, +10 bonus damages to attacks and +15% chance to critical hit.  
-__Sword__: If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damages. If not, inflicts 10 + this.STR/10 damages.  
+__Satan Skull__: Inflicts 20 + this.STR/8 damage twice. -20 DEX for this turn.  
+__Signpost__: Gets +10 DEX, +10 bonus damage to attacks and +15% chance to critical hit.  
+__Sword__: If the fighter has more STR than the opponent, inflicts this.STR-opponent.STR damage. If not, inflicts 10 + this.STR/10 damage.  
 __Xeno Head__: Puts on the Xeno Mask. +10 DEX.  
-__Xenomorph__: Inflicts this.DEX/2 damages.  
+__Xenomorph__: Inflicts this.DEX/2 damage.  
 
 ### __Requiems:__
 
@@ -534,12 +534,12 @@ Stånds can evolve into a "Requiem" version of itself. This makes the Stånd hav
 To evolve, one's Stånd must have at least 10 Quickening Charges (see "Brolander" move) and use the "Satan Hand" move.  
 
 Requiem moves always happens, no matter the DEX. Requiem moves have a 5 turns cooldown and add 1000 to the move count.  
-When the time stops, damages are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
+When the time stops, damage are delayed, you can't get caught cheating and opponents without a requiem can't choose a move.  
 
 __All Traps on Earth__: Stops time for 5 turns. Gets all other effects (except Iamthemorning and Porcupine Tree).  
 __DayDream XI__: Stops time for 3 turns. For the next 3 turns, turn changes effects happen 3 times per turn.  
-__Etrange__: Stops time for 1 turn. Makes all the opponent's taken damages happen again twice.  
-__Flying Colors__: Stops time for 1 turn. Heals all the fighter's taken damages.  
+__Etrange__: Stops time for 1 turn. Makes all the opponent's taken damage happen again twice.  
+__Flying Colors__: Stops time for 1 turn. Heals all the fighter's taken damage.  
 __Hawkwind__: Stops time for 1 turn. Removes the opponent's extra lives and auto-kills him in 10 turns.  
 __Iamthemorning__: Stops time for 3 turns. While time is stopped, the opponent is possessed (see "Satan" move).  
 __Majestic__: Stops time for 1 turn. Gets an extra life, that when used will get back to the current state.  
@@ -565,7 +565,7 @@ __Alternate PP Universe__: Some moves have slightly different effects.
 __Ascension__: Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Ascension Requiem__ (100+ moves): Someone accidentaly plays Ascend [EarRape Version] 20k Subscribers Special on his phone and both players gets a Requiem Ability.  
 __Bizarre PP Battle__: Both players get a Stånd.  
-__Blood Moon__: If someone dies this turn, STR automatically stays at 10 but the remaining damages goes positive in the DEX.  
+__Blood Moon__: If someone dies this turn, STR automatically stays at 10 but the remaining damage goes positive in the DEX.  
 __Brenn Ejaculates__ (50+ moves): Triggers every other event except boss events.  
 __Cthulhu Awakens__ (30+ moves): You have to beat Cthulhu by punching his huge PP in order to save the world. While cthulhu is alive, every direct damage goes to his PP and he attacks randomly one fighter per turn. Both fighters always attack, and they both win if they beat him.  
 __Day of the PP Equality__: All moves grants no DEX modifier for this turn.  
@@ -596,7 +596,7 @@ Gilgamesh will occasionaly spawn with random relics and attack you. When you bea
   
 __Aeolia__: Grants +1 DEX evey turn.  
 __Amogus Plush__: When someone attacks the fighter, they have 50% chance to get a madness stack.  
-__Brocas Helm__: Reduces attack damages by 15%.  
+__Brocas Helm__: Reduces attack damage by 15%.  
 __Door Bro License__: When damaging an opponent, has a 25% chance to inflict 50% additional damage.  
 __Holy Prepuce__: Has 25% chance to activate every turn. Heals either 10, or the fighter's DEX, whichever the higher number is.  
 __Legato__: Grants +10% STR each turn.  
@@ -615,7 +615,7 @@ __Anime Convention__: Increases the odds of encountering the Weeb boss.
 __Christian Settlement__: Forces christian mode.  
 __DIKEA__: Multiples Ikea's Boss HP by 4.  
 __Eldritch Cult HQ__: Randomly forces the Alternate PP Universe event.  
-__Eldritch Realm__: Triggers PP Armageddon and all damages/heals gets multiplied by 1.5.  
+__Eldritch Realm__: Triggers PP Armageddon and all damage/heals gets multiplied by 1.5.  
 __Espinoza's Palace__: Triggers PP Armageddon and doubles Espinoza's chance to appear.  
 __France__: Ending a level with HighFiveBro grants twice the number of PP Points (doesn't stack with Mongo's effect).  
 __High School__: Increases the event trigger odds.  
@@ -628,65 +628,65 @@ __Ram Ranch__: Triggers the Ram Ranch Synergy.
 The game features many bosses to fight. During a boss fight, both fighters' moves always pass. Killing a boss grants +1DEX and +30STR for 10 turns.  
   
 ___- Cthulhu:___  
-__Stats:__ 10000 HP, deals 50 damages.  
+__Stats:__ 10000 HP, deals 50 damage.  
 __Spawn condition:__ "Cthulhu Awakening" Event.  
 __Special:__ Both fighter wins when killed.  
 
 ___- Espinoza Raid Boss:___  
-__Stats:__ 1000000 HP, deals 1000 damages.  
+__Stats:__ 1000000 HP, deals 1000 damage.  
 __Spawn condition:__ When a boss dies, it has a low chance to be revealed that it was in fact Espinoza.  
 __Special:__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
 ___- Free Lives HQ:___  
-__Stats:__ 500 HP, deals 20 damages.  
+__Stats:__ 500 HP, deals 20 damage.  
 __Spawn condition:__ "Free Lives Riot" Event.  
 
 ___- Gilgamesh:___  
-__Stats:__ 100+400x HP, deals 10+20x damages.  
+__Stats:__ 100+400x HP, deals 10+20x damage.  
 __Spawn condition:__ "King of Heroes" Event.  
 __Special:__ Spawns with Relics.  
 
 ___- Ikea:___  
-__Stats:__ 500 HP, deals 40 damages.  
+__Stats:__ 500 HP, deals 40 damage.  
 __Spawn condition:__ "Ikea Riot" Event.  
 
 ___- Moon Lord:___  
-__Stats:__ 500000 HP, deals 2000 damages.  
+__Stats:__ 500000 HP, deals 2000 damage.  
 __Spawn condition:__ "Cthulhu Awakening" Event when there already is a Cthulhu boss fight.  
 __Special:__ Grants the "PP Expert" role when defeated, which allows to get eldritch gods, and up to 4 gods instead of 3.  
 The "Cthulhu Awakening" Event grants the Moon Lord 500 000 additional HP.  
-The "Blood Moon" Event grants the Moon Lord twice the damages for this turn only.  
+The "Blood Moon" Event grants the Moon Lord twice the damage for this turn only.  
 
 ___- Obamium Espinoza:___  
-__Stats:__ 10^10 HP, deals 1000000 damages.  
+__Stats:__ 10^10 HP, deals 1000000 damage.  
 __Spawn condition:__ If the "Obamium" event has been played, spawn in place of Raid Boss Espinoza.  
 __Special:__ Grants the "Weeb PP" role when defeated, which allows to get waifus.  
 
 ___- PP Harvester:___  
-__Stats:__ 1500 HP, deals 50 damages.  
+__Stats:__ 1500 HP, deals 50 damage.  
 __Spawn condition:__ "PP Net Rising" Event (step 6).  
 
 ___- PP Police:___  
-__Stats:__ 750 (1st time) / 2000 (2nd time) HP, deals 30 damages.  
+__Stats:__ 750 (1st time) / 2000 (2nd time) HP, deals 30 damage.  
 __Spawn condition:__ "PP Net Rising" Event (step 4 & 5).  
 
 ___- PP-Net Hive-Mind:___  
-__Stats:__ 20000 HP, deals 100 damages.  
+__Stats:__ 20000 HP, deals 100 damage.  
 __Spawn condition:__ "PP Net Rising" Event (step 8).  
 __Special:__ Triggers PP Terminator boss fight when defeated.  
 
 ___- PP Terminator:___  
-__Stats:__ 1 500 HP, deals 25 damages.  
+__Stats:__ 1 500 HP, deals 25 damage.  
 __Spawn condition:__ When PP-Net Hive-Mind has been defeated.  
 __Special:__ Both fighter are in their start-game state.  
 
 ___- Pudding Blob:___  
-__Stats:__ 10*(number of played moves) HP, deals 2*(number of played moves) damages.  
+__Stats:__ 10*(number of played moves) HP, deals 2*(number of played moves) damage.  
 __Spawn condition:__ "Root of Nuisance" Event.  
 __Special:__ Grants the Boss-Killer effect for 3 turns instead of 10.  
 
 ___- Satan:___  
-__Stats:__ 500000 HP, deals 1000 damages.  
+__Stats:__ 500000 HP, deals 1000 damage.  
 __Spawn condition:__ "Eldritch Gate" Event.  
 __Special:__ Each turn, a random fighter gets possessed by his opponent.  
 The "Eldritch Gate" Event grants Satan 50 000 additional HP and 100 attack damage.  
@@ -694,24 +694,24 @@ Cancel the use of BigSatan during the fight.
 Triggers Satan True Form when defeated.
 
 ___- Satan True Form:___  
-__Stats:__ 100000000 HP, deals 100000 damages.  
+__Stats:__ 100000000 HP, deals 100000 damage.  
 __Spawn condition:__ When Satan is defeated.  
 __Special:__ Each turn, a random fighter gets possessed by his opponent.  
 The "Eldritch Gate" Event grants Satan True Form 500 000 additional HP and 1 000 attack damage.  
 Cancel the use of BigSatan during the fight.  
 
 ___- Sex-Starved Mongo:___  
-__Stats:__ (Sum of the fighters' STR)*10000 HP, deals 0 damages.  
+__Stats:__ (Sum of the fighters' STR)*10000 HP, deals 0 damage.  
 __Spawn condition:__ "sex" Rare Move.  
 __Special:__ When defeated, the fight will grant double the amount of PP Points.  
 Does not attack every turn. Instead, plays a random move from the same movepool the players have access to.  
 
 ___- Weeb:___  
-__Stats:__ 1 HP, deals 30 damages.  
+__Stats:__ 1 HP, deals 30 damage.  
 __Spawn condition:__ "Weeb" Event.  
 
 ___- Wyndoella:___  
-__Stats:__ 10^99 HP, deals 10^99 damages.  
+__Stats:__ 10^99 HP, deals 10^99 damage.  
 __Spawn condition:__ "Wyndoella kills Pudding" Event.  
 __Special:__ Heat Death of the Universe kills Wyndoella, and both fighters win. However, if Wyndoella is killed by any other way, it resurrects.  
 
@@ -783,10 +783,29 @@ __Rusty Sidearm__: Inflicts this.BP damage to your opponent.
 __Vorpal Gun__: Inflicts this.BP damage to your opponent. Has 20% chance to double damage.  
 __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your opponent's shrine.  
   
-### __Others:__
+### __Other Moves:__
 
-__Gnawed Key__: Appears only in the 3rd chamber, sends character to the Resourceful Rat's Lair. Always plays.  
+__Gnawed Key__: Appears only in the 3rd chamber, sends characters to the Resourceful Rat's Lair. Always plays.  
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
+  
+### __Bosses:__
+
+___- High Dragun:___  
+__Stats:__ 3200 HP, deals 80 damage.  
+__Spawn condition:__ End of the fifth chamber.  
+
+___- Mechanical RAT:___  
+__Stats:__ 3515 HP, deals 100 damage.  
+__Spawn condition:__ When the Resourceful Rat is defeated.  
+
+___- Punch-Out Rat:___  
+__Stats:__ 5000 STR.  
+__Spawn condition:__ When the Mechanical Rat is defeated.  
+__Special:__ Disables the Gungeon Moves, uses the Punching PP move.  
+
+___- Resourceful RAT:___  
+__Stats:__ 1480 HP, deals 70 damage.  
+__Spawn condition:__ When the Resourceful Rat is defeated.  
 
 ## ___Achievements:___
 
