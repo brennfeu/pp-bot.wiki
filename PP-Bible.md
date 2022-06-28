@@ -791,6 +791,10 @@ __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. 
   
 ### __Bosses:__
 
+___- Advanced Dragun:___  
+__Stats:__ 5200 HP, deals 150 damage.  
+__Spawn condition:__ When the High Dragun is defeated, if the Rat has been beaten previously.  
+
 ___- High Dragun:___  
 __Stats:__ 3200 HP, deals 80 damage.  
 __Spawn condition:__ End of the fifth chamber.  
