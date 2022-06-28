@@ -776,6 +776,7 @@ __Spectral Gun Nut__: Grants this.AET+54 Battalion Power. Always Jammed. Always 
 ### __Guns:__
 
 __Abyssal Tentacle__: Inflicts this.BP damage to your opponent. +50% damage if jammed.  
+__Elimentaler__: TODO. Always Plays.  
 __Face Melter__: Inflicts this.BP damage to your opponent. Adds this.BP/10 haemorrhage to your opponent.  
 __Hyper Light Blaster__: Inflicts this.BP+this.DEX damage to your opponent.  
 __Makeshift Cannon__: Inflicts this.BP*3 damage to your opponent. Sets this.BP to 1.  
@@ -788,6 +789,8 @@ __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your oppone
 
 __Gnawed Key__: Appears only in the 3rd chamber, sends both fighters to the Resourceful Rat's Lair. Always plays.  
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
+__Partially Eaten Cheese__: TODO. Always Plays.  
+__Resourceful Sack__: TODO. Always Plays.  
   
 ### __Bosses:__
 
