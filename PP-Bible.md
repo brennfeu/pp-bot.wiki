@@ -777,9 +777,9 @@ __Spectral Gun Nut__: Grants this.AET+54 Battalion Power. Always Jammed. Always 
 
 __Abyssal Tentacle__: Inflicts this.BP damage to your opponent. +50% damage if jammed.  
 __Elimentaler__: Inflicts this.BP damage to your opponent. Encheeses the opponent for 3 turns. Always plays.  
-__Dragunfire__: TODO. Always plays.  
-__Face Melter__: Inflicts this.BP damage to your opponent. Adds this.BP/10 haemorrhage to your opponent.  
-__High Dragunfire__: TODO. Always plays.  
+__Dragunfire__: Inflicts this.BP damage to your opponent. Adds this.BP/10 burning stacks to your opponent. Always plays.  
+__Face Melter__: Inflicts this.BP damage to your opponent. Adds this.BP/20 haemorrhage to your opponent.  
+__High Dragunfire__: Inflicts this.BP damage to your opponent. Adds this.BP/5 burning stacks to your opponent. Always plays.  
 __Hyper Light Blaster__: Inflicts this.BP+this.DEX damage to your opponent.  
 __Makeshift Cannon__: Inflicts this.BP*3 damage to your opponent. Sets this.BP to 1.  
 __Rad Gun__: Inflicts this.BP damage to your opponent. +30% damage if not jammed.  
