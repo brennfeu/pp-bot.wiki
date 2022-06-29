@@ -776,12 +776,12 @@ __Spectral Gun Nut__: Grants this.AET+54 Battalion Power. Always Jammed. Always 
 ### __Guns:__
 
 __Abyssal Tentacle__: Inflicts this.BP damage to your opponent. +50% damage if jammed.  
-__Elimentaler__: TODO. Always Plays.  
+__Elimentaler__: Inflicts this.BP damage to your opponent. Encheeses the opponent for 3 turns. Always plays.  
 __Face Melter__: Inflicts this.BP damage to your opponent. Adds this.BP/10 haemorrhage to your opponent.  
 __Hyper Light Blaster__: Inflicts this.BP+this.DEX damage to your opponent.  
 __Makeshift Cannon__: Inflicts this.BP*3 damage to your opponent. Sets this.BP to 1.  
 __Rad Gun__: Inflicts this.BP damage to your opponent. +30% damage if not jammed.  
-__Rusty Sidearm__: Inflicts this.BP damage to your opponent.  
+__Rusty Sidearm__: Inflicts this.BP damage to your opponent. Always plays.  
 __Vorpal Gun__: Inflicts this.BP damage to your opponent. Has 20% chance to double damage.  
 __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your opponent's shrine.  
   
@@ -789,8 +789,8 @@ __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your oppone
 
 __Gnawed Key__: Appears only in the 3rd chamber, sends both fighters to the Resourceful Rat's Lair. Always plays.  
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
-__Partially Eaten Cheese__: TODO. Always Plays.  
-__Resourceful Sack__: TODO. Always Plays.  
+__Partially Eaten Cheese__: Can't be damaged for this turn. Always plays, gets priority.  
+__Resourceful Sack__: If the opponent uses a Gun move with a lower DEX roll, steals 10% of the damage and refires it at the next Gun move, encheesing the opponent for 3 turns. Always plays.  
   
 ### __Bosses:__
 
