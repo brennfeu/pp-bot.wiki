@@ -795,7 +795,7 @@ __Holey Grail__: TODO. Always plays.
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
 __Old Knight's Flask__: TODO. Always plays.  
 __Partially Eaten Cheese__: Can't be damaged for this turn. Always plays, gets priority.  
-__Resourceful Sack__: If the opponent uses a Gun move with a lower DEX roll, steals 10% of the damage and refires it at the next Gun move, encheesing the opponent for 3 turns. Always plays.  
+__Resourceful Sack__: If the opponent uses a Gun move, steals 10% of the damage and refires it at the next Gun move, encheesing the opponent for 3 turns. Always plays.  
   
 ### __Bosses:__
 
