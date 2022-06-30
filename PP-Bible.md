@@ -790,8 +790,8 @@ __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your oppone
 ### __Other Moves:__
 
 __Gnawed Key__: Appears only in the 3rd chamber, sends both fighters to the Resourceful Rat's Lair. Always plays.  
-__Gun Soul__: When tanks lethal damage, clears all bad status effects and sets natural STR to 35% of your opponent's natural STR. Attaining 100% of your opponent's STR at the time grants the effect back. Always plays. 
-__Holey Grail__: Gets 50% chance to use a Gun move whenever takes damage from an opponent. Always plays.   
+__Gun Soul__: When tanks lethal damage, clears all bad status effects and sets natural STR to 35% of your opponent's natural STR. Attaining 100% of your opponent's STR at the time grants the effect back. Always plays.  
+__Holey Grail__: Gets 50% chance to use a Gun move whenever takes damage from an opponent. Always plays.  
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
 __Lich's Eye Bullets__: Makes synergies require one less God. Always plays.  
 __Old Knight's Flask__: Heals 35% of this.STR, flask recharges after 2 turns. Always plays.  
