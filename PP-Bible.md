@@ -791,9 +791,10 @@ __Yari Launcher__: Inflicts this.BP damage to your opponent. Removes your oppone
 
 __Gnawed Key__: Appears only in the 3rd chamber, sends both fighters to the Resourceful Rat's Lair. Always plays.  
 __Gun Soul__: When tanks lethal damage, clears all bad status effects and sets natural STR to 35% of your opponent's natural STR. Attaining 100% of your opponent's STR at the time grants the effect back. Always plays. 
-__Holey Grail__: TODO. Always plays.   
+__Holey Grail__: Gets 50% chance to use a Gun move whenever takes damage from an opponent. Always plays.   
 __Junk__: If has the Junk Shrine's Blessing, grants this.AET*2 Battalion Power. Always plays.  
-__Old Knight's Flask__: TODO. Always plays.  
+__Lich's Eye Bullets__: Makes synergies require one less God. Always plays.  
+__Old Knight's Flask__: Heals 35% of this.STR, flask recharges after 2 turns. Always plays.  
 __Partially Eaten Cheese__: Can't be damaged for this turn. Always plays, gets priority.  
 __Resourceful Sack__: If the opponent uses a Gun move, steals 10% of the damage and refires it at the next Gun move, encheesing the opponent for 3 turns. Always plays.  
   
@@ -806,6 +807,10 @@ __Spawn condition:__ When the High Dragun is defeated, if the Rat has been beate
 ___- High Dragun:___  
 __Stats:__ 3200 HP, deals 80 damage.  
 __Spawn condition:__ End of the fifth chamber.  
+
+___- Lich:___  
+__Stats:__ 6500 HP, deals 500 damage.  
+__Spawn condition:__ End of the sixth chamber.  
 
 ___- Mechanical RAT:___  
 __Stats:__ 3515 HP, deals 100 damage.  
