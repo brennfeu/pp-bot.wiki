@@ -840,6 +840,7 @@ ___Unbeatable:___ Resurrect by cranking your hog!
 To use a command, send a message following the template: "(tag the bot) (command) (optional argument)".  
 Commands:  
 __achievements__: sends a list of all achievements.  
+__bible__: sends the whole bible.  
 __cheatpanel (category)__: allows you to react to any emote, allowing to cheat every move if you don't have access to the emote. If a cateory is specified, only that category will appear.  
 __cheat (emote name)__: reacts this emote for you.  
 __custom__: allows you to change your PP fighting style and your gods.  
