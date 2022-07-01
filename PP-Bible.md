@@ -128,7 +128,7 @@ __Demon Heart__: Gets a random eldritch god and 5 madness points.
 __Gravity Globe__: In reversed gravity, lower DEX allows to hit while higher doesn't. Always plays.  
 __Hive Pack__: Grants 10% chance every turn to put the opponent's DEX to 0 for 1 or 2 turns. +20% for first use.  
 __Royal Gel__: If no boss fight, summons a Pudding Blob that only attacks the opponent, else, makes the current boss focus the opponent next turn. Illegal(50%).  
-__Shield Of Cthulhu__: Grants a shield that will reflect the next 3 boss attacks. Charges stacks.  
+__Shield Of Cthulhu__: Grants a shield that will cancel the next 3 attacks. Charges stacks.  
 __Shiny Stone__: Heals you this.STR/10 HP whenever your move misses. Always plays.  
 __Shrimpy Truffle__: Grants a pet that will save you when you will take the decisive damage.  
 __Soaring Insignia__: Makes buffs have 50% chance to last a turn longer every turn.  
@@ -321,7 +321,7 @@ ___Special Effects:___ Starts with the "eldritch friendly" effect (see the "Dick
 ___- Cthulhu___ _(Great Priest of the Outer Gods)____:___  
 __Regular move:__ Gets a special charge, and a stackable effect that inflicts 10 damage per turn.  
 __Special move:__ Gives the opponent 15 madness stacks (see "The Scythe of Cosmic Chaos" ability).  
-___Special Effects:___ Starts with 100 STR and a Cthulhu Shield stack.  
+___Special Effects:___ Starts with 100 STR and 1 Cthulhu Shield.  
 
 ___- D.I.C.K.___ _(Fallen King of PP Punching)____:___  
 __Regular move:__ Gets a special charge, overcircumcised and +10DEX.  
