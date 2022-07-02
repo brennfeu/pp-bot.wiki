@@ -597,6 +597,7 @@ Gilgamesh will occasionaly spawn with random relics and attack you. When you bea
 __Aeolia__: Grants +1 DEX evey turn.  
 __Amogus Plush__: When someone attacks the fighter, they have 50% chance to get a madness stack.  
 __Brocas Helm__: Reduces attack damage by 15%.  
+__Demon Core__: Reduces the opponent's DEX by 1 after every successful attack.  
 __Door Bro License__: When damaging an opponent, has a 25% chance to inflict 50% additional damage.  
 __Holy Prepuce__: Has 25% chance to activate every turn. Heals either 10, or the fighter's DEX, whichever the higher number is.  
 __Legato__: Grants +10% STR each turn.  
