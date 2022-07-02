@@ -560,7 +560,7 @@ __Weeb__: Has 10% chance occuring at the beginning of a duel. Boss fight.
 
 Other events have 1% chance to play each turn and only one event can occur per turn. Some events can only appear after a number of used moves.  
 
-__Accidental Summoning__ (30+ moves): Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fongus.  
+__Accidental Summoning__ (30+ moves): Someone accidentaly plays Psychodiös on his phone and it summons Satan and the Ancient Fungus.  
 __Alternate PP Universe__: Some moves have slightly different effects.  
 __Ascension__: Someone accidentaly plays Ascend on his phone and both players become Living Gods.  
 __Ascension Requiem__ (100+ moves): Someone accidentaly plays Ascend [EarRape Version] 20k Subscribers Special on his phone and both players gets a Requiem Ability.  
@@ -573,7 +573,7 @@ __Eldritch Gate__ (1000+ moves): Boss fight against Satan.
 __Free Lives Riot__ (2% chance): Boss fight, desn't end the fight when it's defeated.  
 __Gods Birthday Gift__ (10% chance, 10+ moves): Gives a regular priest move charge to both fighters.  
 __Gods Christmas Gift__ (3% chances, 25+ moves): Gives a special priest move charge to both fighters.  
-__Huge Gay Night__: Each fighter choses his opponent's move for this turn.  
+__Huge Gay Night__: For this turn, getting damaged increases DEX by 1/10 of the inflicted damage.  
 __Ikea Riot__: Boss fight, desn't end the fight when it's defeated.  
 __King of Heroes__ (10% chance, 5+ moves): Boss fight against Gilgamesh.  
 __Mega Movepool__: 20 random moves are allowed for this turn.  
