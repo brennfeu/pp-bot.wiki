@@ -43,7 +43,7 @@ __Drunken PP:__ -15 DEX, 1/2 chance to be immune to pain and get no damage.
 __Alien PP:__ -10 STR, +3 haemorrhage on opponent when attacked.  
 __Scarred PP:__ -10 STR, damaging an opponent has 10% chance to remove his DEX for 1 turn.  
 __Hockey Puck PP__: -45 STR, -45 DEX hahaha!  
-
+  
 Having them all grants the __Ultimate PP__, which grants 50+10*[number of styles obtained in battle] STR and DEX.   
 
 ## ___Moves:___
