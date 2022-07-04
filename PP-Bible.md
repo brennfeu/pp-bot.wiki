@@ -41,7 +41,8 @@ __Big PP:__ +10 STR, -5 DEX.
 __Fast PP:__ +5 DEX, -10 STR.  
 __Drunken PP:__ -15 DEX, 1/2 chance to be immune to pain and get no damage.  
 __Alien PP:__ -10 STR, +3 haemorrhage on opponent when attacked.  
-__Hockey Puck PP__: -45 STR, -45 DEX hahaha! 
+__Scarred PP:__ -10 STR, damaging an opponent has 10% chance to remove his DEX for 1 turn.  
+__Hockey Puck PP__: -45 STR, -45 DEX hahaha!  
 
 Having them all grants the __Ultimate PP__, which grants 50+10*[number of styles obtained in battle] STR and DEX.   
 
@@ -103,7 +104,7 @@ __Root Of Nuisance / Pudding__: Abandons the fight (sets your health at -9999999
 __Roundhouse Kick__: Inflicts (20 + this.STR/5)*3 damage to your opponent. -10 DEX for this turn. Illegal(30%).  
 __Satan__: Possesses your opponent's PP. He will select the next attack as yours in the next turn. -10 DEX to hit.  
 __Save Me Sign__: Heals 50 STR, can be used by non-fighters in which case both fighters gets healed.  
-__SawBlade__: Adds this.STR/15 haemorrhage on the opponent.  
+__SawBlade__: Adds this.STR/15 haemorrhage on the opponent. 10% chance to add the Scarred PP fighting style to the opponent.  
 __Scout__: Gets +20 DEX next turn. Always plays.  
 __Spook Bro / Overcircumcised__: Becomes immune to all bad status effect, and have your STR divided by 2. Cannot be overcircumcised or circumcised again after that. +20 DEX to hit.  
 __Steel__: Reduces every damage to 10% for this turn. Always plays, gets priority.  
