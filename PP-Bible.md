@@ -827,6 +827,25 @@ ___- Resourceful RAT:___
 __Stats:__ 1480 HP, deals 70 damage.  
 __Spawn condition:__ When the Resourceful Rat is defeated.  
 
+
+## ___Teyvat Elements:___
+
+This content pack adds a gacha mechanic, allowing you to gain random characters. Each character grants talents. 
+
+### __Characters:__
+
+___- Hu Tao:___  
+__Guide To Afterlife__: TODO.  
+__Spirit Soother__: TODO. 
+  
+___- Amber:___  
+__Explosive Puppet__: Deals 1.232% ATK Pyro damage in 3 turns.  
+__Fiery Rain__: TODO. 
+  
+___- Fischl:___  
+__Nightrider__: TODO.  
+__Midnight Phantasmagoria__: TODO. 
+
 ## ___Achievements:___
 
 ___Chosen by the Fungus:___ Obtain significant power from the Ancient Fungus!  
