@@ -832,6 +832,18 @@ __Spawn condition:__ When the Resourceful Rat is defeated.
 
 This content pack adds a gacha mechanic, allowing you to gain random characters. Each character grants talents. 
 
+### __Moves:__
+
+__Acquaint Fate__: Rolls for a random character. Always plays.  
+__Intertwined Fate__: Rolls for a random character. Always plays.  
+__Anemo Element__: Recieves this.AET Anemo energy. Always plays.  
+__Cryo Element__: Recieves this.AET Cryo energy. Always plays.  
+__Dendro Element__: Recieves this.AET Dendro energy. Always plays.  
+__Electro Element__: Recieves this.AET Electro energy. Always plays.  
+__Geo Element__: Recieves this.AET Geo energy. Always plays.  
+__Hydro Element__: Recieves this.AET Hydro energy. Always plays.  
+__Pyro Element__: Recieves this.AET Pyro energy. Always plays.  
+
 ### __Characters:__
 
 ___- Hu Tao:___  
