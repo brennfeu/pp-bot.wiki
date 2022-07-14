@@ -851,11 +851,11 @@ __Guide To Afterlife__: TODO.
 __Spirit Soother__: TODO.  
   
 ___- Amber:___  
-__Explosive Puppet__: Deals 1.232% ATK Pyro damage in 3 turns.  
+__Explosive Puppet__: Deals 123.2% ATK Pyro damage in 3 turns.  
 __Fiery Rain__: Deals 505.44% ATK Pyro damage.  
   
 ___- Fischl:___  
-__Nightrider__: TODO.  
+__Nightrider__: Deals 115.44% ATK Electro damage + 88.8.% ATK Electro damage for 4 turns.  
 __Midnight Phantasmagoria__: TODO.  
 
 ## ___Achievements:___
