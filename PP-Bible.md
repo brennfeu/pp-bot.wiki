@@ -848,15 +848,15 @@ __Pyro Element__: Recieves this.AET Pyro energy. Always plays.
 
 ___- Hu Tao:___  
 __Guide To Afterlife__: TODO.  
-__Spirit Soother__: TODO. 
+__Spirit Soother__: TODO.  
   
 ___- Amber:___  
 __Explosive Puppet__: Deals 1.232% ATK Pyro damage in 3 turns.  
-__Fiery Rain__: TODO. 
+__Fiery Rain__: Deals 505.44% ATK Pyro damage.  
   
 ___- Fischl:___  
 __Nightrider__: TODO.  
-__Midnight Phantasmagoria__: TODO. 
+__Midnight Phantasmagoria__: TODO.  
 
 ## ___Achievements:___
 
