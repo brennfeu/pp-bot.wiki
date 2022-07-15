@@ -856,7 +856,7 @@ __Fiery Rain__: Deals 505.44% ATK Pyro damage.
   
 ___- Fischl:___  
 __Nightrider__: Deals 115.44% ATK Electro damage + 88.8.% ATK Electro damage for 4 turns.  
-__Midnight Phantasmagoria__: TODO.  
+__Midnight Phantasmagoria__: Deals 208% ATK Electro damage + 88.8.% ATK Electro damage for 4 turns.  
 
 ## ___Achievements:___
 
