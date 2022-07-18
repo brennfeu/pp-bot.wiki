@@ -849,6 +849,8 @@ __Pyro Element__: Recieves this.AET Pyro energy. Always plays.
 ___- Hu Tao:___  
 __Guide To Afterlife__: Increases ATK of 3.84% HP for 3 turns. Charged attacks also inflict .  
 __Spirit Soother__: If has higher HP than the opponent, deals 303.27% ATK Pyro damage and heals (1-3) times 6.26% of your HP, else deals 379.09% ATK Pyro damage and heals (1-3) times 8.35% of your oponent's HP.  
+__Ascension Passive 1__: When the skill's effect ends, gains 12% Critical Rate for 2 turns.  
+__Ascension Passive 2__: When your HP is lower than 50% of your opponent's HP, increases Pyro Damage by 33%.  
   
 ___- Amber:___  
 __Explosive Puppet__: Deals 123.2% ATK Pyro damage in 3 turns.  
