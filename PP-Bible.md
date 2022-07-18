@@ -848,7 +848,7 @@ __Pyro Element__: Recieves this.AET Pyro energy. Always plays.
 
 ___- Hu Tao:___  
 __Guide To Afterlife__: TODO.  
-__Spirit Soother__: TODO.  
+__Spirit Soother__: If has higher HP than the opponent, deals 303.27% ATK Pyro damage and heals (1-3) times 6.26% of your HP, else deals 379.09% ATK Pyro damage and heals (1-3) times 8.35% of your oponent's HP.  
   
 ___- Amber:___  
 __Explosive Puppet__: Deals 123.2% ATK Pyro damage in 3 turns.  
