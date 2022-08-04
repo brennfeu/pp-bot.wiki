@@ -158,7 +158,7 @@ These moves can appear very rarely at any moment.
 __Eye Of Truth__: Generates and plays 3 moves based on your discord ID.  
 __Fherla Strawberry Girl__: Both players gets insane amounts of damage (or heal if in christian mode).  
 __Melodia Mel__: Activates uwu talk. Other moves can now change how the bot speaks.  
-__Punched In The PP__: TODO.  
+__Punched In The PP__: Inflicts 10 + this.STR/10 damage to yourself and get the same value as DEX. Always passes.  
 __sex__: Triggers a boss fight that if beaten, doubles the PP points given by the fight.  
 
 ### __Others:__
