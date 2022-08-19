@@ -1,4 +1,4 @@
-Warning: This is an old project that friends and I started. I do NOT approve of everything in this bot (far from it actually), I'm just the guy that actually coded the thing.  
+___Warning: This is an old project that friends and I started. I do NOT approve of everything in this bot (far from it actually), I'm just the guy that actually coded the thing.___  
 # ___Steam Game___
 
 There's a steam game inspired by the bot. It's still in beta and more or less abandoned, but it's there.  
